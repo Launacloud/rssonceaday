@@ -1,40 +1,40 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 232886 characters
-INFO:root:HTML parsed, length: 207554 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (29/11/2026)', 'Palavra de Ontem (28/11/2026)', 'Palavra de Anteontem (27/11/2026)']
-INFO:root:Found 3 URLs: ['/xodo/', '/heroico/', '/leasing/']
-INFO:root:Found 12 descriptions: ['substantivo masculino Sentimento amoroso; afeto, c', 'Sinônimos:\n\nnamoro, chamego, rabicho, derriço, afe', 'Classe gramatical:substantivo masculino']
-INFO:root:Found 3 dates: ['Palavra de Hoje (29/11/2026)', 'Palavra de Ontem (28/11/2026)', 'Palavra de Anteontem (27/11/2026)']
+INFO:root:Response length: 233110 characters
+INFO:root:HTML parsed, length: 207778 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (30/11/2026)', 'Palavra de Ontem (29/11/2026)', 'Palavra de Anteontem (28/11/2026)']
+INFO:root:Found 3 URLs: ['/canastrao/', '/xodo/', '/heroico/']
+INFO:root:Found 12 descriptions: ['substantivo masculino Péssimo ator; canastra.[Por ', 'Sinônimos:\n\ncanastra, arlequim, bufão, mentiroso, ', 'Classe gramatical:substantivo masculino']
+INFO:root:Found 3 dates: ['Palavra de Hoje (30/11/2026)', 'Palavra de Ontem (29/11/2026)', 'Palavra de Anteontem (28/11/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (29/11/2026)', ID=d0c7377aa312f7938b07d51a6b19135d
-INFO:root:Processing entry 2: Title='Palavra de Ontem (28/11/2026)', ID=43f6833f92a7dd33d3e6e3afb7396d77
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (27/11/2026)', ID=13cb5b968f858f51d3562e0f40a81ceb
+INFO:root:Processing entry 1: Title='Palavra de Hoje (30/11/2026)', ID=aa240c8469e7c1a9b238d23dcb6942be
+INFO:root:Processing entry 2: Title='Palavra de Ontem (29/11/2026)', ID=4df8c7d4422577c49b926cfb57f5e808
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (28/11/2026)', ID=cc269e30b00f8abbce7a5ee79e62f69c
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (29/11/2026) - Significado completo de xodó:
-INFO:root:🔹 URL: https://www.dicio.com.br/xodo/
-INFO:root:🔹 Description: substantivo masculino Sentimento amoroso; afeto, chamego, estima, afeição: meus filhos são os meus xodós.Relacionamento amoroso; namoro: tem vários xodós aqui na rua.Pessoa com a qual se tem uma relação amorosa; namorado(a): ela é meu xodó; ele é o meu xodó.[Pouco Uso] Estratégia cuja intenção é enganar; tramoia, mexerico.Etimologia (origem da palavra xodó). A palavra xodó tem sua origem expressiva.
+INFO:root:🔹 Title: Palavra de Hoje (30/11/2026) - Significado completo de canastrão:
+INFO:root:🔹 URL: https://www.dicio.com.br/canastrao/
+INFO:root:🔹 Description: substantivo masculino Péssimo ator; canastra.[Por Extensão] Aquele cujo desempenho é mau, especialmente no âmbito da representação de um papel; farsante: parecia um excelente funcionário, mas era um canastrão.[Gíria] Cavalo que, embora grande, não tem energia.Canastra grande (cesta de madeira).[Zoologia] Raça de porcos.[Portugal] Pessoa alta e desengonçada.Etimologia (origem da palavra canastrão). A palavra canastrão tem sua origem pela junção de canastra, variação de canastro, do grego “kánastron,ou”, vaso com aspecto de cesta; derivando de “kánna”, “caniço, cachorro”, pelo latim “cannastrum, canistrum”, e do sufixo -ão.
  
 Sinônimos:
 
-namoro, chamego, rabicho, derriço, afeto, afeição, estima, tramoia, mexerico 
+canastra, arlequim, bufão, mentiroso, farsante 
 
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (28/11/2026) - Significado completo de heroico:
-INFO:root:🔹 URL: https://www.dicio.com.br/heroico/
+INFO:root:🔹 Title: Palavra de Ontem (29/11/2026) - Significado completo de xodó:
+INFO:root:🔹 URL: https://www.dicio.com.br/xodo/
 INFO:root:🔹 Description: Sinônimos:
 
-namoro, chamego, rabicho, derriço, afeto, afeição, estima, tramoia, mexerico
+canastra, arlequim, bufão, mentiroso, farsante
  Classe gramatical:substantivo masculino
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (27/11/2026) - Significado completo de leasing:
-INFO:root:🔹 URL: https://www.dicio.com.br/leasing/
+INFO:root:🔹 Title: Palavra de Anteontem (28/11/2026) - Significado completo de heroico:
+INFO:root:🔹 URL: https://www.dicio.com.br/heroico/
 INFO:root:🔹 Description: Classe gramatical:substantivo masculino
- Sílabas:xo-dó
+ Sílabas:ca-nas-trão
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -42,42 +42,132 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 432543 characters
-INFO:root:HTML parsed, length: 419430 characters
-INFO:root:Found 1 titles: ['Jó 8:21']
-INFO:root:Found 1 URLs: ['/versiculo/jo_8_21/']
-INFO:root:Found 1 descriptions: ['Mas, quanto a você,\nele encherá de riso a sua boca']
+INFO:root:Response length: 434250 characters
+INFO:root:HTML parsed, length: 421137 characters
+INFO:root:Found 1 titles: ['Êxodo 20:12']
+INFO:root:Found 1 URLs: ['/versiculo/exodo_20_12/']
+INFO:root:Found 1 descriptions: ['"Honra teu pai e tua mãe, a fim de que tenhas vida']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Jó 8:21', ID=4ec20a8803f83fc8bc78555c6ea379bf
+INFO:root:Processing entry 1: Title='Êxodo 20:12', ID=a66ff6fc65ef6123dbcd94ebb5497f8d
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Jó 8:21
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/jo_8_21/
-INFO:root:🔹 Description: Mas, quanto a você,
-ele encherá de riso a sua boca
-e de brados de alegria os seus lábios. Jó 8:21
+INFO:root:🔹 Title: Êxodo 20:12
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/exodo_20_12/
+INFO:root:🔹 Description: "Honra teu pai e tua mãe, a fim de que tenhas vida longa na terra que o Senhor,o teu Deus, te dá. Êxodo 20:12
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 428410 characters
-INFO:root:HTML parsed, length: 416628 characters
-INFO:root:Found 3 titles: ['Salmo 116', 'Salmo 72', 'Salmo 133']
-INFO:root:Found 3 URLs: ['/salmos_116/', '/salmos_72/', '/salmos_133/']
-INFO:root:Found 3 descriptions: ['Eu amo o Senhor, porque ele me ouviu\nquando lhe fi', 'Reveste da tua justiça o rei, ó Deus,\ne da tua ret', 'Como é bom e agradável\nquando os irmãos convivem e']
-INFO:root:Found 3 dates: ['29 de Novembro de 2026', '28 de Novembro de 2026', '27 de Novembro de 2026']
+INFO:root:Response length: 433115 characters
+INFO:root:HTML parsed, length: 421376 characters
+INFO:root:Found 3 titles: ['Salmo 35', 'Salmo 116', 'Salmo 72']
+INFO:root:Found 3 URLs: ['/salmos_35/', '/salmos_116/', '/salmos_72/']
+INFO:root:Found 3 descriptions: ['Defende-me, Senhor, dos que me acusam;\nluta contra', 'Eu amo o Senhor, porque ele me ouviu\nquando lhe fi', 'Reveste da tua justiça o rei, ó Deus,\ne da tua ret']
+INFO:root:Found 3 dates: ['30 de Novembro de 2026', '29 de Novembro de 2026', '28 de Novembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 116', ID=515f571b9537cbf552404892a7122f8d
-INFO:root:Processing entry 2: Title=' Salmo 72', ID=7939aaa27ab2b0467a19be3a3e61384e
-INFO:root:Processing entry 3: Title=' Salmo 133', ID=30194cc21cfb956140fcf566cf151380
+INFO:root:Processing entry 1: Title=' Salmo 35', ID=f22ce77f5c2201b9a50bfc7e72a56440
+INFO:root:Processing entry 2: Title=' Salmo 116', ID=515f571b9537cbf552404892a7122f8d
+INFO:root:Processing entry 3: Title=' Salmo 72', ID=7939aaa27ab2b0467a19be3a3e61384e
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 35
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_35/
+INFO:root:🔹 Description: Defende-me, Senhor, dos que me acusam;
+luta contra os que lutam comigo. 
+Toma os escudos, o grande e o pequeno;
+levanta-te e vem socorrer-me. 
+Empunha a lança e o machado de guerra
+contra os meus perseguidores.
+Dize à minha alma: "Eu sou a sua salvação". 
+Sejam humilhados e desprezados
+os que procuram matar-me;
+retrocedam envergonhados
+aqueles que tramam a minha ruína. 
+Que eles sejam como a palha ao vento,
+quando o anjo do Senhor os expulsar; 
+seja a vereda deles sombria e escorregadia,
+quando o anjo do Senhor os perseguir. 
+Já que, sem motivo, prepararam contra mim
+uma armadilha oculta
+e, sem motivo, abriram uma cova para mim, 
+que a ruína lhes sobrevenha de surpresa:
+sejam presos pela armadilha que prepararam,
+caiam na cova que abriram,
+para a sua própria ruína. 
+Então a minha alma exultará no Senhor
+e se regozijará na sua salvação. 
+Todo o meu ser exclamará:
+"Quem se compara a ti, Senhor?
+Tu livras os necessitados daqueles que são
+mais poderosos do que eles,
+livras os necessitados e os pobres
+daqueles que os exploram." 
+Testemunhas maldosas enfrentam-me
+e questionam-me sobre coisas de que nada sei. 
+Elas me retribuem o bem com o mal
+e procuram tirar-me a vida. 
+Contudo, quando estavam doentes,
+usei vestes de lamento,
+humilhei-me com jejum
+e recolhi-me em oração. 
+Saí vagueando e pranteando,
+como por um amigo ou por um irmão.
+Eu me prostrei enlutado,
+como quem lamenta por sua mãe. 
+Mas, quando tropecei,
+eles se reuniram alegres;
+sem que eu o soubesse,
+ajuntaram-se para me atacar.
+Eles me agrediram sem cessar. 
+Como ímpios caçoando do meu refúgio,
+rosnaram contra mim. 
+Senhor, até quando ficarás olhando?
+Livra-me dos ataques deles,
+livra a minha vida preciosa desses leões. 
+Eu te darei graças na grande assembleia;
+no meio da grande multidão te louvarei. 
+Não deixes que os meus inimigos traiçoeiros
+se divirtam à minha custa;
+não permitas que aqueles
+que sem razão me odeiam
+troquem olhares de desprezo. 
+Não falam pacificamente,
+mas planejam acusações falsas
+contra os que vivem tranquilamente na terra. 
+Com a boca escancarada,
+riem de mim e me acusam:
+"Nós vimos! Sabemos de tudo!" 
+Tu viste isso, Senhor! Não fiques calado.
+Não te afastes de mim, Senhor, 
+Acorda! Desperta! Faze-me justiça!
+Defende a minha causa, meu Deus e Senhor. 
+Senhor, meu Deus, tu és justo;
+faze-me justiça para que eles
+não se alegrem à minha custa. 
+Não deixes que pensem:
+"Ah! Era isso que queríamos!"
+nem que digam: "Acabamos com ele!" 
+Sejam humilhados e frustrados
+todos os que se divertem
+à custa do meu sofrimento;
+cubram-se de vergonha e desonra
+todos os que se acham superiores a mim. 
+Cantem de alegria e regozijo
+todos os que desejam ver provada
+a minha inocência
+e sempre repitam:
+"O Senhor seja engrandecido!
+Ele tem prazer no bem-estar do seu servo". 
+Minha língua proclamará a tua justiça
+e o teu louvor o dia inteiro. 
+ Salmo 35
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 116
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_116/
 INFO:root:🔹 Description: Eu amo o Senhor, porque ele me ouviu
@@ -183,88 +273,100 @@ Amém e amém.
 Encerram-se aqui as orações de Davi, filho de Jessé. 
  Salmo 72
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 133
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_133/
-INFO:root:🔹 Description: Como é bom e agradável
-quando os irmãos convivem em união! 
-É como óleo precioso
-derramado sobre a cabeça,
-que desce pela barba, a barba de Arão,
-até a gola das suas vestes. 
-É como o orvalho do Hermom
-quando desce sobre os montes de Sião.
-Ali o Senhor concede a bênção
-da vida para sempre. 
- Salmo 133
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 433595 characters
-INFO:root:HTML parsed, length: 420911 characters
-INFO:root:Found 3 titles: ['Não se esqueça - Deus ama você!', 'Os braços eternos seguram você', 'Aceite como Cristo aceitou você']
+INFO:root:Response length: 435136 characters
+INFO:root:HTML parsed, length: 422452 characters
+INFO:root:Found 3 titles: ['Com um ouvido atento', 'Não se esqueça - Deus ama você!', 'Os braços eternos seguram você']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['Será que existe alguma coisa que pode separar você', 'O Deus eterno é o seu refúgio, e para segurá-lo es', 'Portanto, aceitem-se uns aos outros, da mesma form']
-INFO:root:Found 1 dates: ['Domingo, 29 de novembro de 2026']
+INFO:root:Found 3 descriptions: ['Ele me acorda manhã após manhã,\ndesperta meu ouvid', 'Será que existe alguma coisa que pode separar você', 'O Deus eterno é o seu refúgio, e para segurá-lo es']
+INFO:root:Found 1 dates: ['Segunda, 30 de novembro de 2026']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Não se esqueça - Deus ama você!', ID=c6d6782a649de729261912a7e1527ad7
+INFO:root:Processing entry 1: Title='Com um ouvido atento', ID=3dc5696fe8d7e65c16d776ea6c505dad
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Não se esqueça - Deus ama você! - Palavra de Hoje
+INFO:root:🔹 Title: Com um ouvido atento - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: Será que existe alguma coisa que pode separar você do amor de Deus? A Bíblia diz que não! Mas muitas vezes, na correria do dia a dia, nas dificuldades ou quando erramos, esquecemos do amor de Deus. Tire um tempo hoje para lembrar de quanto Deus fez por amor a você. Esse amor trará paz e alegria à sua vida.
+INFO:root:🔹 Description: Ele me acorda manhã após manhã,
+desperta meu ouvido para escutar
+como alguém que está sendo ensinado.
+- Isaías 50:4
 
-Pois estou convencido de que nem morte nem vida, nem anjos nem demônios, nem o presente nem o futuro, nem quaisquer poderes, nem altura nem profundidade, nem qualquer outra coisa na criação será capaz de nos separar do amor de Deus que está em Cristo Jesus, nosso Senhor.
-- Romanos 8:38-39 
+Nossos dias geralmente são repletos de atividades. Levantamos, tomamos café da manhã, nos preparamos para começar o dia de trabalho, vamos trabalhar... Uma coisa atrás da outra sem parar. No meio de tanta ação, reservamos um momento para conversar com o Senhor e ouvir o que Ele quer nos dizer? Estamos atentos à sua voz mesmo no meio do nosso trabalho?
+Reserve um minuto hoje para agradecer ao Senhor pela dádiva do novo dia. Fale com ele e ouça sua voz. Peça a Ele que o guie nas decisões que você deve tomar e que o ajude a dar o seu melhor neste dia. Caminhe hoje segurando a mão dele, fique de ouvidos abertos e verá como seu dia será ainda melhor.
+
+Eu ouvirei o que Deus, o Senhor, disse;
+ele promete paz ao seu povo, aos seus fiéis!
+- Salmo 85:8a
 
 
-Foi assim que Deus manifestou o seu amor entre nós: enviou o seu Filho Unigênito ao mundo, para que pudéssemos viver por meio dele.
-Nisto consiste o amor: não em que nós tenhamos amado a Deus, mas em que ele nos amou e enviou seu Filho como propiciação pelos nossos pecados.
-- 1 João 4:9-10
+Escuta, Senhor, as minhas palavras,
+considera o meu gemer.
+Atenta para o meu grito de socorro,
+meu Rei e meu Deus,
+pois é a ti que imploro.
+De manhã ouves, Senhor, o meu clamor;
+de manhã te apresento a minha oração
+e aguardo com esperança.
+- Salmo 5:1-3
 
-Quando você se sentir sozinho, ignorado ou rejeitado, lembre-se do que a Bíblia diz: Deus ama você! Seu amor é tão grande que ele enviou seu Filho Jesus Cristo para salvá-lo e restaurar seu relacionamento com ele. Em momentos de tristeza e solidão, lembre-se disso. Deus te ama tanto que pagou o preço mais alto por você.
-Não ceda às emoções que tentam desencorajá-lo ou fazer você se sentir sozinho. Deus está sempre com você, te ama e quer alegrar hoje o seu coração com seu imenso amor.
-
-Todavia, Deus, que é rico em misericórdia, pelo grande amor com que nos amou, deu-nos vida com Cristo quando ainda estávamos mortos em transgressões - pela graça vocês são salvos.
-- Efésios 2:4-5 
-
-Alegre-se hoje e deleite-se no amor de Deus. Nele você tem vida abundante hoje e também vida eterna que ninguém pode tirar de você.
-Veja aqui como o amor de Deus é:
-
-Incondicional
-Perfeito
-Real
+Deus quer falar com você. Mantenha seu ouvido atento à voz do Pai. Você verá como suas palavras trazem paz e encorajamento ao seu coração e lhe dão a força necessária para enfrentar as lutas diárias.
  
 Incondicional
 Perfeito
 Real
 
  
-Pois estou convencido de que nem morte nem vida, nem anjos nem demônios, nem o presente nem o futuro, nem quaisquer poderes, nem altura nem profundidade, nem qualquer outra coisa na criação será capaz de nos separar do amor de Deus que está em Cristo Jesus, nosso Senhor.
-- Romanos 8:38-39 
+Ele me acorda manhã após manhã,
+desperta meu ouvido para escutar
+como alguém que está sendo ensinado.
+- Isaías 50:4
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 443623 characters
-INFO:root:HTML parsed, length: 430473 characters
-INFO:root:Found 3 titles: ['Seja um Barnabé para alguém', 'Eu estarei com você', 'Recordarei os feitos do Senhor']
-INFO:root:Found 4 URLs: ['/a_historia_de_barnabe/', '/exemplos_de_amizade_na_biblia/', '/historia_e_biografia_de_moises_segundo_a_biblia/']
-INFO:root:Found 3 descriptions: ['Quando chegou a Jerusalém, tentou reunir-se aos di', 'Moisés, porém, respondeu a Deus: "Quem sou eu para', 'Recordarei os feitos do Senhor; recordarei os teus']
-INFO:root:Found 3 dates: ['NOVEMBRO\n\n29\nDOMINGO', 'NOVEMBRO\n\n28\nSÁBADO', 'NOVEMBRO\n\n27\nSEXTA']
+INFO:root:Response length: 445207 characters
+INFO:root:HTML parsed, length: 432078 characters
+INFO:root:Found 3 titles: ['Rumo ao alvo', 'Seja um Barnabé para alguém', 'Eu estarei com você']
+INFO:root:Found 3 URLs: ['/a_historia_de_barnabe/', '/exemplos_de_amizade_na_biblia/', '/historia_e_biografia_de_moises_segundo_a_biblia/']
+INFO:root:Found 3 descriptions: ['Irmãos, não penso que eu mesmo já o tenha alcançad', 'Quando chegou a Jerusalém, tentou reunir-se aos di', 'Moisés, porém, respondeu a Deus: "Quem sou eu para']
+INFO:root:Found 3 dates: ['NOVEMBRO\n\n30\nSEGUNDA', 'NOVEMBRO\n\n29\nDOMINGO', 'NOVEMBRO\n\n28\nSÁBADO']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Seja um Barnabé para alguém', ID=a78b082caf38c68d4be70abf6e78f5ea
-INFO:root:Processing entry 2: Title='Eu estarei com você', ID=231e90789fe38895677ceed7e6db798e
-INFO:root:Processing entry 3: Title='Recordarei os feitos do Senhor', ID=9c0736280ed973746aa9bd68f2bbd343
+INFO:root:Processing entry 1: Title='Rumo ao alvo', ID=c6931dedce92f7a0b5b11f1e86551b92
+INFO:root:Processing entry 2: Title='Seja um Barnabé para alguém', ID=a78b082caf38c68d4be70abf6e78f5ea
+INFO:root:Processing entry 3: Title='Eu estarei com você', ID=231e90789fe38895677ceed7e6db798e
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Seja um Barnabé para alguém
+INFO:root:🔹 Title: Rumo ao alvo
 INFO:root:🔹 URL: https://www.bibliaon.com/a_historia_de_barnabe/
+INFO:root:🔹 Description: Irmãos, não penso que eu mesmo já o tenha alcançado, mas uma coisa faço: esquecendo-me das coisas que ficaram para trás e avançando para as que estão adiante, prossigo para o alvo, a fim de ganhar o prêmio do chamado celestial de Deus em Cristo Jesus.
+- Filipenses 3:13
+
+Quando o Apóstolo Paulo escreveu este trecho aos Filipenses, ele confrontou dois tempos: o passado e o futuro. Diante disso ele tomou uma posição, esqueceu o passado e prosseguiu rumo a um futuro com Cristo.
+Ninguém mais do que Paulo teria motivos para se culpar e ficar preso ao passado. Quando era chamado de Saulo perseguiu os cristãos, resultando na morte de muitos deles. Manter esse passado na memória colocaria Paulo preso às situações que tomou enquanto Saulo e o impediria de seguir em frente, rumo ao alvo, fazendo a vontade de Deus e experimentando a genuína transformação em Cristo Jesus.
+Esquecer esse passado só foi possível com uma verdadeira conversão em Cristo, que gera os frutos do Espírito, e da transformação total da mente. Só desta forma Paulo foi capaz de experimentar e comprovar a boa, agradável e perfeita vontade de Deus na vida dele. Assim como Paulo, se você está em Cristo, é nova criatura; as coisas velhas já passaram; eis que tudo se fez novo.
+Esquecendo:
+
+O sentimento de culpa nos impede de prosseguir. Peça perdão a Deus pelos seus pecados e não olhe para trás. Jesus já pagou o preço, vá e não peque mais.
+Evite situações que te façam relembrar do passado afastado de Jesus. Nestes casos, lembre-se da sua conversão e o quanto essa decisão te transformou.
+
+Prosseguindo:
+
+Leia a Palavra de Deus. Ela é estimulante, alimenta a alma e fortifica a sua fé. A Bíblia é o alimento necessário para prosseguir em frente, rumo ao alvo.
+Coloque Deus dentro dos seus planos. Busque primeiramente a Ele e certamente todas as outras coisas serão supridas.
+
+Para orar:
+
+Senhor Jesus, quero te agradecer por transformar a minha vida. Quero prosseguir rumo ao alvo, crescendo em espírito e em verdade. Afasta de mim as setas malignas da acusação. Em ti encontrei o perdão e a salvação, por isso sou grato. Em nome de Jesus, Amém.
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Seja um Barnabé para alguém
+INFO:root:🔹 URL: https://www.bibliaon.com/exemplos_de_amizade_na_biblia/
 INFO:root:🔹 Description: Quando chegou a Jerusalém, tentou reunir-se aos discípulos, mas todos estavam com medo dele, não acreditando que fosse realmente um discípulo. Então Barnabé o levou aos apóstolos e lhes contou como, no caminho, Saulo vira o Senhor, que lhe falara, e como em Damasco ele havia pregado corajosamente em nome de Jesus.
 - Atos 9:26-27
 
@@ -292,7 +394,7 @@ A história de Barnabé, o encorajador
 7 exemplos de amizade na Bíblia
 INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Eu estarei com você
-INFO:root:🔹 URL: https://www.bibliaon.com/exemplos_de_amizade_na_biblia/
+INFO:root:🔹 URL: https://www.bibliaon.com/historia_e_biografia_de_moises_segundo_a_biblia/
 INFO:root:🔹 Description: Moisés, porém, respondeu a Deus: "Quem sou eu para apresentar-me ao faraó e tirar os israelitas do Egito?" Deus afirmou: "Eu estarei com você. Esta é a prova de que sou eu quem o envia: quando você tirar o povo do Egito, vocês prestarão culto a Deus neste monte".
 - Êxodo 3:11-12
 
@@ -312,29 +414,6 @@ Para orar:
 Senhor, muitas vezes eu também pergunto "quem sou eu?" diante do que tenho pela frente. Obrigado porque tu não me pedes que eu seja suficiente. Tu prometeste estar com Moisés, e eu confio que a tua presença também vai comigo. Ajuda-me a dar o próximo passo, mesmo antes de ver o fim do caminho. Em nome de Jesus, amém.
 
 Para hoje: A história de Moisés, do deserto ao chamado
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Recordarei os feitos do Senhor
-INFO:root:🔹 URL: https://www.bibliaon.com/historia_e_biografia_de_moises_segundo_a_biblia/
-INFO:root:🔹 Description: Recordarei os feitos do Senhor; recordarei os teus antigos milagres. Meditarei em todas as tuas obras e considerarei todos os teus feitos.
-- Salmos 77:11-12
-
-O Salmo 77 começa no escuro, no meio de uma noite sem sono. Asafe estende as mãos a Deus e faz perguntas duras: Deus esqueceu de ser misericordioso? Será que a promessa dele acabou de vez?
-O salmista não esconde a dor nem finge uma fé que não sente. A Bíblia guardou essas perguntas para nós, palavra por palavra. Quem está atravessando uma noite assim pode orar com elas também.
-Essa sinceridade ensina algo sobre a oração. Deus não pede que a gente chegue diante dele com frases arrumadas e sentimentos em ordem. Asafe levou a Deus o que estava sentindo, e foi ali, diante dele, que a virada começou.
-A virada acontece no versículo 11, e ela não vem de uma mudança nas circunstâncias. Asafe toma uma decisão simples e corajosa: lembrar. Quando o presente parece mudo, a memória do que Deus já fez volta a falar.
-Nos versículos seguintes, ele recorda a saída do Egito, quando Deus abriu caminho no mar. O salmo termina sem dizer que o problema foi resolvido. Termina com Deus guiando o seu povo "como a um rebanho", pela mão de Moisés e de Arão.
-Talvez você esteja numa fase em que Deus parece distante. Lembrar não apaga a dor, mas coloca essa dor dentro de uma história maior, em que Deus já mostrou quem ele é. O Deus que agiu antes continua o mesmo hoje.
-Faça memória do que Deus já fez
-
-Escreva numa folha três momentos em que você viu a mão de Deus na sua vida, mesmo que tenham sido pequenos.
-Leia o Salmo 77 inteiro, das perguntas até o último versículo.
-Conte a alguém da sua família uma dessas lembranças ainda hoje.
-
-Para orar:
-
-Senhor, há dias em que não entendo o que estás fazendo. Hoje escolho lembrar dos teus feitos, na Bíblia e na minha própria história. Obrigado por tudo o que já fizeste por mim. Quando a noite for longa, traz à minha memória a tua fidelidade. Ajuda-me a confiar que continuas o mesmo, ontem, hoje e amanhã. Em nome de Jesus, amém.
-
-Para hoje: Quero trazer à memória aquilo que me dá esperança
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://pt.wikipedia.org/wiki/Wikipédia:Página_principal - Status Code: 403
@@ -365,15 +444,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  53 +++---
- feeds/devocional_de_hoje/feed.json        |  16 +-
- feeds/palavra_biblica_do_dia/atom.xml     |  40 +++--
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  43 ++--
+ feeds/devocional_de_hoje/feed.json        |  14 +-
+ feeds/palavra_biblica_do_dia/atom.xml     |  52 ++---
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
  feeds/palavra_do_dia/atom.xml             |  12 +-
  feeds/palavra_do_dia/feed.json            |  24 +--
- feeds/salmo_do_dia/atom.xml               |  58 ++++--
+ feeds/salmo_do_dia/atom.xml               | 104 ++++++++--
  feeds/salmo_do_dia/feed.json              |  12 +-
  "feeds/vers\303\255culo_do_dia/atom.xml"  |   4 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 281 +++++++++++++++++-------------
- 11 files changed, 304 insertions(+), 210 deletions(-)
+ output.log                                | 317 ++++++++++++++++++------------
+ 11 files changed, 371 insertions(+), 225 deletions(-)
