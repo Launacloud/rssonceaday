@@ -1,46 +1,40 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 234563 characters
-INFO:root:HTML parsed, length: 207110 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (14/12/2026)', 'Palavra de Ontem (13/12/2026)', 'Palavra de Anteontem (12/12/2026)']
-INFO:root:Found 3 URLs: ['/gentleman/', '/algoz/', '/copula/']
-INFO:root:Found 16 descriptions: ['substantivo masculino Homem gentil, de boa educaçã', 'Sinônimos:\n\neducado, cavalheiro, refinado, delicad', 'Antônimos:\n\nmalcriado, grosseiro, rude']
-INFO:root:Found 3 dates: ['Palavra de Hoje (14/12/2026)', 'Palavra de Ontem (13/12/2026)', 'Palavra de Anteontem (12/12/2026)']
+INFO:root:Response length: 234097 characters
+INFO:root:HTML parsed, length: 206644 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (15/12/2026)', 'Palavra de Ontem (14/12/2026)', 'Palavra de Anteontem (13/12/2026)']
+INFO:root:Found 3 URLs: ['/gagueira/', '/gentleman/', '/algoz/']
+INFO:root:Found 16 descriptions: ['substantivo feminino [Psicologia] Nome comum para ', 'Sinônimos:\n\ndisfemia', 'Classe gramatical:substantivo feminino']
+INFO:root:Found 3 dates: ['Palavra de Hoje (15/12/2026)', 'Palavra de Ontem (14/12/2026)', 'Palavra de Anteontem (13/12/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (14/12/2026)', ID=30f4a500ce45146f67a691b2b530a36d
-INFO:root:Processing entry 2: Title='Palavra de Ontem (13/12/2026)', ID=31cc7871e424afc9679a8f7aefbf84e9
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (12/12/2026)', ID=33a8b06dc22f68c97193d63f017f450c
+INFO:root:Processing entry 1: Title='Palavra de Hoje (15/12/2026)', ID=83fb92b975bac3d567ac3a3fd4248196
+INFO:root:Processing entry 2: Title='Palavra de Ontem (14/12/2026)', ID=c7ace49692f9f00851b9ba33a1e9aafb
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (13/12/2026)', ID=184f8d7293b2d613ee7ceeebb710e6b3
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (14/12/2026) - Significado completo de gentleman:
-INFO:root:🔹 URL: https://www.dicio.com.br/gentleman/
-INFO:root:🔹 Description: substantivo masculino Homem gentil, de boa educação e finos modos; cavalheiro.Aquele que é educado, cavalheiro: ele se comportava como um gentleman, um apaixonado pelas das artes e pela cultura elevada.Aquele que se comporta seguindo os preceitos da honra e da dignidade.Etimologia (origem da palavra gentleman). A palavra gentleman tem sua origem no inglês "gentleman", com o mesmo sentido.
+INFO:root:🔹 Title: Palavra de Hoje (15/12/2026) - Significado completo de gagueira:
+INFO:root:🔹 URL: https://www.dicio.com.br/gagueira/
+INFO:root:🔹 Description: substantivo feminino [Psicologia] Nome comum para disfemia, distúrbio da fala, caracterizado por contrações musculares que ocasionam repetições ou dificuldades na articulação e propagação verbal de sílabas ou palavras.Etimologia (origem da palavra gagueira). A palavra gagueira tem sua origem pela junção de gago, e do sufixo -eira.
  
 Sinônimos:
 
-educado, cavalheiro, refinado, delicado, bem-educado, fino, sofisticado 
+disfemia 
 
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (13/12/2026) - Significado completo de algoz:
-INFO:root:🔹 URL: https://www.dicio.com.br/algoz/
+INFO:root:🔹 Title: Palavra de Ontem (14/12/2026) - Significado completo de gentleman:
+INFO:root:🔹 URL: https://www.dicio.com.br/gentleman/
 INFO:root:🔹 Description: Sinônimos:
 
-educado, cavalheiro, refinado, delicado, bem-educado, fino, sofisticado
- 
-Antônimos:
-
-malcriado, grosseiro, rude 
-
+disfemia
+ Classe gramatical:substantivo feminino
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (12/12/2026) - Significado completo de cópula:
-INFO:root:🔹 URL: https://www.dicio.com.br/copula/
-INFO:root:🔹 Description: Antônimos:
-
-malcriado, grosseiro, rude
- Classe gramatical:substantivo masculino
+INFO:root:🔹 Title: Palavra de Anteontem (13/12/2026) - Significado completo de algoz:
+INFO:root:🔹 URL: https://www.dicio.com.br/algoz/
+INFO:root:🔹 Description: Classe gramatical:substantivo feminino
+ Sílabas:ga-guei-ra
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -48,43 +42,60 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 448949 characters
-INFO:root:HTML parsed, length: 435599 characters
-INFO:root:Found 1 titles: ['Provérbios 28:13']
-INFO:root:Found 1 URLs: ['/versiculo/proverbios_28_13/']
-INFO:root:Found 1 descriptions: ['Quem esconde os seus pecados\nnão prospera,\nmas que']
+INFO:root:Response length: 449031 characters
+INFO:root:HTML parsed, length: 435681 characters
+INFO:root:Found 1 titles: ['Efésios 4:25']
+INFO:root:Found 1 URLs: ['/versiculo/efesios_4_25/']
+INFO:root:Found 1 descriptions: ['Portanto, cada um de vocês deve abandonar a mentir']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Provérbios 28:13', ID=8acf5936d3534fd2309646ec457c0a6b
+INFO:root:Processing entry 1: Title='Efésios 4:25', ID=3c2fd06348394161f007716c84aa99f5
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Provérbios 28:13
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/proverbios_28_13/
-INFO:root:🔹 Description: Quem esconde os seus pecados
-não prospera,
-mas quem os confessa e os abandona
-encontra misericórdia. Provérbios 28:13
+INFO:root:🔹 Title: Efésios 4:25
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/efesios_4_25/
+INFO:root:🔹 Description: Portanto, cada um de vocês deve abandonar a mentira e falar a verdade ao seu próximo, pois todos somos membros de um mesmo corpo. Efésios 4:25
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 449167 characters
-INFO:root:HTML parsed, length: 436887 characters
-INFO:root:Found 3 titles: ['Salmo 105', 'Salmo 24', 'Salmo 7']
-INFO:root:Found 3 URLs: ['/salmos_105/', '/salmos_24/', '/salmos_7/']
-INFO:root:Found 3 descriptions: ['Deem graças ao Senhor,\nproclamem o seu nome;\ndivul', 'Do Senhor é a terra e tudo o que nela existe,\no mu', 'Senhor, meu Deus, em ti me refugio;\nsalva-me e liv']
-INFO:root:Found 3 dates: ['14 de Dezembro de 2026', '13 de Dezembro de 2026', '12 de Dezembro de 2026']
+INFO:root:Response length: 447675 characters
+INFO:root:HTML parsed, length: 435390 characters
+INFO:root:Found 3 titles: ['Salmo 15', 'Salmo 105', 'Salmo 24']
+INFO:root:Found 3 URLs: ['/salmos_15/', '/salmos_105/', '/salmos_24/']
+INFO:root:Found 3 descriptions: ['Senhor, quem habitará no teu santuário?\nQuem poder', 'Deem graças ao Senhor,\nproclamem o seu nome;\ndivul', 'Do Senhor é a terra e tudo o que nela existe,\no mu']
+INFO:root:Found 3 dates: ['15 de Dezembro de 2026', '14 de Dezembro de 2026', '13 de Dezembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 105', ID=6fafeb25d43075163de3a839b93cc4d1
-INFO:root:Processing entry 2: Title=' Salmo 24', ID=c31a58314d2016c8168b8f285dbb4196
-INFO:root:Processing entry 3: Title=' Salmo 7', ID=a897ce550100384a27b28e86a2eb72b4
+INFO:root:Processing entry 1: Title=' Salmo 15', ID=f1b4cf8b1d1a8ac86b6d53404ff1ea89
+INFO:root:Processing entry 2: Title=' Salmo 105', ID=6fafeb25d43075163de3a839b93cc4d1
+INFO:root:Processing entry 3: Title=' Salmo 24', ID=c31a58314d2016c8168b8f285dbb4196
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 15
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_15/
+INFO:root:🔹 Description: Senhor, quem habitará no teu santuário?
+Quem poderá morar no teu santo monte? 
+Aquele que é íntegro em sua conduta
+e pratica o que é justo;
+que de coração fala a verdade 
+e não usa a língua para difamar;
+que nenhum mal faz ao seu semelhante
+e não lança calúnia contra o seu próximo; 
+que rejeita quem merece desprezo,
+mas honra os que temem o Senhor;
+que mantém a sua palavra,
+mesmo quando sai prejudicado; 
+que não empresta o seu dinheiro visando a algum lucro
+nem aceita suborno contra o inocente.
+Quem assim procede
+nunca será abalado! 
+ Salmo 15
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 105
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_105/
 INFO:root:🔹 Description: Deem graças ao Senhor,
@@ -220,110 +231,78 @@ O Senhor dos Exércitos;
 ele é o Rei da glória! 
  Salmo 24
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 7
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_7/
-INFO:root:🔹 Description: Senhor, meu Deus, em ti me refugio;
-salva-me e livra-me de todos
-os que me perseguem, 
-para que, como leões,
-não me dilacerem nem me despedacem,
-sem que ninguém me livre. 
-Senhor, meu Deus, se assim procedi,
-se nas minhas mãos há injustiça, 
-se fiz algum mal a um amigo
-ou se poupei sem motivo o meu adversário, 
-persiga-me o meu inimigo até me alcançar,
-no chão me pisoteie e aniquile a minha vida,
-lançando a minha honra no pó. 
-Levanta-te, Senhor, na tua ira;
-ergue-te contra o furor dos meus adversários.
-Desperta-te, meu Deus! Ordena a justiça! 
-Reúnam-se os povos ao teu redor.
-Das alturas reina sobre eles. 
-O Senhor é quem julga os povos.
-Julga-me, Senhor, conforme a minha justiça,
-conforme a minha integridade. 
-Deus justo,
-que sondas a mente e o coração dos homens,
-dá fim à maldade dos ímpios
-e ao justo dá segurança. 
-O meu escudo está nas mãos de Deus,
-que salva o reto de coração. 
-Deus é um juiz justo,
-um Deus que manifesta cada dia o seu furor. 
-Se o homem não se arrepende,
-Deus afia a sua espada,
-arma o seu arco e o aponta, 
-prepara as suas armas mortais
-e faz de suas setas flechas flamejantes. 
-Quem gera a maldade concebe sofrimento
-e dá à luz a desilusão. 
-Quem cava um buraco e o aprofunda
-cairá nessa armadilha que fez. 
-Sua maldade se voltará contra ele;
-sua violência cairá sobre a sua própria cabeça. 
-Darei graças ao Senhor por sua justiça;
-ao nome do Senhor Altíssimo
-cantarei louvores. 
- Salmo 7
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 449473 characters
-INFO:root:HTML parsed, length: 436553 characters
-INFO:root:Found 3 titles: ['Você não precisa lutar sozinho contra a tentação', 'Receba o Toque de Deus na Sua Vida', 'Guarde no coração, como Maria']
+INFO:root:Response length: 449452 characters
+INFO:root:HTML parsed, length: 436522 characters
+INFO:root:Found 3 titles: ['Uma rocha mais alta do que você', 'Você não precisa lutar sozinho contra a tentação', 'Receba o Toque de Deus na Sua Vida']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['E não nos deixes cair em tentação, mas livra-nos d', 'Na vida, nós desenvolvemos relacionamentos com out', 'Maria, porém, guardava todas essas coisas e sobre ']
-INFO:root:Found 1 dates: ['Segunda, 14 de dezembro de 2026']
+INFO:root:Found 3 descriptions: ['Desde os confins da terra eu clamo a ti com o cora', 'E não nos deixes cair em tentação, mas livra-nos d', 'Na vida, nós desenvolvemos relacionamentos com out']
+INFO:root:Found 1 dates: ['Terça, 15 de dezembro de 2026']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Você não precisa lutar sozinho contra a tentação', ID=39037b756f532721398f34525d433e66
+INFO:root:Processing entry 1: Title='Uma rocha mais alta do que você', ID=218ef392dce096d758594ab287c75773
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Você não precisa lutar sozinho contra a tentação - Palavra de Hoje
+INFO:root:🔹 Title: Uma rocha mais alta do que você - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: E não nos deixes cair em tentação, mas livra-nos do mal, porque teu é o Reino, o poder e a glória para sempre. Amém.
-- Mateus 6:13
+INFO:root:🔹 Description: Desde os confins da terra eu clamo a ti com o coração abatido; põe-me a salvo na rocha mais alta do que eu.
+- Salmos 61:2
 
-A tentação muitas vezes se apresenta de forma sutil. Ela não chega de uma vez, mas tenta enfraquecer sua resistência aos poucos, explorando cansaço, emoções e momentos de distração. Por isso, confiar apenas na própria força não é suficiente.
-Deus não te chama para essa luta sozinho. Ele te convida a depender d’Ele em cada passo. A oração não é apenas um hábito espiritual, mas uma forma de reconhecer que você precisa da ajuda do Senhor para permanecer firme.
-
-Não sobreveio a vocês tentação que não fosse comum aos homens. E Deus é fiel; ele não permitirá que vocês sejam tentados além do que podem suportar. Mas, quando forem tentados, ele mesmo providenciará um escape, para que o possam suportar.
-- 1 Coríntios 10:13
-
-Isso significa que nenhuma tentação que chega até você é maior do que a graça de Deus que sustenta você. Mesmo quando a luta parece intensa, existe um caminho de escape preparado pelo Senhor.
-Quando você ora, algo muda dentro de você. O coração se fortalece, a mente ganha clareza e a vontade de ceder perde força. Deus não apenas remove a tentação, mas também fortalece você para resistir.
-
-Portanto, submetam-se a Deus. Resistam ao Diabo, e ele fugirá de vocês.
-- Tiago 4:7
-
-Você não precisa vencer sozinho. Em Cristo, você encontra poder para resistir, sabedoria para evitar o erro e graça para recomeçar quando necessário. Deus é mais forte do que qualquer tentação que você enfrenta.
-Hoje, escolha depender do Senhor. Ele continua sendo sua proteção, sua força e seu caminho de vitória.
-Veja também: versículos sobre a proteção de Deus.
+Davi se sentia nos confins da terra quando escreveu este salmo, longe de tudo e com o coração abatido. Mesmo dali, do lugar mais distante que conseguia imaginar, ele clamou a Deus.
+O pedido dele chama a atenção de quem lê com calma. Davi não pede força para subir sozinho até um lugar seguro. Ele pede que Deus o coloque numa rocha mais alta do que ele.
+Quando o problema é maior do que você, Deus é a rocha que você não alcança sozinho. Há dias em que não dá para escalar nada. Falta fôlego, falta coragem e às vezes falta até vontade de orar.
+Nesses dias, basta clamar, mesmo com o coração cansado e com poucas palavras. O versículo seguinte lembra que Deus já tinha sido refúgio antes, uma torre forte contra o inimigo. Ele pode levar você de novo a um lugar seguro ainda hoje, do jeito dele.
+Ninguém precisa estar perto de casa para ser ouvido por Deus. Davi orou do fim do mapa, e o Senhor continuava ao alcance de um clamor sincero.
+Para hoje: Oração e versículos para quando você precisa de ajuda
  
-E não nos deixes cair em tentação, mas livra-nos do mal, porque teu é o Reino, o poder e a glória para sempre. Amém.
-- Mateus 6:13
+Desde os confins da terra eu clamo a ti com o coração abatido; põe-me a salvo na rocha mais alta do que eu.
+- Salmos 61:2
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 461592 characters
-INFO:root:HTML parsed, length: 448229 characters
-INFO:root:Found 3 titles: ['Vencendo vem Jesus', 'Sendo rico, se fez pobre', 'Levante-se e coma']
-INFO:root:Found 5 URLs: ['/palavra_do_dia_fortaleca_sua_fe_hoje/', '/verdadeiro_significado_do_natal/', '/versiculos_sobre_a_graca_de_deus/']
-INFO:root:Found 3 descriptions: ['Eis que ele vem\ncom as nuvens,\ne todo olho o verá,', 'Pois vocês conhecem a graça de nosso Senhor Jesus ', 'e entrou no deserto, caminhando um dia. Chegou a u']
-INFO:root:Found 3 dates: ['DEZEMBRO\n\n14\nSEGUNDA', 'DEZEMBRO\n\n13\nDOMINGO', 'DEZEMBRO\n\n12\nSÁBADO']
+INFO:root:Response length: 460941 characters
+INFO:root:HTML parsed, length: 447582 characters
+INFO:root:Found 3 titles: ['Na palavra de Deus encontro esperança', 'Vencendo vem Jesus', 'Sendo rico, se fez pobre']
+INFO:root:Found 4 URLs: ['/planos_de_leitura_da_biblia/', '/palavra_do_dia_fortaleca_sua_fe_hoje/', '/verdadeiro_significado_do_natal/']
+INFO:root:Found 3 descriptions: ['Tu és o meu abrigo e o meu escudo; e na tua palavr', 'Eis que ele vem\ncom as nuvens,\ne todo olho o verá,', 'Pois vocês conhecem a graça de nosso Senhor Jesus ']
+INFO:root:Found 3 dates: ['DEZEMBRO\n\n15\nTERÇA', 'DEZEMBRO\n\n14\nSEGUNDA', 'DEZEMBRO\n\n13\nDOMINGO']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Vencendo vem Jesus', ID=680b13377efbb0b68b5d611314dbbd23
-INFO:root:Processing entry 2: Title='Sendo rico, se fez pobre', ID=5f8a39923f8ff098e7287667a2b7acd3
-INFO:root:Processing entry 3: Title='Levante-se e coma', ID=af85ec5ac4f77e83ff66467e36c7a192
+INFO:root:Processing entry 1: Title='Na palavra de Deus encontro esperança', ID=756ab9e5c746b94dbe9c5d5ac9aab802
+INFO:root:Processing entry 2: Title='Vencendo vem Jesus', ID=680b13377efbb0b68b5d611314dbbd23
+INFO:root:Processing entry 3: Title='Sendo rico, se fez pobre', ID=5f8a39923f8ff098e7287667a2b7acd3
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title: Na palavra de Deus encontro esperança
+INFO:root:🔹 URL: https://www.bibliaon.com/planos_de_leitura_da_biblia/
+INFO:root:🔹 Description: Tu és o meu abrigo e o meu escudo; e na tua palavra depositei a minha esperança.
+- Salmos 119:114
+
+A Palavra de Deus é o nosso escudo, a Bíblia é um abrigo nos momentos de dificuldades. A nossa fé deve ser alimentada por meio da Palavra viva.
+Quando ouvimos a Deus, deixamos de ouvir o mundo. Infelizmente, o mundo muitas vezes anuncia o medo, a insegurança e a confusão. Já as Escrituras proclamam a salvação em Cristo, revelam o amor de Deus e fortalecem o nosso coração com esperança. Quanto mais nos alimentamos da Palavra, menos espaço damos às vozes que tentam enfraquecer a nossa fé.
+Devemos depositar as nossas esperanças em Deus e na Sua Palavra. Dessa forma, permanecemos firmes, pois todas as coisas passam, mas a Palavra do Senhor permanece para sempre. Ela não muda com o tempo, não perde a sua autoridade e continua sendo fonte de direção para aqueles que desejam viver segundo a vontade de Deus.
+A Bíblia também é uma poderosa arma de defesa espiritual. Quando Jesus foi tentado no deserto, respondeu a cada investida do inimigo com as Escrituras. Isso nos ensina que conhecer a Palavra nos fortalece para resistir às tentações, vencer as dúvidas e permanecer fiéis ao Senhor. Uma fé alimentada diariamente pela Bíblia torna-se mais firme diante das adversidades.
+Não deixe que a correria da vida afaste você desse alimento espiritual. Reserve alguns minutos todos os dias para ler, meditar e colocar em prática aquilo que Deus ensina.
+A palavra ilumina o caminho, consola nas aflições, corrige com amor e fortalece a esperança. Quem faz dela seu abrigo encontra segurança mesmo em meio às tempestades da vida, porque sabe que o Senhor jamais abandona aqueles que confiam nele.
+Tenha seu escudo em mãos!
+
+Cultive o hábito diário de ler as Escrituras. Se precisar, utilize um plano de leitura.
+Compartilhe a Palavra de Deus com sua família e incentive outros a conhecê-la.
+Leia a Bíblia com expectativa, crendo que Deus falará ao seu coração.
+Coloque em prática o que aprender, permitindo que a Palavra transforme sua vida.
+
+Para orar:
+
+Senhor Deus, em Ti confio. Tua Palavra é o meu abrigo, o meu escudo e a minha esperança. Fortalece a minha fé e ajuda-me a permanecer firme diante das dificuldades. Que eu tenha prazer em meditar nas Escrituras todos os dias e viver de acordo com a Tua vontade. Em nome de Jesus, amém.
+
+Veja também: planos de leitura da Bíblia.
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Vencendo vem Jesus
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia_fortaleca_sua_fe_hoje/
 INFO:root:🔹 Description: Eis que ele vem
@@ -382,34 +361,6 @@ Veja também:
 O verdadeiro significado do Natal
 Versículos sobre a graça de Deus
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Levante-se e coma
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculos_sobre_a_graca_de_deus/
-INFO:root:🔹 Description: e entrou no deserto, caminhando um dia. Chegou a um pé de giesta, sentou-se debaixo dele e orou, pedindo a morte: "Já tive o bastante, Senhor. Tira a minha vida; não sou melhor do que os meus antepassados". Depois se deitou debaixo da árvore e dormiu. De repente um anjo tocou nele e disse: "Levante-se e coma". Elias olhou ao redor e ali, junto à sua cabeça, havia um pão assado sobre brasas quentes e um jarro de água. Ele comeu, bebeu e deitou-se de novo. O anjo do Senhor voltou, tocou nele e disse: "Levante-se e coma, pois a sua viagem será muito longa". Então ele se levantou, comeu e bebeu. Fortalecido com aquela comida, viajou quarenta dias e quarenta noites, até chegar a Horebe, o monte de Deus.
-- 1 Reis 19:4-8
-
-Elias tinha acabado de ver fogo descer do céu no monte Carmelo. Pouco depois, uma ameaça de Jezabel bastou para ele fugir. Caminhou um dia inteiro pelo deserto, sentou-se debaixo de uma árvore e disse a Deus que já tinha tido o bastante.
-Quem já chegou ao fim das próprias forças entende essa frase. Às vezes o cansaço vem logo depois de uma grande vitória, quando o corpo cobra tudo o que deu. Elias estava esgotado, com medo e sozinho, e falou com Deus do jeito que estava.
-O que Deus fez em seguida surpreende. Ele não deu um sermão a Elias nem cobrou mais fé. Mandou um anjo com pão quente e um jarro de água, e deixou o profeta dormir de novo.
-Antes de falar com Elias sobre o futuro, Deus cuidou do corpo cansado dele. Só depois da segunda refeição veio a viagem até Horebe, onde o Senhor falaria com ele. Comida, sono e presença vieram primeiro.
-Muitos de nós tratamos o cansaço como sinal de fé fraca. Achamos que basta orar mais ou se esforçar mais. A história de Elias mostra um Deus que conhece os limites do corpo que ele mesmo criou e que não despreza a necessidade de parar.
-O anjo também disse algo honesto: "a sua viagem será muito longa". Deus não prometeu um caminho curto a Elias. Deu a ele o que precisava para a etapa seguinte, e depois para a outra.
-Se hoje o peso parece grande demais, ou se você sente algo parecido com o que Elias sentiu debaixo da giesta, não carregue isso em silêncio. Deus vê o seu cansaço e cuida de você um passo de cada vez.
-Receba o cuidado de Deus hoje
-
-Planeje dormir mais cedo esta noite e entregue a Deus o que ficou por fazer.
-Faça uma refeição com calma, sem tela, e agradeça a Deus por ela.
-Conte a Deus, com palavras simples, o que pesa em você hoje, como Elias fez.
-Se o desânimo estiver forte, fale ainda hoje com alguém de confiança, um pastor ou um profissional de saúde.
-
-Para orar:
-
-Senhor, Tu cuidaste de Elias quando ele não tinha mais forças. Eu também tenho limites, e Tu conheces cada um deles. Ensina-me a receber o descanso e o pão de cada dia como presentes Teus. Dá-me forças para a parte do caminho que está à minha frente hoje. Obrigado porque não preciso esconder de Ti o meu cansaço. Em nome de Jesus, amém.
-
-Veja também:
-
-A história do profeta Elias
-Versículos para quem está cansado e desanimado
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://pt.wikipedia.org/wiki/Wikipédia:Página_principal - Status Code: 403
 INFO:root:Response length: 126 characters
@@ -439,15 +390,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  57 ++--
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  50 +++---
  feeds/devocional_de_hoje/feed.json        |  12 +-
- feeds/palavra_biblica_do_dia/atom.xml     |  31 ++-
+ feeds/palavra_biblica_do_dia/atom.xml     |  31 ++--
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
- feeds/palavra_do_dia/atom.xml             |  16 +-
- feeds/palavra_do_dia/feed.json            |  24 +-
- feeds/salmo_do_dia/atom.xml               | 230 +++++++--------
+ feeds/palavra_do_dia/atom.xml             |  18 +-
+ feeds/palavra_do_dia/feed.json            |  24 +--
+ feeds/salmo_do_dia/atom.xml               |  65 ++-----
  feeds/salmo_do_dia/feed.json              |  12 +-
  "feeds/vers\303\255culo_do_dia/atom.xml"  |   5 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 445 ++++++++++++++----------------
- 11 files changed, 404 insertions(+), 442 deletions(-)
+ output.log                                | 281 ++++++++++++------------------
+ 11 files changed, 201 insertions(+), 311 deletions(-)
