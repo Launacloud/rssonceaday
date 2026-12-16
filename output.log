@@ -1,40 +1,40 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 234097 characters
-INFO:root:HTML parsed, length: 206644 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (15/12/2026)', 'Palavra de Ontem (14/12/2026)', 'Palavra de Anteontem (13/12/2026)']
-INFO:root:Found 3 URLs: ['/gagueira/', '/gentleman/', '/algoz/']
-INFO:root:Found 16 descriptions: ['substantivo feminino [Psicologia] Nome comum para ', 'Sinônimos:\n\ndisfemia', 'Classe gramatical:substantivo feminino']
-INFO:root:Found 3 dates: ['Palavra de Hoje (15/12/2026)', 'Palavra de Ontem (14/12/2026)', 'Palavra de Anteontem (13/12/2026)']
+INFO:root:Response length: 233777 characters
+INFO:root:HTML parsed, length: 206507 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (16/12/2026)', 'Palavra de Ontem (15/12/2026)', 'Palavra de Anteontem (14/12/2026)']
+INFO:root:Found 3 URLs: ['/clima/', '/gagueira/', '/gentleman/']
+INFO:root:Found 15 descriptions: ['substantivo masculino Conjunto dos fenômenos meteo', 'Sinônimos:\n\ntempo, meio, região, céu, sítio, ambie', 'Classe gramatical:substantivo masculino']
+INFO:root:Found 3 dates: ['Palavra de Hoje (16/12/2026)', 'Palavra de Ontem (15/12/2026)', 'Palavra de Anteontem (14/12/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (15/12/2026)', ID=83fb92b975bac3d567ac3a3fd4248196
-INFO:root:Processing entry 2: Title='Palavra de Ontem (14/12/2026)', ID=c7ace49692f9f00851b9ba33a1e9aafb
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (13/12/2026)', ID=184f8d7293b2d613ee7ceeebb710e6b3
+INFO:root:Processing entry 1: Title='Palavra de Hoje (16/12/2026)', ID=6392507046c1d3f61c886656e203b769
+INFO:root:Processing entry 2: Title='Palavra de Ontem (15/12/2026)', ID=e0e935149c78b172303b114f9339bfeb
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (14/12/2026)', ID=d39bd2295dc5be6514550452d1f7729c
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (15/12/2026) - Significado completo de gagueira:
-INFO:root:🔹 URL: https://www.dicio.com.br/gagueira/
-INFO:root:🔹 Description: substantivo feminino [Psicologia] Nome comum para disfemia, distúrbio da fala, caracterizado por contrações musculares que ocasionam repetições ou dificuldades na articulação e propagação verbal de sílabas ou palavras.Etimologia (origem da palavra gagueira). A palavra gagueira tem sua origem pela junção de gago, e do sufixo -eira.
+INFO:root:🔹 Title: Palavra de Hoje (16/12/2026) - Significado completo de clima:
+INFO:root:🔹 URL: https://www.dicio.com.br/clima/
+INFO:root:🔹 Description: substantivo masculino Conjunto dos fenômenos meteorológicos (temperatura, pressão atmosférica, ventos, precipitações etc.) que caracterizam uma região, tendo em conta o modo como influenciam a vida neste lugar.Região que pode ser definida a partir das suas condições climáticas.[Geografia] Área do planeta Terra que está entre dois círculos paralelos, sendo limitada por eles.[Figurado] Sensação provocada pela sucessão de ações, comportamentos, palavras, circunstâncias, condições; atmosfera: o clima da reunião de família ficou insuportável.Etimologia (origem da palavra clima). A palavra clima deriva do francês “climat”, pelo latim “clima,atis”, do grego “klíma,atos”, que significa posição inclinada de um ponto no planeta, limitado pela distância entre o equador e um dos polos, relativamente ao Sol.
  
 Sinônimos:
 
-disfemia 
+tempo, meio, região, céu, sítio, ambiente, atmosfera, plaga 
 
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (14/12/2026) - Significado completo de gentleman:
-INFO:root:🔹 URL: https://www.dicio.com.br/gentleman/
+INFO:root:🔹 Title: Palavra de Ontem (15/12/2026) - Significado completo de gagueira:
+INFO:root:🔹 URL: https://www.dicio.com.br/gagueira/
 INFO:root:🔹 Description: Sinônimos:
 
-disfemia
- Classe gramatical:substantivo feminino
+tempo, meio, região, céu, sítio, ambiente, atmosfera, plaga
+ Classe gramatical:substantivo masculino
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (13/12/2026) - Significado completo de algoz:
-INFO:root:🔹 URL: https://www.dicio.com.br/algoz/
-INFO:root:🔹 Description: Classe gramatical:substantivo feminino
- Sílabas:ga-guei-ra
+INFO:root:🔹 Title: Palavra de Anteontem (14/12/2026) - Significado completo de gentleman:
+INFO:root:🔹 URL: https://www.dicio.com.br/gentleman/
+INFO:root:🔹 Description: Classe gramatical:substantivo masculino
+ Sílabas:cli-ma
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -42,40 +42,73 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 449031 characters
-INFO:root:HTML parsed, length: 435681 characters
-INFO:root:Found 1 titles: ['Efésios 4:25']
-INFO:root:Found 1 URLs: ['/versiculo/efesios_4_25/']
-INFO:root:Found 1 descriptions: ['Portanto, cada um de vocês deve abandonar a mentir']
+INFO:root:Response length: 448788 characters
+INFO:root:HTML parsed, length: 435438 characters
+INFO:root:Found 1 titles: ['Salmos 37:4']
+INFO:root:Found 1 URLs: ['/versiculo/salmos_37_4/']
+INFO:root:Found 1 descriptions: ['Deleite-se no Senhor,\ne ele atenderá aos desejos d']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Efésios 4:25', ID=3c2fd06348394161f007716c84aa99f5
+INFO:root:Processing entry 1: Title='Salmos 37:4', ID=4693536afa6a5e25dce6631632079d83
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Efésios 4:25
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/efesios_4_25/
-INFO:root:🔹 Description: Portanto, cada um de vocês deve abandonar a mentira e falar a verdade ao seu próximo, pois todos somos membros de um mesmo corpo. Efésios 4:25
+INFO:root:🔹 Title: Salmos 37:4
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/salmos_37_4/
+INFO:root:🔹 Description: Deleite-se no Senhor,
+e ele atenderá aos desejos do seu coração. Salmos 37:4
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 447675 characters
-INFO:root:HTML parsed, length: 435390 characters
-INFO:root:Found 3 titles: ['Salmo 15', 'Salmo 105', 'Salmo 24']
-INFO:root:Found 3 URLs: ['/salmos_15/', '/salmos_105/', '/salmos_24/']
-INFO:root:Found 3 descriptions: ['Senhor, quem habitará no teu santuário?\nQuem poder', 'Deem graças ao Senhor,\nproclamem o seu nome;\ndivul', 'Do Senhor é a terra e tudo o que nela existe,\no mu']
-INFO:root:Found 3 dates: ['15 de Dezembro de 2026', '14 de Dezembro de 2026', '13 de Dezembro de 2026']
+INFO:root:Response length: 448325 characters
+INFO:root:HTML parsed, length: 436040 characters
+INFO:root:Found 3 titles: ['Salmo 2', 'Salmo 15', 'Salmo 105']
+INFO:root:Found 3 URLs: ['/salmos_2/', '/salmos_15/', '/salmos_105/']
+INFO:root:Found 3 descriptions: ['Por que se amotinam as nações\ne os povos tramam em', 'Senhor, quem habitará no teu santuário?\nQuem poder', 'Deem graças ao Senhor,\nproclamem o seu nome;\ndivul']
+INFO:root:Found 3 dates: ['16 de Dezembro de 2026', '15 de Dezembro de 2026', '14 de Dezembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 15', ID=f1b4cf8b1d1a8ac86b6d53404ff1ea89
-INFO:root:Processing entry 2: Title=' Salmo 105', ID=6fafeb25d43075163de3a839b93cc4d1
-INFO:root:Processing entry 3: Title=' Salmo 24', ID=c31a58314d2016c8168b8f285dbb4196
+INFO:root:Processing entry 1: Title=' Salmo 2', ID=01264067e53eb9a2e82de4a249ea541d
+INFO:root:Processing entry 2: Title=' Salmo 15', ID=f1b4cf8b1d1a8ac86b6d53404ff1ea89
+INFO:root:Processing entry 3: Title=' Salmo 105', ID=6fafeb25d43075163de3a839b93cc4d1
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 2
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_2/
+INFO:root:🔹 Description: Por que se amotinam as nações
+e os povos tramam em vão? 
+Os reis da terra tomam posição
+e os governantes conspiram unidos
+contra o Senhor e contra o seu ungido,
+e dizem: 
+"Façamos em pedaços as suas correntes,
+lancemos de nós as suas algemas!" 
+Do seu trono nos céus o Senhor põe-se a rir e caçoa deles. 
+Em sua ira os repreende
+e em seu furor os aterroriza, dizendo: 
+"Eu mesmo estabeleci o meu rei
+em Sião, no meu santo monte". 
+Proclamarei o decreto do Senhor:
+Ele me disse: "Tu és meu filho;
+eu hoje te gerei. 
+Pede-me, e te darei as nações como herança
+e os confins da terra como tua propriedade. 
+Tu as quebrarás com vara de ferro
+e as despedaçarás como a um vaso de barro". 
+Por isso, ó reis, sejam prudentes;
+aceitem a advertência, autoridades da terra. 
+Adorem o Senhor com temor;
+exultem com tremor. 
+Beijem o filho, para que ele não se ire
+e vocês não sejam destruídos de repente,
+pois num instante acende-se a sua ira.
+Como são felizes todos os que nele se refugiam! 
+ Salmo 2
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 15
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_15/
 INFO:root:🔹 Description: Senhor, quem habitará no teu santuário?
@@ -201,86 +234,89 @@ e guardassem as suas leis.
 Aleluia! 
  Salmo 105
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 24
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_24/
-INFO:root:🔹 Description: Do Senhor é a terra e tudo o que nela existe,
-o mundo e os que nele vivem; 
-pois foi ele quem a estabeleceu sobre os mares
-e a firmou sobre as águas. 
-Quem poderá subir o monte do Senhor?
-Quem poderá entrar no seu Santo Lugar? 
-Aquele que tem as mãos limpas
-e o coração puro,
-que não recorre aos ídolos
-nem jura por deuses falsos. 
-Ele receberá bênçãos do Senhor,
-e Deus, o seu Salvador, lhe fará justiça. 
-São assim aqueles que o buscam,
-que buscam a tua face, ó Deus de Jacó. 
-Abram-se, ó portais;
-abram-se, ó portas antigas,
-para que o Rei da glória entre. 
-Quem é o Rei da glória?
-O Senhor forte e valente,
-o Senhor valente nas guerras. 
-Abram-se, ó portais;
-abram-se, ó portas antigas,
-para que o Rei da glória entre. 
-Quem é esse Rei da glória?
-O Senhor dos Exércitos;
-ele é o Rei da glória! 
- Salmo 24
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 449452 characters
-INFO:root:HTML parsed, length: 436522 characters
-INFO:root:Found 3 titles: ['Uma rocha mais alta do que você', 'Você não precisa lutar sozinho contra a tentação', 'Receba o Toque de Deus na Sua Vida']
+INFO:root:Response length: 449585 characters
+INFO:root:HTML parsed, length: 436558 characters
+INFO:root:Found 3 titles: ['Jesus restaura quem falhou', 'Uma rocha mais alta do que você', 'Você não precisa lutar sozinho contra a tentação']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['Desde os confins da terra eu clamo a ti com o cora', 'E não nos deixes cair em tentação, mas livra-nos d', 'Na vida, nós desenvolvemos relacionamentos com out']
-INFO:root:Found 1 dates: ['Terça, 15 de dezembro de 2026']
+INFO:root:Found 3 descriptions: ['Depois de comerem, Jesus perguntou a Simão Pedro: ', 'Desde os confins da terra eu clamo a ti com o cora', 'E não nos deixes cair em tentação, mas livra-nos d']
+INFO:root:Found 1 dates: ['Quarta, 16 de dezembro de 2026']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Uma rocha mais alta do que você', ID=218ef392dce096d758594ab287c75773
+INFO:root:Processing entry 1: Title='Jesus restaura quem falhou', ID=75fa4d7b7e8a6428ba3faaf076f58363
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Uma rocha mais alta do que você - Palavra de Hoje
+INFO:root:🔹 Title: Jesus restaura quem falhou - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: Desde os confins da terra eu clamo a ti com o coração abatido; põe-me a salvo na rocha mais alta do que eu.
-- Salmos 61:2
+INFO:root:🔹 Description: Depois de comerem, Jesus perguntou a Simão Pedro: "Simão, filho de João, você me ama mais do que estes?" Disse ele: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Cuide dos meus cordeiros". Novamente Jesus disse: "Simão, filho de João, você me ama?" Ele respondeu: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Pastoreie as minhas ovelhas". Pela terceira vez, ele lhe disse: "Simão, filho de João, você me ama?" Pedro ficou magoado por Jesus lhe ter perguntado pela terceira vez "Você me ama?" e lhe disse: "Senhor, tu sabes todas as coisas e sabes que te amo". Disse-lhe Jesus: "Cuide das minhas ovelhas.
+- João 21:15-17
 
-Davi se sentia nos confins da terra quando escreveu este salmo, longe de tudo e com o coração abatido. Mesmo dali, do lugar mais distante que conseguia imaginar, ele clamou a Deus.
-O pedido dele chama a atenção de quem lê com calma. Davi não pede força para subir sozinho até um lugar seguro. Ele pede que Deus o coloque numa rocha mais alta do que ele.
-Quando o problema é maior do que você, Deus é a rocha que você não alcança sozinho. Há dias em que não dá para escalar nada. Falta fôlego, falta coragem e às vezes falta até vontade de orar.
-Nesses dias, basta clamar, mesmo com o coração cansado e com poucas palavras. O versículo seguinte lembra que Deus já tinha sido refúgio antes, uma torre forte contra o inimigo. Ele pode levar você de novo a um lugar seguro ainda hoje, do jeito dele.
-Ninguém precisa estar perto de casa para ser ouvido por Deus. Davi orou do fim do mapa, e o Senhor continuava ao alcance de um clamor sincero.
-Para hoje: Oração e versículos para quando você precisa de ajuda
+Pedro tinha negado Jesus três vezes, perto de uma fogueira, na noite em que ele foi preso. Agora, depois da ressurreição, os dois estão de novo perto de um fogo, na beira do mar da Galileia. E Jesus faz a Pedro três perguntas.
+Ele não cobra explicações nem repete a falha em voz alta na frente dos outros. Pergunta apenas se Pedro o ama. A cada resposta, devolve a Pedro uma tarefa que mostra confiança: cuidar das ovelhas.
+Jesus chama de volta quem falhou e confia de novo uma missão a essa pessoa. Pedro ficou magoado com a terceira pergunta, porque doía lembrar daquela noite. Foi justamente naquela dor que ele saiu restaurado.
+Pedro respondeu com sinceridade, sem prometer mais do que podia cumprir. "Tu sabes todas as coisas" é a frase de quem já não tem nada a esconder.
+Talvez você carregue uma falha que ainda dói quando alguém toca no assunto. Jesus conhece a história inteira, como conhecia a de Pedro. Ele pergunta a você hoje, com a mesma calma de quem já perdoou: você me ama?
+Veja também:
+
+Pedro nega Jesus três vezes
+A história do apóstolo Pedro
  
-Desde os confins da terra eu clamo a ti com o coração abatido; põe-me a salvo na rocha mais alta do que eu.
-- Salmos 61:2
+Pedro nega Jesus três vezes
+A história do apóstolo Pedro
+
+ 
+Depois de comerem, Jesus perguntou a Simão Pedro: "Simão, filho de João, você me ama mais do que estes?" Disse ele: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Cuide dos meus cordeiros". Novamente Jesus disse: "Simão, filho de João, você me ama?" Ele respondeu: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Pastoreie as minhas ovelhas". Pela terceira vez, ele lhe disse: "Simão, filho de João, você me ama?" Pedro ficou magoado por Jesus lhe ter perguntado pela terceira vez "Você me ama?" e lhe disse: "Senhor, tu sabes todas as coisas e sabes que te amo". Disse-lhe Jesus: "Cuide das minhas ovelhas.
+- João 21:15-17
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 460941 characters
-INFO:root:HTML parsed, length: 447582 characters
-INFO:root:Found 3 titles: ['Na palavra de Deus encontro esperança', 'Vencendo vem Jesus', 'Sendo rico, se fez pobre']
-INFO:root:Found 4 URLs: ['/planos_de_leitura_da_biblia/', '/palavra_do_dia_fortaleca_sua_fe_hoje/', '/verdadeiro_significado_do_natal/']
-INFO:root:Found 3 descriptions: ['Tu és o meu abrigo e o meu escudo; e na tua palavr', 'Eis que ele vem\ncom as nuvens,\ne todo olho o verá,', 'Pois vocês conhecem a graça de nosso Senhor Jesus ']
-INFO:root:Found 3 dates: ['DEZEMBRO\n\n15\nTERÇA', 'DEZEMBRO\n\n14\nSEGUNDA', 'DEZEMBRO\n\n13\nDOMINGO']
+INFO:root:Response length: 460942 characters
+INFO:root:HTML parsed, length: 447584 characters
+INFO:root:Found 3 titles: ['Sentar no chão com quem sofre', 'Na palavra de Deus encontro esperança', 'Vencendo vem Jesus']
+INFO:root:Found 4 URLs: ['/historia_de_jo/', '/mensagem_de_luto_evangelico/', '/planos_de_leitura_da_biblia/']
+INFO:root:Found 3 descriptions: ['Depois os três se assentaram no chão com ele, dura', 'Tu és o meu abrigo e o meu escudo; e na tua palavr', 'Eis que ele vem\ncom as nuvens,\ne todo olho o verá,']
+INFO:root:Found 3 dates: ['DEZEMBRO\n\n16\nQUARTA', 'DEZEMBRO\n\n15\nTERÇA', 'DEZEMBRO\n\n14\nSEGUNDA']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Na palavra de Deus encontro esperança', ID=756ab9e5c746b94dbe9c5d5ac9aab802
-INFO:root:Processing entry 2: Title='Vencendo vem Jesus', ID=680b13377efbb0b68b5d611314dbbd23
-INFO:root:Processing entry 3: Title='Sendo rico, se fez pobre', ID=5f8a39923f8ff098e7287667a2b7acd3
+INFO:root:Processing entry 1: Title='Sentar no chão com quem sofre', ID=85984999a7459424978f01a34ed23576
+INFO:root:Processing entry 2: Title='Na palavra de Deus encontro esperança', ID=756ab9e5c746b94dbe9c5d5ac9aab802
+INFO:root:Processing entry 3: Title='Vencendo vem Jesus', ID=680b13377efbb0b68b5d611314dbbd23
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title: Sentar no chão com quem sofre
+INFO:root:🔹 URL: https://www.bibliaon.com/historia_de_jo/
+INFO:root:🔹 Description: Depois os três se assentaram no chão com ele, durante sete dias e sete noites. Ninguém lhe disse uma palavra, pois viam como era grande o seu sofrimento.
+- Jó 2:13
+
+Jó perdeu os filhos, os bens e a saúde em pouco tempo. Sentado entre as cinzas, raspava as feridas com um caco de louça. Foi assim que os três amigos o encontraram, tão mudado que mal o reconheceram.
+Eles choraram alto, rasgaram o manto e jogaram terra na cabeça, como se fazia em tempos de luto. Depois fizeram algo raro: sentaram no chão com ele e ficaram. Durante sete dias e sete noites, ninguém disse uma palavra sequer.
+Muita gente lembra desses amigos só pelos discursos que vieram depois, capítulo após capítulo, tentando explicar a dor de Jó. No fim do livro, Deus diz que eles não falaram o que era certo a seu respeito. Os sete dias de silêncio foram o melhor que eles fizeram.
+Às vezes a presença ajuda mais do que qualquer resposta. Quem está de luto, doente ou com a vida desabando raramente precisa de uma explicação naquele momento. Precisa saber que não está sozinho no chão.
+Os amigos de Jó erraram quando começaram a falar, porque quiseram encaixar a dor dele numa regra. Achavam que quem sofre deve ter feito algo errado. Essa ideia ainda machuca muita gente que está passando por um momento difícil.
+Deus também age assim conosco. Em Jesus, ele veio morar entre nós e chorou diante do túmulo de um amigo, como conta João 11. Ele sabe o que é sentar perto da dor.
+Seja presença para alguém
+
+Pense em uma pessoa que está passando por uma perda e mande hoje uma mensagem curta, sem conselhos.
+Se puder, faça uma visita e passe mais tempo ouvindo do que falando.
+Evite frases prontas enquanto a dor do outro ainda está aberta.
+
+Para orar:
+
+Senhor, obrigado porque tu não me deixas sozinho nos dias difíceis. Ensina-me a ser presença para quem sofre, com mais ouvidos do que palavras. Guarda a minha boca de respostas apressadas. Coloca no meu caminho quem precisa de companhia e dá-me coragem para ficar ao lado dessa pessoa. Em nome de Jesus, amém.
+
+Veja também:
+
+A história de Jó
+Mensagens de conforto para quem está de luto
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Na palavra de Deus encontro esperança
-INFO:root:🔹 URL: https://www.bibliaon.com/planos_de_leitura_da_biblia/
+INFO:root:🔹 URL: https://www.bibliaon.com/mensagem_de_luto_evangelico/
 INFO:root:🔹 Description: Tu és o meu abrigo e o meu escudo; e na tua palavra depositei a minha esperança.
 - Salmos 119:114
 
@@ -304,7 +340,7 @@ Senhor Deus, em Ti confio. Tua Palavra é o meu abrigo, o meu escudo e a minha e
 Veja também: planos de leitura da Bíblia.
 INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Vencendo vem Jesus
-INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia_fortaleca_sua_fe_hoje/
+INFO:root:🔹 URL: https://www.bibliaon.com/planos_de_leitura_da_biblia/
 INFO:root:🔹 Description: Eis que ele vem
 com as nuvens,
 e todo olho o verá,
@@ -333,33 +369,6 @@ Para orar:
 Senhor Jesus, fortalece minha fé nas batalhas da vida. Que eu nunca esqueça que Tu já venceste e comigo estás. Dá-me coragem para permanecer firme e proclamar Tua vitória. Vem, reina em mim! Amém.
 
 Veja também: Palavras para fortalecer a sua fé hoje
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Sendo rico, se fez pobre
-INFO:root:🔹 URL: https://www.bibliaon.com/verdadeiro_significado_do_natal/
-INFO:root:🔹 Description: Pois vocês conhecem a graça de nosso Senhor Jesus Cristo que, sendo rico, se fez pobre por amor de vocês, para que por meio de sua pobreza vocês se tornassem ricos.
-- 2 Coríntios 8:9
-
-Paulo escreveu este versículo no meio de um assunto bem prático: uma oferta para os cristãos pobres de Jerusalém. As igrejas da Macedônia, mesmo passando por pobreza, tinham dado com alegria. Agora Paulo anima os coríntios a fazer o mesmo.
-Ele podia ter dado ordens. Preferiu lembrar o Natal. Jesus era rico, porque era Deus com o Pai desde sempre, e escolheu nascer pobre, deitado numa manjedoura, filho de um carpinteiro.
-A riqueza de que Paulo fala aqui tem a ver com o que recebemos de Deus: perdão, um lugar na família dele, vida que não acaba. Ninguém fica rico de dinheiro por causa deste versículo, e Paulo nunca quis dizer isso.
-Jesus desceu até a nossa pobreza para nos levantar até a sua riqueza. Isso custou a ele a manjedoura, uma vida simples e, no fim, a cruz.
-Os macedônios já tinham entendido isso. Paulo conta que eles deram além do que podiam e pediram, como um favor, o privilégio de ajudar.
-Por isso a generosidade cristã nasce da gratidão. Quem lembra quanto recebeu acha mais fácil abrir as mãos. Neste mês de dezembro, quando tanto se fala em presentes, vale lembrar o presente maior e responder a ele com amor concreto.
-Responda à graça com generosidade
-
-Separe um tempo hoje para agradecer a Jesus por algo que você recebeu dele sem merecer.
-Escolha uma pessoa ou família em necessidade e ajude com algo concreto nesta semana.
-Quando comprar um presente de Natal, faça uma oração por quem vai recebê-lo.
-Na ceia de Natal, inclua alguém que costuma ficar sozinho nessa época.
-
-Para orar:
-
-Senhor Jesus, Tu eras rico e Te fizeste pobre por amor de mim. Eu não consigo medir o tamanho desse presente, mas quero agradecer por ele hoje. Livra o meu coração do apego e ensina-me a abrir as mãos como Tu abriste as Tuas. Que a minha generosidade nasça da gratidão e alcance alguém que precisa. Em nome de Jesus, amém.
-
-Veja também:
-
-O verdadeiro significado do Natal
-Versículos sobre a graça de Deus
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://pt.wikipedia.org/wiki/Wikipédia:Página_principal - Status Code: 403
@@ -390,15 +399,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  50 +++---
- feeds/devocional_de_hoje/feed.json        |  12 +-
- feeds/palavra_biblica_do_dia/atom.xml     |  31 ++--
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  51 +++---
+ feeds/devocional_de_hoje/feed.json        |  16 +-
+ feeds/palavra_biblica_do_dia/atom.xml     |  27 +--
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
- feeds/palavra_do_dia/atom.xml             |  18 +-
+ feeds/palavra_do_dia/atom.xml             |  12 +-
  feeds/palavra_do_dia/feed.json            |  24 +--
- feeds/salmo_do_dia/atom.xml               |  65 ++-----
+ feeds/salmo_do_dia/atom.xml               |  60 +++----
  feeds/salmo_do_dia/feed.json              |  12 +-
- "feeds/vers\303\255culo_do_dia/atom.xml"  |   5 +-
+ "feeds/vers\303\255culo_do_dia/atom.xml"  |   3 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 281 ++++++++++++------------------
- 11 files changed, 201 insertions(+), 311 deletions(-)
+ output.log                                | 269 +++++++++++++++---------------
+ 11 files changed, 247 insertions(+), 241 deletions(-)
