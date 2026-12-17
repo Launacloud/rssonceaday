@@ -1,40 +1,44 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 233777 characters
-INFO:root:HTML parsed, length: 206507 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (16/12/2026)', 'Palavra de Ontem (15/12/2026)', 'Palavra de Anteontem (14/12/2026)']
-INFO:root:Found 3 URLs: ['/clima/', '/gagueira/', '/gentleman/']
-INFO:root:Found 15 descriptions: ['substantivo masculino Conjunto dos fenômenos meteo', 'Sinônimos:\n\ntempo, meio, região, céu, sítio, ambie', 'Classe gramatical:substantivo masculino']
-INFO:root:Found 3 dates: ['Palavra de Hoje (16/12/2026)', 'Palavra de Ontem (15/12/2026)', 'Palavra de Anteontem (14/12/2026)']
+INFO:root:Response length: 232957 characters
+INFO:root:HTML parsed, length: 206007 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (17/12/2026)', 'Palavra de Ontem (16/12/2026)', 'Palavra de Anteontem (15/12/2026)']
+INFO:root:Found 3 URLs: ['/boutique/', '/clima/', '/gagueira/']
+INFO:root:Found 12 descriptions: ['substantivo feminino Loja que se dedica ao comérci', 'Sinônimos:\n\nbutique, armazém, bazar, casa, empório', 'Sílabas:bou-ti-que']
+INFO:root:Found 3 dates: ['Palavra de Hoje (17/12/2026)', 'Palavra de Ontem (16/12/2026)', 'Palavra de Anteontem (15/12/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (16/12/2026)', ID=6392507046c1d3f61c886656e203b769
-INFO:root:Processing entry 2: Title='Palavra de Ontem (15/12/2026)', ID=e0e935149c78b172303b114f9339bfeb
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (14/12/2026)', ID=d39bd2295dc5be6514550452d1f7729c
+INFO:root:Processing entry 1: Title='Palavra de Hoje (17/12/2026)', ID=15854e2e099d82dc33da3a678d737e42
+INFO:root:Processing entry 2: Title='Palavra de Ontem (16/12/2026)', ID=a8a0b8c67300932aaa4fe43d348ac2c5
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (15/12/2026)', ID=2dd0232112c4f383e6960082c0d7f9a8
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (16/12/2026) - Significado completo de clima:
+INFO:root:🔹 Title: Palavra de Hoje (17/12/2026) - Significado completo de boutique:
+INFO:root:🔹 URL: https://www.dicio.com.br/boutique/
+INFO:root:🔹 Description: substantivo feminino Loja que se dedica ao comércio de artigos requintados, roupas finas, joias ou bijuterias nacionais e importadas.Quaisquer lojas ou estabelecimentos comerciais que ofereçam os serviços e produtos acima citados.[Gramática] A grafia aportuguesada desta palavra é butique, com o mesmo sentido.Etimologia (origem da palavra boutique). A palavra boutique tem sua origem no francês "boutique", que significa comércio pequeno.
+ 
+Sinônimos:
+
+butique, armazém, bazar, casa, empório, estabelecimento, comércio, mercado, venda 
+
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Palavra de Ontem (16/12/2026) - Significado completo de clima:
 INFO:root:🔹 URL: https://www.dicio.com.br/clima/
-INFO:root:🔹 Description: substantivo masculino Conjunto dos fenômenos meteorológicos (temperatura, pressão atmosférica, ventos, precipitações etc.) que caracterizam uma região, tendo em conta o modo como influenciam a vida neste lugar.Região que pode ser definida a partir das suas condições climáticas.[Geografia] Área do planeta Terra que está entre dois círculos paralelos, sendo limitada por eles.[Figurado] Sensação provocada pela sucessão de ações, comportamentos, palavras, circunstâncias, condições; atmosfera: o clima da reunião de família ficou insuportável.Etimologia (origem da palavra clima). A palavra clima deriva do francês “climat”, pelo latim “clima,atis”, do grego “klíma,atos”, que significa posição inclinada de um ponto no planeta, limitado pela distância entre o equador e um dos polos, relativamente ao Sol.
+INFO:root:🔹 Description: Sinônimos:
+
+butique, armazém, bazar, casa, empório, estabelecimento, comércio, mercado, venda
+ Sílabas:bou-ti-que
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Palavra de Anteontem (15/12/2026) - Significado completo de gagueira:
+INFO:root:🔹 URL: https://www.dicio.com.br/gagueira/
+INFO:root:🔹 Description: Sílabas:bou-ti-que
  
 Sinônimos:
 
 tempo, meio, região, céu, sítio, ambiente, atmosfera, plaga 
 
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (15/12/2026) - Significado completo de gagueira:
-INFO:root:🔹 URL: https://www.dicio.com.br/gagueira/
-INFO:root:🔹 Description: Sinônimos:
-
-tempo, meio, região, céu, sítio, ambiente, atmosfera, plaga
- Classe gramatical:substantivo masculino
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (14/12/2026) - Significado completo de gentleman:
-INFO:root:🔹 URL: https://www.dicio.com.br/gentleman/
-INFO:root:🔹 Description: Classe gramatical:substantivo masculino
- Sílabas:cli-ma
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -42,41 +46,69 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 448788 characters
-INFO:root:HTML parsed, length: 435438 characters
-INFO:root:Found 1 titles: ['Salmos 37:4']
-INFO:root:Found 1 URLs: ['/versiculo/salmos_37_4/']
-INFO:root:Found 1 descriptions: ['Deleite-se no Senhor,\ne ele atenderá aos desejos d']
+INFO:root:Response length: 449006 characters
+INFO:root:HTML parsed, length: 435654 characters
+INFO:root:Found 1 titles: ['Miquéias 7:18']
+INFO:root:Found 1 URLs: ['/versiculo/miqueias_7_18/']
+INFO:root:Found 1 descriptions: ['Quem é comparável a ti, ó Deus,\nque perdoas o peca']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Salmos 37:4', ID=4693536afa6a5e25dce6631632079d83
+INFO:root:Processing entry 1: Title='Miquéias 7:18', ID=18f31bdf0149ea4f3559b75e02d997a1
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Salmos 37:4
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/salmos_37_4/
-INFO:root:🔹 Description: Deleite-se no Senhor,
-e ele atenderá aos desejos do seu coração. Salmos 37:4
+INFO:root:🔹 Title: Miquéias 7:18
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/miqueias_7_18/
+INFO:root:🔹 Description: Quem é comparável a ti, ó Deus,
+que perdoas o pecado
+e esqueces a transgressão
+do remanescente da sua herança?
+Tu, que não permaneces irado
+para sempre,
+mas tens prazer em mostrar amor. Miquéias 7:18
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 448325 characters
-INFO:root:HTML parsed, length: 436040 characters
-INFO:root:Found 3 titles: ['Salmo 2', 'Salmo 15', 'Salmo 105']
-INFO:root:Found 3 URLs: ['/salmos_2/', '/salmos_15/', '/salmos_105/']
-INFO:root:Found 3 descriptions: ['Por que se amotinam as nações\ne os povos tramam em', 'Senhor, quem habitará no teu santuário?\nQuem poder', 'Deem graças ao Senhor,\nproclamem o seu nome;\ndivul']
-INFO:root:Found 3 dates: ['16 de Dezembro de 2026', '15 de Dezembro de 2026', '14 de Dezembro de 2026']
+INFO:root:Response length: 445980 characters
+INFO:root:HTML parsed, length: 433648 characters
+INFO:root:Found 3 titles: ['Salmo 3', 'Salmo 2', 'Salmo 15']
+INFO:root:Found 3 URLs: ['/salmos_3/', '/salmos_2/', '/salmos_15/']
+INFO:root:Found 3 descriptions: ['Senhor, muitos são os meus adversários!\nMuitos se ', 'Por que se amotinam as nações\ne os povos tramam em', 'Senhor, quem habitará no teu santuário?\nQuem poder']
+INFO:root:Found 3 dates: ['17 de Dezembro de 2026', '16 de Dezembro de 2026', '15 de Dezembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 2', ID=01264067e53eb9a2e82de4a249ea541d
-INFO:root:Processing entry 2: Title=' Salmo 15', ID=f1b4cf8b1d1a8ac86b6d53404ff1ea89
-INFO:root:Processing entry 3: Title=' Salmo 105', ID=6fafeb25d43075163de3a839b93cc4d1
+INFO:root:Processing entry 1: Title=' Salmo 3', ID=2382efb24e8b2ed4937c03831af37388
+INFO:root:Processing entry 2: Title=' Salmo 2', ID=01264067e53eb9a2e82de4a249ea541d
+INFO:root:Processing entry 3: Title=' Salmo 15', ID=f1b4cf8b1d1a8ac86b6d53404ff1ea89
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 3
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_3/
+INFO:root:🔹 Description: Senhor, muitos são os meus adversários!
+Muitos se rebelam contra mim! 
+São muitos os que dizem a meu respeito:
+"Deus nunca o salvará!" 
+Mas tu, Senhor,
+és o escudo que me protege;
+és a minha glória
+e me fazes andar de cabeça erguida. 
+Ao Senhor clamo em alta voz,
+e do seu santo monte ele me responde. 
+Eu me deito e durmo, e torno a acordar,
+porque é o Senhor que me sustém. 
+Não me assustam os milhares que me cercam. 
+Levanta-te, Senhor!
+Salva-me, Deus meu!
+Quebra o queixo de todos os meus inimigos;
+arrebenta os dentes dos ímpios. 
+Do Senhor vem o livramento.
+A tua bênção está sobre o teu povo. 
+ Salmo 3
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 2
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_2/
 INFO:root:🔹 Description: Por que se amotinam as nações
@@ -129,168 +161,89 @@ Quem assim procede
 nunca será abalado! 
  Salmo 15
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 105
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_105/
-INFO:root:🔹 Description: Deem graças ao Senhor,
-proclamem o seu nome;
-divulguem os seus feitos entre as nações. 
-Cantem para ele e louvem-no;
-relatem todas as suas maravilhas. 
-Gloriem-se no seu santo nome;
-alegre-se o coração dos
-que buscam o Senhor. 
-Recorram ao Senhor e ao seu poder;
-busquem sempre a sua presença. 
-Lembrem-se das maravilhas que ele fez,
-dos seus prodígios
-e das sentenças de juízo que pronunciou, 
-ó descendentes de Abraão, seu servo,
-ó filhos de Jacó, seus escolhidos. 
-Ele é o Senhor, o nosso Deus;
-seus decretos são para toda a terra. 
-Ele se lembra para sempre da sua aliança,
-por mil gerações, da palavra que ordenou, 
-da aliança que fez com Abraão,
-do juramento que fez a Isaque. 
-Ele o confirmou como decreto a Jacó,
-a Israel como aliança eterna, quando disse: 
-"Darei a você a terra de Canaã,
-a herança que lhe pertence". 
-Quando ainda eram poucos,
-um punhado de peregrinos na terra, 
-e vagueavam de nação em nação,
-de um reino a outro, 
-ele não permitiu que ninguém os oprimisse,
-mas a favor deles repreendeu reis, dizendo: 
-"Não toquem nos meus ungidos;
-não maltratem os meus profetas". 
-Ele mandou vir fome sobre a terra
-e destruiu todo o seu sustento; 
-mas enviou um homem adiante deles,
-José, que foi vendido como escravo. 
-Machucaram-lhe os pés com correntes
-e com ferros prenderam-lhe o pescoço, 
-até cumprir-se a sua predição
-e a palavra do Senhor confirmar o que dissera. 
-O rei mandou soltá-lo,
-o governante dos povos o libertou. 
-Ele o constituiu senhor de seu palácio
-e administrador de todos os seus bens, 
-para instruir os seus oficiais como desejasse
-e ensinar a sabedoria às autoridades do rei. 
-Então Israel foi para o Egito,
-Jacó viveu como estrangeiro na terra de Cam. 
-Deus fez proliferar o seu povo,
-tornou-o mais poderoso
-do que os seus adversários 
-e mudou o coração deles
-para que odiassem o seu povo,
-para que tramassem contra os seus servos. 
-Então enviou seu servo Moisés,
-e Arão, a quem tinha escolhido, 
-por meio dos quais realizou
-os seus sinais milagrosos
-e as suas maravilhas na terra de Cam. 
-Ele enviou trevas, e houve trevas,
-e eles não se rebelaram contra as suas palavras. 
-Ele transformou as águas deles em sangue,
-causando a morte dos seus peixes. 
-A terra deles ficou infestada de rãs,
-até mesmo os aposentos reais. 
-Ele ordenou, e enxames de moscas e piolhos
-invadiram o território deles. 
-Deu-lhes granizo, em vez de chuva,
-e raios flamejantes por toda a sua terra; 
-arrasou as suas videiras e figueiras
-e destruiu as árvores do seu território. 
-Ordenou, e vieram enxames de gafanhotos,
-gafanhotos inumeráveis, 
-e devoraram toda a vegetação daquela terra,
-e consumiram tudo o que a lavoura produziu. 
-Depois matou todos os primogênitos
-da terra deles,
-todas as primícias da sua virilidade. 
-Ele tirou de lá Israel,
-que saiu cheio de prata e ouro.
-Não havia em suas tribos quem fraquejasse. 
-Os egípcios alegraram-se quando eles saíram,
-pois estavam com verdadeiro pavor
-dos israelitas. 
-Ele estendeu uma nuvem para lhes dar sombra,
-e fogo para iluminar a noite. 
-Pediram, e ele enviou codornizes
-e saciou-os com pão do céu. 
-Ele fendeu a rocha, e jorrou água,
-que escorreu como um rio pelo deserto. 
-Pois ele se lembrou da santa promessa
-que fizera ao seu servo Abraão. 
-Fez o seu povo sair cheio de júbilo
-e os seus escolhidos com cânticos alegres. 
-Deu-lhes as terras das nações,
-e eles tomaram posse
-do fruto do trabalho de outros povos, 
-para que obedecessem aos seus decretos
-e guardassem as suas leis.
-Aleluia! 
- Salmo 105
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 449585 characters
-INFO:root:HTML parsed, length: 436558 characters
-INFO:root:Found 3 titles: ['Jesus restaura quem falhou', 'Uma rocha mais alta do que você', 'Você não precisa lutar sozinho contra a tentação']
+INFO:root:Response length: 449119 characters
+INFO:root:HTML parsed, length: 436186 characters
+INFO:root:Found 3 titles: ['Pouca força, porta aberta', 'Jesus restaura quem falhou', 'Uma rocha mais alta do que você']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['Depois de comerem, Jesus perguntou a Simão Pedro: ', 'Desde os confins da terra eu clamo a ti com o cora', 'E não nos deixes cair em tentação, mas livra-nos d']
-INFO:root:Found 1 dates: ['Quarta, 16 de dezembro de 2026']
+INFO:root:Found 3 descriptions: ['Conheço as suas obras. Eis que coloquei diante de ', 'Depois de comerem, Jesus perguntou a Simão Pedro: ', 'Desde os confins da terra eu clamo a ti com o cora']
+INFO:root:Found 1 dates: ['Quinta, 17 de dezembro de 2026']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Jesus restaura quem falhou', ID=75fa4d7b7e8a6428ba3faaf076f58363
+INFO:root:Processing entry 1: Title='Pouca força, porta aberta', ID=33b7273395fad72fcb943268751bbefa
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Jesus restaura quem falhou - Palavra de Hoje
+INFO:root:🔹 Title: Pouca força, porta aberta - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: Depois de comerem, Jesus perguntou a Simão Pedro: "Simão, filho de João, você me ama mais do que estes?" Disse ele: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Cuide dos meus cordeiros". Novamente Jesus disse: "Simão, filho de João, você me ama?" Ele respondeu: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Pastoreie as minhas ovelhas". Pela terceira vez, ele lhe disse: "Simão, filho de João, você me ama?" Pedro ficou magoado por Jesus lhe ter perguntado pela terceira vez "Você me ama?" e lhe disse: "Senhor, tu sabes todas as coisas e sabes que te amo". Disse-lhe Jesus: "Cuide das minhas ovelhas.
-- João 21:15-17
+INFO:root:🔹 Description: Conheço as suas obras. Eis que coloquei diante de você uma porta aberta que ninguém pode fechar. Sei que você tem pouca força, mas guardou a minha palavra e não negou o meu nome.
+- Apocalipse 3:8
 
-Pedro tinha negado Jesus três vezes, perto de uma fogueira, na noite em que ele foi preso. Agora, depois da ressurreição, os dois estão de novo perto de um fogo, na beira do mar da Galileia. E Jesus faz a Pedro três perguntas.
-Ele não cobra explicações nem repete a falha em voz alta na frente dos outros. Pergunta apenas se Pedro o ama. A cada resposta, devolve a Pedro uma tarefa que mostra confiança: cuidar das ovelhas.
-Jesus chama de volta quem falhou e confia de novo uma missão a essa pessoa. Pedro ficou magoado com a terceira pergunta, porque doía lembrar daquela noite. Foi justamente naquela dor que ele saiu restaurado.
-Pedro respondeu com sinceridade, sem prometer mais do que podia cumprir. "Tu sabes todas as coisas" é a frase de quem já não tem nada a esconder.
-Talvez você carregue uma falha que ainda dói quando alguém toca no assunto. Jesus conhece a história inteira, como conhecia a de Pedro. Ele pergunta a você hoje, com a mesma calma de quem já perdoou: você me ama?
-Veja também:
-
-Pedro nega Jesus três vezes
-A história do apóstolo Pedro
+Pelo que o texto mostra, a igreja de Filadélfia era pequena e frágil. Jesus não aponta nenhum grande feito daqueles irmãos. Ele diz apenas, com toda a sinceridade: "Sei que você tem pouca força".
+A frase vem cheia de carinho. Jesus não exige que eles fiquem mais fortes primeiro. Ele valoriza o que fizeram com o pouco que tinham: guardaram a palavra e não negaram o nome dele.
+Muita gente usa esta passagem como promessa de emprego ou de negócio certo. O versículo anterior explica de que porta se trata: Jesus tem a chave de Davi, e o que ele abre ninguém fecha. Ele fala da entrada no seu reino, que ele mesmo garantiu.
+Isso muda a forma de olhar para a nossa própria fraqueza. Ter pouca força nunca impediu ninguém de pertencer a Jesus.
+Com pouca força e um coração fiel, você continua diante da porta que Jesus abriu. Ninguém pode fechar o que ele abriu, nem o cansaço de hoje, nem as falhas de ontem. Guarde a palavra dele, mesmo que seja um versículo por dia, e siga em frente.
+Para hoje: O que significa a porta que Deus abre ninguém fecha
  
 Pedro nega Jesus três vezes
 A história do apóstolo Pedro
 
  
-Depois de comerem, Jesus perguntou a Simão Pedro: "Simão, filho de João, você me ama mais do que estes?" Disse ele: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Cuide dos meus cordeiros". Novamente Jesus disse: "Simão, filho de João, você me ama?" Ele respondeu: "Sim, Senhor, tu sabes que te amo". Disse Jesus: "Pastoreie as minhas ovelhas". Pela terceira vez, ele lhe disse: "Simão, filho de João, você me ama?" Pedro ficou magoado por Jesus lhe ter perguntado pela terceira vez "Você me ama?" e lhe disse: "Senhor, tu sabes todas as coisas e sabes que te amo". Disse-lhe Jesus: "Cuide das minhas ovelhas.
-- João 21:15-17
+Conheço as suas obras. Eis que coloquei diante de você uma porta aberta que ninguém pode fechar. Sei que você tem pouca força, mas guardou a minha palavra e não negou o meu nome.
+- Apocalipse 3:8
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 460942 characters
-INFO:root:HTML parsed, length: 447584 characters
-INFO:root:Found 3 titles: ['Sentar no chão com quem sofre', 'Na palavra de Deus encontro esperança', 'Vencendo vem Jesus']
-INFO:root:Found 4 URLs: ['/historia_de_jo/', '/mensagem_de_luto_evangelico/', '/planos_de_leitura_da_biblia/']
-INFO:root:Found 3 descriptions: ['Depois os três se assentaram no chão com ele, dura', 'Tu és o meu abrigo e o meu escudo; e na tua palavr', 'Eis que ele vem\ncom as nuvens,\ne todo olho o verá,']
-INFO:root:Found 3 dates: ['DEZEMBRO\n\n16\nQUARTA', 'DEZEMBRO\n\n15\nTERÇA', 'DEZEMBRO\n\n14\nSEGUNDA']
+INFO:root:Response length: 460255 characters
+INFO:root:HTML parsed, length: 446870 characters
+INFO:root:Found 3 titles: ['Esforcem-se para ter uma vida tranquila', 'Sentar no chão com quem sofre', 'Na palavra de Deus encontro esperança']
+INFO:root:Found 5 URLs: ['/o_trabalho_dignifica_o_homem/', '/oracoes_para_o_trabalho/', '/historia_de_jo/']
+INFO:root:Found 3 descriptions: ['Esforcem-se para ter uma vida tranquila, cuidar do', 'Depois os três se assentaram no chão com ele, dura', 'Tu és o meu abrigo e o meu escudo; e na tua palavr']
+INFO:root:Found 3 dates: ['DEZEMBRO\n\n17\nQUINTA', 'DEZEMBRO\n\n16\nQUARTA', 'DEZEMBRO\n\n15\nTERÇA']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Sentar no chão com quem sofre', ID=85984999a7459424978f01a34ed23576
-INFO:root:Processing entry 2: Title='Na palavra de Deus encontro esperança', ID=756ab9e5c746b94dbe9c5d5ac9aab802
-INFO:root:Processing entry 3: Title='Vencendo vem Jesus', ID=680b13377efbb0b68b5d611314dbbd23
+INFO:root:Processing entry 1: Title='Esforcem-se para ter uma vida tranquila', ID=de0581295cfa86ffd95a1a641d3ae7b1
+INFO:root:Processing entry 2: Title='Sentar no chão com quem sofre', ID=85984999a7459424978f01a34ed23576
+INFO:root:Processing entry 3: Title='Na palavra de Deus encontro esperança', ID=756ab9e5c746b94dbe9c5d5ac9aab802
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title: Esforcem-se para ter uma vida tranquila
+INFO:root:🔹 URL: https://www.bibliaon.com/o_trabalho_dignifica_o_homem/
+INFO:root:🔹 Description: Esforcem-se para ter uma vida tranquila, cuidar dos seus próprios negócios e trabalhar com as próprias mãos, como nós os instruímos;
+- 1 Tessalonicenses 4:11
+
+Paulo escreve a uma igreja jovem, cheia de fé e de amor. Ele mesmo elogia os irmãos de Tessalônica porque amavam todos os cristãos da Macedônia. Logo em seguida, faz um pedido que parece pequeno demais para uma carta de apóstolo.
+"Esforcem-se para ter uma vida tranquila." A gente costuma se esforçar para conquistar, aparecer, chegar mais longe. Paulo pede esforço para viver em paz, cuidar do que é seu e trabalhar com as próprias mãos.
+Na segunda carta à mesma igreja, ele fala de gente que não trabalhava e passava o tempo se metendo na vida dos outros (2 Tessalonicenses 3:11). Muitos estudiosos ligam isso à expectativa da volta de Jesus. Se o fim estava perto, para que trabalhar?
+A resposta do apóstolo é simples. Quem espera Jesus continua lavando a louça, pagando as contas e fazendo bem o trabalho do dia. A fé aparece no meio da rotina, à vista de quem está de fora.
+Essa palavra cai bem em dezembro. As redes ficam cheias de retrospectivas e metas, e dá a sensação de que todo mundo viveu um ano mais intenso do que o nosso. É fácil olhar para a própria vida e achar que ela é comum demais.
+Uma vida tranquila, com trabalho honesto e amor pelos irmãos, também agrada a Deus. Ninguém precisa de um ano extraordinário para ser fiel.
+Paulo também liga essa vida simples ao amor. Quem trabalha e cuida do que é seu não vira peso para ninguém e ainda consegue estender a mão a quem passa por necessidade. Em Efésios 4:28, ele diz o mesmo com outras palavras.
+Talvez o seu ano tenha sido sem grandes notícias. Você acordou cedo, trabalhou, cuidou de alguém e voltou para casa cansado, muitas vezes sem que ninguém agradecesse. Nada disso ficou escondido dos olhos de Deus.
+Cuide bem do que está nas suas mãos
+
+Escolha uma tarefa comum de hoje e faça com calma, oferecendo esse trabalho a Deus.
+Antes de dar opinião sobre a vida de alguém, pergunte a si mesmo se isso é assunto seu.
+Passe menos tempo nas redes hoje e use esse tempo com alguém da sua casa.
+Agradeça a Deus por uma coisa simples que deu certo neste ano.
+
+Para orar:
+
+Senhor, obrigado pelo trabalho das minhas mãos e pelas coisas simples deste ano. Perdoa-me quando eu me comparo com os outros e acho que a minha vida vale pouco. Ensina-me a buscar uma vida tranquila, cuidando bem do que tu colocaste diante de mim. Que o meu jeito de trabalhar e de tratar as pessoas mostre o teu amor a quem está de fora. Dá-me paz para viver o dia de hoje. Em nome de Jesus, amém.
+
+Veja também:
+
+O trabalho dignifica o homem: onde está na Bíblia
+Orações para abençoar o trabalho
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Sentar no chão com quem sofre
-INFO:root:🔹 URL: https://www.bibliaon.com/historia_de_jo/
+INFO:root:🔹 URL: https://www.bibliaon.com/oracoes_para_o_trabalho/
 INFO:root:🔹 Description: Depois os três se assentaram no chão com ele, durante sete dias e sete noites. Ninguém lhe disse uma palavra, pois viam como era grande o seu sofrimento.
 - Jó 2:13
 
@@ -316,7 +269,7 @@ A história de Jó
 Mensagens de conforto para quem está de luto
 INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Na palavra de Deus encontro esperança
-INFO:root:🔹 URL: https://www.bibliaon.com/mensagem_de_luto_evangelico/
+INFO:root:🔹 URL: https://www.bibliaon.com/historia_de_jo/
 INFO:root:🔹 Description: Tu és o meu abrigo e o meu escudo; e na tua palavra depositei a minha esperança.
 - Salmos 119:114
 
@@ -338,37 +291,6 @@ Para orar:
 Senhor Deus, em Ti confio. Tua Palavra é o meu abrigo, o meu escudo e a minha esperança. Fortalece a minha fé e ajuda-me a permanecer firme diante das dificuldades. Que eu tenha prazer em meditar nas Escrituras todos os dias e viver de acordo com a Tua vontade. Em nome de Jesus, amém.
 
 Veja também: planos de leitura da Bíblia.
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Vencendo vem Jesus
-INFO:root:🔹 URL: https://www.bibliaon.com/planos_de_leitura_da_biblia/
-INFO:root:🔹 Description: Eis que ele vem
-com as nuvens,
-e todo olho o verá,
-até mesmo aqueles
-que o traspassaram;
-e todos os povos da terra
-se lamentarão por causa dele.
-Assim será! Amém.
-- Apocalipse 1:7
-
-Em meio às lutas diárias e aos ventos contrários da vida, precisamos lembrar: o Rei dos reis já venceu! Existe um hino cristão lindo que diz: “Vencendo vem Jesus”. Ele é um canto de esperança para todos aqueles que enfrentam lutas e provações. Suas palavras nos lembram que, acima de todas as dificuldades, reina o nosso Salvador, forte e vitorioso. Quando tudo ao redor parece desabar, essa melodia nos eleva os olhos para a eternidade e nos faz lembrar que a vitória final pertence a Cristo.
-Em meio às batalhas do dia a dia, precisamos ter em mente que o nosso Senhor já triunfou. Ele venceu o pecado, a morte e todas as forças do mal. O cântico “Vencendo vem Jesus” ecoa essa verdade: não estamos sozinhos na caminhada. Cristo está conosco, marchando à nossa frente, guiando-nos em direção à vitória.
-Quando a trombeta soar e o céu se rasgar em glória, veremos o Rei vitorioso em todo o Seu esplendor. Aqueles que perseverarem na fé cantarão o cântico dos redimidos, proclamando: “Vencendo vem Jesus!”
-Portanto, anime-se, fortalecido nessa esperança bendita. Não desista, mesmo quando o fardo parecer pesado. Jesus é o nosso General vitorioso, e com Ele somos mais que vencedores. Caminhe em fé, cante em fé, viva em fé, pois muito em breve, toda lágrima será enxugada, e nós reinaremos com Ele em glória eterna.
-Vencendo com Ele
-
-
-Olhe para Cristo e não para as circunstâncias: Em meio às tempestades, fixe seus olhos em Jesus. As dificuldades passam, mas a vitória d’Ele é eterna. Quem confia n'Ele permanece firme até o fim.
-
-Permaneça fiel mesmo nas lutas: Persevere na oração, na palavra e no louvor, confiando que a vitória já está garantida.
-
-Proclame a vitória de Jesus diariamente: Não guarde a esperança só para si. Testemunhe a outros que Jesus venceu! Sua fé ativa encoraja corações abatidos e mostra ao mundo que o nosso Rei vive e reina.
-
-Para orar:
-
-Senhor Jesus, fortalece minha fé nas batalhas da vida. Que eu nunca esqueça que Tu já venceste e comigo estás. Dá-me coragem para permanecer firme e proclamar Tua vitória. Vem, reina em mim! Amém.
-
-Veja também: Palavras para fortalecer a sua fé hoje
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://pt.wikipedia.org/wiki/Wikipédia:Página_principal - Status Code: 403
@@ -399,15 +321,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  51 +++---
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  58 +++--
  feeds/devocional_de_hoje/feed.json        |  16 +-
- feeds/palavra_biblica_do_dia/atom.xml     |  27 +--
+ feeds/palavra_biblica_do_dia/atom.xml     |  23 +-
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
- feeds/palavra_do_dia/atom.xml             |  12 +-
+ feeds/palavra_do_dia/atom.xml             |  16 +-
  feeds/palavra_do_dia/feed.json            |  24 +--
- feeds/salmo_do_dia/atom.xml               |  60 +++----
+ feeds/salmo_do_dia/atom.xml               | 126 ++---------
  feeds/salmo_do_dia/feed.json              |  12 +-
- "feeds/vers\303\255culo_do_dia/atom.xml"  |   3 +-
+ "feeds/vers\303\255culo_do_dia/atom.xml"  |   9 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 269 +++++++++++++++---------------
- 11 files changed, 247 insertions(+), 241 deletions(-)
+ output.log                                | 348 +++++++++++-------------------
+ 11 files changed, 239 insertions(+), 407 deletions(-)
