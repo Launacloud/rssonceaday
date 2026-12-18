@@ -1,44 +1,46 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 232957 characters
-INFO:root:HTML parsed, length: 206007 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (17/12/2026)', 'Palavra de Ontem (16/12/2026)', 'Palavra de Anteontem (15/12/2026)']
-INFO:root:Found 3 URLs: ['/boutique/', '/clima/', '/gagueira/']
-INFO:root:Found 12 descriptions: ['substantivo feminino Loja que se dedica ao comérci', 'Sinônimos:\n\nbutique, armazém, bazar, casa, empório', 'Sílabas:bou-ti-que']
-INFO:root:Found 3 dates: ['Palavra de Hoje (17/12/2026)', 'Palavra de Ontem (16/12/2026)', 'Palavra de Anteontem (15/12/2026)']
+INFO:root:Response length: 234207 characters
+INFO:root:HTML parsed, length: 206859 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (18/12/2026)', 'Palavra de Ontem (17/12/2026)', 'Palavra de Anteontem (16/12/2026)']
+INFO:root:Found 3 URLs: ['/devagarinho/', '/boutique/', '/clima/']
+INFO:root:Found 14 descriptions: ['advérbio Muito devagar; excessivamente lento.[Gram', 'Sinônimos:\n\ncalmamente, cautelosamente, compassada', 'Antônimos:\n\naceleradamente, ágil, apressadamente, ']
+INFO:root:Found 3 dates: ['Palavra de Hoje (18/12/2026)', 'Palavra de Ontem (17/12/2026)', 'Palavra de Anteontem (16/12/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (17/12/2026)', ID=15854e2e099d82dc33da3a678d737e42
-INFO:root:Processing entry 2: Title='Palavra de Ontem (16/12/2026)', ID=a8a0b8c67300932aaa4fe43d348ac2c5
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (15/12/2026)', ID=2dd0232112c4f383e6960082c0d7f9a8
+INFO:root:Processing entry 1: Title='Palavra de Hoje (18/12/2026)', ID=66b0d2a030894b20a9dc06d26d0a79df
+INFO:root:Processing entry 2: Title='Palavra de Ontem (17/12/2026)', ID=3b26d3ba2908ad16ae3be6cea95c8646
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (16/12/2026)', ID=5cff92959e868fa67cad9550cde5ca70
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (17/12/2026) - Significado completo de boutique:
-INFO:root:🔹 URL: https://www.dicio.com.br/boutique/
-INFO:root:🔹 Description: substantivo feminino Loja que se dedica ao comércio de artigos requintados, roupas finas, joias ou bijuterias nacionais e importadas.Quaisquer lojas ou estabelecimentos comerciais que ofereçam os serviços e produtos acima citados.[Gramática] A grafia aportuguesada desta palavra é butique, com o mesmo sentido.Etimologia (origem da palavra boutique). A palavra boutique tem sua origem no francês "boutique", que significa comércio pequeno.
+INFO:root:🔹 Title: Palavra de Hoje (18/12/2026) - Significado completo de devagarinho:
+INFO:root:🔹 URL: https://www.dicio.com.br/devagarinho/
+INFO:root:🔹 Description: advérbio Muito devagar; excessivamente lento.[Gramática] Forma diminutiva de devagar.Etimologia (origem da palavra devagarinho). A palavra devagarinho tem sua origem pela junção do verbo devagar e do sufixo -inho.
  
 Sinônimos:
 
-butique, armazém, bazar, casa, empório, estabelecimento, comércio, mercado, venda 
+calmamente, cautelosamente, compassadamente 
 
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (16/12/2026) - Significado completo de clima:
-INFO:root:🔹 URL: https://www.dicio.com.br/clima/
+INFO:root:🔹 Title: Palavra de Ontem (17/12/2026) - Significado completo de boutique:
+INFO:root:🔹 URL: https://www.dicio.com.br/boutique/
 INFO:root:🔹 Description: Sinônimos:
 
-butique, armazém, bazar, casa, empório, estabelecimento, comércio, mercado, venda
- Sílabas:bou-ti-que
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (15/12/2026) - Significado completo de gagueira:
-INFO:root:🔹 URL: https://www.dicio.com.br/gagueira/
-INFO:root:🔹 Description: Sílabas:bou-ti-que
+calmamente, cautelosamente, compassadamente
  
-Sinônimos:
+Antônimos:
 
-tempo, meio, região, céu, sítio, ambiente, atmosfera, plaga 
+aceleradamente, ágil, apressadamente, brevemente, depressa 
 
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Palavra de Anteontem (16/12/2026) - Significado completo de clima:
+INFO:root:🔹 URL: https://www.dicio.com.br/clima/
+INFO:root:🔹 Description: Antônimos:
+
+aceleradamente, ágil, apressadamente, brevemente, depressa
+ Classe gramatical:advérbio
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -46,46 +48,79 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 449006 characters
-INFO:root:HTML parsed, length: 435654 characters
-INFO:root:Found 1 titles: ['Miquéias 7:18']
-INFO:root:Found 1 URLs: ['/versiculo/miqueias_7_18/']
-INFO:root:Found 1 descriptions: ['Quem é comparável a ti, ó Deus,\nque perdoas o peca']
+INFO:root:Response length: 456040 characters
+INFO:root:HTML parsed, length: 442407 characters
+INFO:root:Found 1 titles: ['João 8:12']
+INFO:root:Found 1 URLs: ['/versiculo/joao_8_12/']
+INFO:root:Found 1 descriptions: ['Falando novamente ao povo, Jesus disse: "Eu sou a ']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Miquéias 7:18', ID=18f31bdf0149ea4f3559b75e02d997a1
+INFO:root:Processing entry 1: Title='João 8:12', ID=4c8310b1a8a0cbfa7fcc8d6829f4a725
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Miquéias 7:18
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/miqueias_7_18/
-INFO:root:🔹 Description: Quem é comparável a ti, ó Deus,
-que perdoas o pecado
-e esqueces a transgressão
-do remanescente da sua herança?
-Tu, que não permaneces irado
-para sempre,
-mas tens prazer em mostrar amor. Miquéias 7:18
+INFO:root:🔹 Title: João 8:12
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/joao_8_12/
+INFO:root:🔹 Description: Falando novamente ao povo, Jesus disse: "Eu sou a luz do mundo. Quem me segue, nunca andará em trevas, mas terá a luz da vida". João 8:12
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 445980 characters
-INFO:root:HTML parsed, length: 433648 characters
-INFO:root:Found 3 titles: ['Salmo 3', 'Salmo 2', 'Salmo 15']
-INFO:root:Found 3 URLs: ['/salmos_3/', '/salmos_2/', '/salmos_15/']
-INFO:root:Found 3 descriptions: ['Senhor, muitos são os meus adversários!\nMuitos se ', 'Por que se amotinam as nações\ne os povos tramam em', 'Senhor, quem habitará no teu santuário?\nQuem poder']
-INFO:root:Found 3 dates: ['17 de Dezembro de 2026', '16 de Dezembro de 2026', '15 de Dezembro de 2026']
+INFO:root:Response length: 452784 characters
+INFO:root:HTML parsed, length: 440183 characters
+INFO:root:Found 3 titles: ['Salmo 30', 'Salmo 3', 'Salmo 2']
+INFO:root:Found 3 URLs: ['/salmos_30/', '/salmos_3/', '/salmos_2/']
+INFO:root:Found 3 descriptions: ['Eu te exaltarei, Senhor,\npois tu me reergueste\ne n', 'Senhor, muitos são os meus adversários!\nMuitos se ', 'Por que se amotinam as nações\ne os povos tramam em']
+INFO:root:Found 3 dates: ['18 de Dezembro de 2026', '17 de Dezembro de 2026', '16 de Dezembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 3', ID=2382efb24e8b2ed4937c03831af37388
-INFO:root:Processing entry 2: Title=' Salmo 2', ID=01264067e53eb9a2e82de4a249ea541d
-INFO:root:Processing entry 3: Title=' Salmo 15', ID=f1b4cf8b1d1a8ac86b6d53404ff1ea89
+INFO:root:Processing entry 1: Title=' Salmo 30', ID=342758d9d6e6e746d96114f4fb23c117
+INFO:root:Processing entry 2: Title=' Salmo 3', ID=2382efb24e8b2ed4937c03831af37388
+INFO:root:Processing entry 3: Title=' Salmo 2', ID=01264067e53eb9a2e82de4a249ea541d
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 30
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_30/
+INFO:root:🔹 Description: Eu te exaltarei, Senhor,
+pois tu me reergueste
+e não deixaste que os meus inimigos
+se divertissem à minha custa. 
+Senhor meu Deus, a ti clamei por socorro,
+e tu me curaste. 
+Senhor, tiraste-me da sepultura;
+prestes a descer à cova, devolveste-me à vida. 
+Cantem louvores ao Senhor,
+vocês, os seus fiéis;
+louvem o seu santo nome. 
+Pois a sua ira só dura um instante,
+mas o seu favor dura a vida toda;
+o choro pode persistir uma noite,
+mas de manhã irrompe a alegria. 
+Quando me senti seguro, disse:
+Jamais serei abalado! 
+Senhor, com o teu favor,
+deste-me firmeza e estabilidade;
+mas, quando escondeste a tua face,
+fiquei aterrorizado. 
+A ti, Senhor, clamei,
+ao Senhor pedi misericórdia: 
+Se eu morrer, se eu descer à cova,
+que vantagem haverá?
+Acaso o pó te louvará?
+Proclamará a tua fidelidade? 
+Ouve, Senhor, e tem misericórdia de mim;
+Senhor, sê tu o meu auxílio. 
+Mudaste o meu pranto em dança,
+a minha veste de lamento em veste de alegria, 
+para que o meu coração
+cante louvores a ti e não se cale.
+Senhor, meu Deus,
+eu te darei graças para sempre. 
+ Salmo 30
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 3
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_3/
 INFO:root:🔹 Description: Senhor, muitos são os meus adversários!
@@ -141,80 +176,89 @@ pois num instante acende-se a sua ira.
 Como são felizes todos os que nele se refugiam! 
  Salmo 2
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 15
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_15/
-INFO:root:🔹 Description: Senhor, quem habitará no teu santuário?
-Quem poderá morar no teu santo monte? 
-Aquele que é íntegro em sua conduta
-e pratica o que é justo;
-que de coração fala a verdade 
-e não usa a língua para difamar;
-que nenhum mal faz ao seu semelhante
-e não lança calúnia contra o seu próximo; 
-que rejeita quem merece desprezo,
-mas honra os que temem o Senhor;
-que mantém a sua palavra,
-mesmo quando sai prejudicado; 
-que não empresta o seu dinheiro visando a algum lucro
-nem aceita suborno contra o inocente.
-Quem assim procede
-nunca será abalado! 
- Salmo 15
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 449119 characters
-INFO:root:HTML parsed, length: 436186 characters
-INFO:root:Found 3 titles: ['Pouca força, porta aberta', 'Jesus restaura quem falhou', 'Uma rocha mais alta do que você']
+INFO:root:Response length: 456527 characters
+INFO:root:HTML parsed, length: 443320 characters
+INFO:root:Found 3 titles: ['O Deus que encontrou Ana no templo', 'Pouca força, porta aberta', 'Jesus restaura quem falhou']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['Conheço as suas obras. Eis que coloquei diante de ', 'Depois de comerem, Jesus perguntou a Simão Pedro: ', 'Desde os confins da terra eu clamo a ti com o cora']
-INFO:root:Found 1 dates: ['Quinta, 17 de dezembro de 2026']
+INFO:root:Found 3 descriptions: ['Estava ali a profetisa Ana, filha de Fanuel, da tr', 'Conheço as suas obras. Eis que coloquei diante de ', 'Depois de comerem, Jesus perguntou a Simão Pedro: ']
+INFO:root:Found 1 dates: ['Sexta, 18 de dezembro de 2026']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Pouca força, porta aberta', ID=33b7273395fad72fcb943268751bbefa
+INFO:root:Processing entry 1: Title='O Deus que encontrou Ana no templo', ID=7492270c579efd9d5e97654cb93032dc
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Pouca força, porta aberta - Palavra de Hoje
+INFO:root:🔹 Title: O Deus que encontrou Ana no templo - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: Conheço as suas obras. Eis que coloquei diante de você uma porta aberta que ninguém pode fechar. Sei que você tem pouca força, mas guardou a minha palavra e não negou o meu nome.
-- Apocalipse 3:8
+INFO:root:🔹 Description: Estava ali a profetisa Ana, filha de Fanuel, da tribo de Aser. Era muito idosa; tinha vivido com seu marido sete anos depois de se casar e então permanecera viúva até a idade de oitenta e quatro anos. Nunca deixava o templo: adorava a Deus jejuando e orando dia e noite. Tendo chegado ali naquele exato momento, deu graças a Deus e falava a respeito do menino a todos os que esperavam a redenção de Jerusalém.
+- Lucas 2:36-38
 
-Pelo que o texto mostra, a igreja de Filadélfia era pequena e frágil. Jesus não aponta nenhum grande feito daqueles irmãos. Ele diz apenas, com toda a sinceridade: "Sei que você tem pouca força".
-A frase vem cheia de carinho. Jesus não exige que eles fiquem mais fortes primeiro. Ele valoriza o que fizeram com o pouco que tinham: guardaram a palavra e não negaram o nome dele.
-Muita gente usa esta passagem como promessa de emprego ou de negócio certo. O versículo anterior explica de que porta se trata: Jesus tem a chave de Davi, e o que ele abre ninguém fecha. Ele fala da entrada no seu reino, que ele mesmo garantiu.
-Isso muda a forma de olhar para a nossa própria fraqueza. Ter pouca força nunca impediu ninguém de pertencer a Jesus.
-Com pouca força e um coração fiel, você continua diante da porta que Jesus abriu. Ninguém pode fechar o que ele abriu, nem o cansaço de hoje, nem as falhas de ontem. Guarde a palavra dele, mesmo que seja um versículo por dia, e siga em frente.
-Para hoje: O que significa a porta que Deus abre ninguém fecha
+No meio da história do Natal aparece uma mulher de quem quase ninguém se lembra. Ana ficou viúva cedo e passou décadas no templo, orando e jejuando. Ela esperava o que muitos em Israel esperavam: que Deus viesse resgatar o seu povo.
+Foram anos sem nenhum sinal visível. Mesmo assim, Ana continuou ali, dia após dia. Quando Maria e José entraram com o bebê, ela chegou no momento exato.
+O Deus que encontrou Ana no templo conhece também a sua espera. Talvez você ore há anos pela mesma coisa, como um filho longe da fé ou uma porta de trabalho. A espera cansa, e o silêncio pesa, principalmente quando os outros parecem já ter a resposta.
+Ana não ficou parada lamentando. Ela adorava, jejuava e orava. Quando viu Jesus, agradeceu e foi contar a todos que esperavam como ela.
+Neste Natal, você pode esperar do mesmo jeito, perto de Deus, mesmo sem ver a resposta. Ele cumpre o que promete no tempo dele, e a chegada de Jesus é a prova disso.
+Veja também:
+
+O verdadeiro significado do Natal
+Versículos para esperar em Deus
  
-Pedro nega Jesus três vezes
-A história do apóstolo Pedro
+O verdadeiro significado do Natal
+Versículos para esperar em Deus
 
  
-Conheço as suas obras. Eis que coloquei diante de você uma porta aberta que ninguém pode fechar. Sei que você tem pouca força, mas guardou a minha palavra e não negou o meu nome.
-- Apocalipse 3:8
+Estava ali a profetisa Ana, filha de Fanuel, da tribo de Aser. Era muito idosa; tinha vivido com seu marido sete anos depois de se casar e então permanecera viúva até a idade de oitenta e quatro anos. Nunca deixava o templo: adorava a Deus jejuando e orando dia e noite. Tendo chegado ali naquele exato momento, deu graças a Deus e falava a respeito do menino a todos os que esperavam a redenção de Jerusalém.
+- Lucas 2:36-38
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 460255 characters
-INFO:root:HTML parsed, length: 446870 characters
-INFO:root:Found 3 titles: ['Esforcem-se para ter uma vida tranquila', 'Sentar no chão com quem sofre', 'Na palavra de Deus encontro esperança']
-INFO:root:Found 5 URLs: ['/o_trabalho_dignifica_o_homem/', '/oracoes_para_o_trabalho/', '/historia_de_jo/']
-INFO:root:Found 3 descriptions: ['Esforcem-se para ter uma vida tranquila, cuidar do', 'Depois os três se assentaram no chão com ele, dura', 'Tu és o meu abrigo e o meu escudo; e na tua palavr']
-INFO:root:Found 3 dates: ['DEZEMBRO\n\n17\nQUINTA', 'DEZEMBRO\n\n16\nQUARTA', 'DEZEMBRO\n\n15\nTERÇA']
+INFO:root:Response length: 468761 characters
+INFO:root:HTML parsed, length: 455063 characters
+INFO:root:Found 3 titles: ['Apenas uma coisa é necessária', 'Esforcem-se para ter uma vida tranquila', 'Sentar no chão com quem sofre']
+INFO:root:Found 6 URLs: ['/marta_e_maria_estudo_biblico/', '/maria_de_betania/', '/o_trabalho_dignifica_o_homem/']
+INFO:root:Found 3 descriptions: ['Caminhando Jesus e os seus discípulos, chegaram a ', 'Esforcem-se para ter uma vida tranquila, cuidar do', 'Depois os três se assentaram no chão com ele, dura']
+INFO:root:Found 3 dates: ['DEZEMBRO\n\n18\nSEXTA', 'DEZEMBRO\n\n17\nQUINTA', 'DEZEMBRO\n\n16\nQUARTA']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Esforcem-se para ter uma vida tranquila', ID=de0581295cfa86ffd95a1a641d3ae7b1
-INFO:root:Processing entry 2: Title='Sentar no chão com quem sofre', ID=85984999a7459424978f01a34ed23576
-INFO:root:Processing entry 3: Title='Na palavra de Deus encontro esperança', ID=756ab9e5c746b94dbe9c5d5ac9aab802
+INFO:root:Processing entry 1: Title='Apenas uma coisa é necessária', ID=7c45a2bce62895c86857f96a5e9ae2fa
+INFO:root:Processing entry 2: Title='Esforcem-se para ter uma vida tranquila', ID=de0581295cfa86ffd95a1a641d3ae7b1
+INFO:root:Processing entry 3: Title='Sentar no chão com quem sofre', ID=85984999a7459424978f01a34ed23576
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title: Apenas uma coisa é necessária
+INFO:root:🔹 URL: https://www.bibliaon.com/marta_e_maria_estudo_biblico/
+INFO:root:🔹 Description: Caminhando Jesus e os seus discípulos, chegaram a um povoado onde certa mulher chamada Marta o recebeu em sua casa. Maria, sua irmã, ficou sentada aos pés do Senhor, ouvindo a sua palavra. Marta, porém, estava ocupada com muito serviço. E, aproximando-se dele, perguntou: "Senhor, não te importas que minha irmã tenha me deixado sozinha com o serviço? Dize-lhe que me ajude!" Respondeu o Senhor: "Marta! Marta! Você está preocupada e inquieta com muitas coisas; todavia apenas uma é necessária. Maria escolheu a boa parte, e esta não lhe será tirada".
+- Lucas 10:38-42
+
+Dezembro costuma ser o mês das listas. Presentes, confraternizações, a ceia, as contas do fim do ano. Quase todo mundo tem um pouco da Marta que corre pela casa enquanto a visita chega.
+Marta abriu a porta para Jesus, e isso já diz muito sobre ela. Receber um mestre com os discípulos dava trabalho de verdade, e ela queria fazer tudo bem feito. O problema apareceu quando o serviço ficou maior do que o hóspede.
+Ela foi até Jesus com uma queixa e uma ordem: "Dize-lhe que me ajude!" Por trás da frase havia cansaço e uma dúvida dolorida: "Senhor, não te importas?"
+Jesus responde com carinho. Chama o nome dela duas vezes, como quem segura alguém pelo braço, e diz que ela estava preocupada e inquieta com muitas coisas.
+Maria tinha escolhido ficar aos pés do Senhor, ouvindo. Naquele tempo, essa era a posição de quem aprendia com um mestre, um lugar que poucos davam a uma mulher. Jesus defende esse lugar e diz que ninguém vai tirá-lo dela.
+Neste mês corrido, o que Jesus mais quer é a nossa atenção, antes de qualquer serviço que a gente faça para ele. O jantar ainda precisa sair, e Jesus nunca disse que servir era errado. Ele só colocou cada coisa no seu lugar.
+Escolha a boa parte hoje
+
+Antes de abrir a lista de tarefas, leia devagar um trecho dos Evangelhos.
+Anote as preocupações que estão ocupando o lugar de Jesus e fale delas com ele.
+Tire uma tarefa da lista desta semana e use esse tempo para ficar com Deus.
+
+Para orar:
+
+Senhor Jesus, tantas vezes eu me ocupo com muitas coisas e me esqueço de ti. Obrigado porque tu me chamas pelo nome com paciência. Ensina-me a sentar aos teus pés e ouvir a tua palavra antes de correr para as tarefas. Coloca cada coisa no seu lugar dentro de mim. Que eu sirva com alegria, sem perder a parte que ninguém pode tirar. Em nome de Jesus, amém.
+
+Veja também:
+
+Marta e Maria: a prioridade da vida cristã
+A história de Maria de Betânia
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Esforcem-se para ter uma vida tranquila
-INFO:root:🔹 URL: https://www.bibliaon.com/o_trabalho_dignifica_o_homem/
+INFO:root:🔹 URL: https://www.bibliaon.com/maria_de_betania/
 INFO:root:🔹 Description: Esforcem-se para ter uma vida tranquila, cuidar dos seus próprios negócios e trabalhar com as próprias mãos, como nós os instruímos;
 - 1 Tessalonicenses 4:11
 
@@ -243,7 +287,7 @@ O trabalho dignifica o homem: onde está na Bíblia
 Orações para abençoar o trabalho
 INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Sentar no chão com quem sofre
-INFO:root:🔹 URL: https://www.bibliaon.com/oracoes_para_o_trabalho/
+INFO:root:🔹 URL: https://www.bibliaon.com/o_trabalho_dignifica_o_homem/
 INFO:root:🔹 Description: Depois os três se assentaram no chão com ele, durante sete dias e sete noites. Ninguém lhe disse uma palavra, pois viam como era grande o seu sofrimento.
 - Jó 2:13
 
@@ -267,30 +311,6 @@ Veja também:
 
 A história de Jó
 Mensagens de conforto para quem está de luto
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Na palavra de Deus encontro esperança
-INFO:root:🔹 URL: https://www.bibliaon.com/historia_de_jo/
-INFO:root:🔹 Description: Tu és o meu abrigo e o meu escudo; e na tua palavra depositei a minha esperança.
-- Salmos 119:114
-
-A Palavra de Deus é o nosso escudo, a Bíblia é um abrigo nos momentos de dificuldades. A nossa fé deve ser alimentada por meio da Palavra viva.
-Quando ouvimos a Deus, deixamos de ouvir o mundo. Infelizmente, o mundo muitas vezes anuncia o medo, a insegurança e a confusão. Já as Escrituras proclamam a salvação em Cristo, revelam o amor de Deus e fortalecem o nosso coração com esperança. Quanto mais nos alimentamos da Palavra, menos espaço damos às vozes que tentam enfraquecer a nossa fé.
-Devemos depositar as nossas esperanças em Deus e na Sua Palavra. Dessa forma, permanecemos firmes, pois todas as coisas passam, mas a Palavra do Senhor permanece para sempre. Ela não muda com o tempo, não perde a sua autoridade e continua sendo fonte de direção para aqueles que desejam viver segundo a vontade de Deus.
-A Bíblia também é uma poderosa arma de defesa espiritual. Quando Jesus foi tentado no deserto, respondeu a cada investida do inimigo com as Escrituras. Isso nos ensina que conhecer a Palavra nos fortalece para resistir às tentações, vencer as dúvidas e permanecer fiéis ao Senhor. Uma fé alimentada diariamente pela Bíblia torna-se mais firme diante das adversidades.
-Não deixe que a correria da vida afaste você desse alimento espiritual. Reserve alguns minutos todos os dias para ler, meditar e colocar em prática aquilo que Deus ensina.
-A palavra ilumina o caminho, consola nas aflições, corrige com amor e fortalece a esperança. Quem faz dela seu abrigo encontra segurança mesmo em meio às tempestades da vida, porque sabe que o Senhor jamais abandona aqueles que confiam nele.
-Tenha seu escudo em mãos!
-
-Cultive o hábito diário de ler as Escrituras. Se precisar, utilize um plano de leitura.
-Compartilhe a Palavra de Deus com sua família e incentive outros a conhecê-la.
-Leia a Bíblia com expectativa, crendo que Deus falará ao seu coração.
-Coloque em prática o que aprender, permitindo que a Palavra transforme sua vida.
-
-Para orar:
-
-Senhor Deus, em Ti confio. Tua Palavra é o meu abrigo, o meu escudo e a minha esperança. Fortalece a minha fé e ajuda-me a permanecer firme diante das dificuldades. Que eu tenha prazer em meditar nas Escrituras todos os dias e viver de acordo com a Tua vontade. Em nome de Jesus, amém.
-
-Veja também: planos de leitura da Bíblia.
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://pt.wikipedia.org/wiki/Wikipédia:Página_principal - Status Code: 403
@@ -321,15 +341,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  58 +++--
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  48 +++---
  feeds/devocional_de_hoje/feed.json        |  16 +-
- feeds/palavra_biblica_do_dia/atom.xml     |  23 +-
+ feeds/palavra_biblica_do_dia/atom.xml     |  27 +--
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
- feeds/palavra_do_dia/atom.xml             |  16 +-
+ feeds/palavra_do_dia/atom.xml             |  20 ++-
  feeds/palavra_do_dia/feed.json            |  24 +--
- feeds/salmo_do_dia/atom.xml               | 126 ++---------
+ feeds/salmo_do_dia/atom.xml               |  57 ++++---
  feeds/salmo_do_dia/feed.json              |  12 +-
- "feeds/vers\303\255culo_do_dia/atom.xml"  |   9 +-
+ "feeds/vers\303\255culo_do_dia/atom.xml"  |   8 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 348 +++++++++++-------------------
- 11 files changed, 239 insertions(+), 407 deletions(-)
+ output.log                                | 274 +++++++++++++++---------------
+ 11 files changed, 264 insertions(+), 236 deletions(-)
