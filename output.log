@@ -1,46 +1,40 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 234207 characters
-INFO:root:HTML parsed, length: 206859 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (18/12/2026)', 'Palavra de Ontem (17/12/2026)', 'Palavra de Anteontem (16/12/2026)']
-INFO:root:Found 3 URLs: ['/devagarinho/', '/boutique/', '/clima/']
-INFO:root:Found 14 descriptions: ['advérbio Muito devagar; excessivamente lento.[Gram', 'Sinônimos:\n\ncalmamente, cautelosamente, compassada', 'Antônimos:\n\naceleradamente, ágil, apressadamente, ']
-INFO:root:Found 3 dates: ['Palavra de Hoje (18/12/2026)', 'Palavra de Ontem (17/12/2026)', 'Palavra de Anteontem (16/12/2026)']
+INFO:root:Response length: 233285 characters
+INFO:root:HTML parsed, length: 206144 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (19/12/2026)', 'Palavra de Ontem (18/12/2026)', 'Palavra de Anteontem (17/12/2026)']
+INFO:root:Found 3 URLs: ['/clinica/', '/devagarinho/', '/boutique/']
+INFO:root:Found 13 descriptions: ['substantivo feminino [Medicina] Estabelecimento de', 'Sinônimos:\n\nhospital', 'Classe gramatical:substantivo feminino']
+INFO:root:Found 3 dates: ['Palavra de Hoje (19/12/2026)', 'Palavra de Ontem (18/12/2026)', 'Palavra de Anteontem (17/12/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (18/12/2026)', ID=66b0d2a030894b20a9dc06d26d0a79df
-INFO:root:Processing entry 2: Title='Palavra de Ontem (17/12/2026)', ID=3b26d3ba2908ad16ae3be6cea95c8646
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (16/12/2026)', ID=5cff92959e868fa67cad9550cde5ca70
+INFO:root:Processing entry 1: Title='Palavra de Hoje (19/12/2026)', ID=01bd869b1eb3623607f760ab4c67d26a
+INFO:root:Processing entry 2: Title='Palavra de Ontem (18/12/2026)', ID=43c3c6a3e8439ac87ad02320c72766f7
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (17/12/2026)', ID=92df7c3afd412636d1bb311613867b3b
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (18/12/2026) - Significado completo de devagarinho:
-INFO:root:🔹 URL: https://www.dicio.com.br/devagarinho/
-INFO:root:🔹 Description: advérbio Muito devagar; excessivamente lento.[Gramática] Forma diminutiva de devagar.Etimologia (origem da palavra devagarinho). A palavra devagarinho tem sua origem pela junção do verbo devagar e do sufixo -inho.
+INFO:root:🔹 Title: Palavra de Hoje (19/12/2026) - Significado completo de clínica:
+INFO:root:🔹 URL: https://www.dicio.com.br/clinica/
+INFO:root:🔹 Description: substantivo feminino [Medicina] Estabelecimento destinado à cirurgia ou ao tratamento de doenças: internar-se numa clínica.Local onde se podem realizar exames especializados, não obrigatoriamente médicos: clínica de massagens.[Medicina] Estudo médico feito sobre o corpo de um doente.Prática da medicina: este médico já exerce clínica.Conjunto de pessoas que são tratadas por um médico: um médico que tem grande clínica.Etimologia (origem da palavra clínica). A palavra clínica tem sua origem no grego “kliniké,és”; pelo latim “clinice,es”; pelo francês “clinique”, com o sentido de cuidados do médico para com seu paciente.
  
 Sinônimos:
 
-calmamente, cautelosamente, compassadamente 
+hospital 
 
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (17/12/2026) - Significado completo de boutique:
-INFO:root:🔹 URL: https://www.dicio.com.br/boutique/
+INFO:root:🔹 Title: Palavra de Ontem (18/12/2026) - Significado completo de devagarinho:
+INFO:root:🔹 URL: https://www.dicio.com.br/devagarinho/
 INFO:root:🔹 Description: Sinônimos:
 
-calmamente, cautelosamente, compassadamente
- 
-Antônimos:
-
-aceleradamente, ágil, apressadamente, brevemente, depressa 
-
+hospital
+ Classe gramatical:substantivo feminino
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (16/12/2026) - Significado completo de clima:
-INFO:root:🔹 URL: https://www.dicio.com.br/clima/
-INFO:root:🔹 Description: Antônimos:
-
-aceleradamente, ágil, apressadamente, brevemente, depressa
- Classe gramatical:advérbio
+INFO:root:🔹 Title: Palavra de Anteontem (17/12/2026) - Significado completo de boutique:
+INFO:root:🔹 URL: https://www.dicio.com.br/boutique/
+INFO:root:🔹 Description: Classe gramatical:substantivo feminino
+ Sílabas:clí-ni-ca
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -48,40 +42,96 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 456040 characters
-INFO:root:HTML parsed, length: 442407 characters
-INFO:root:Found 1 titles: ['João 8:12']
-INFO:root:Found 1 URLs: ['/versiculo/joao_8_12/']
-INFO:root:Found 1 descriptions: ['Falando novamente ao povo, Jesus disse: "Eu sou a ']
+INFO:root:Response length: 471861 characters
+INFO:root:HTML parsed, length: 458228 characters
+INFO:root:Found 1 titles: ['Habacuque 3:19']
+INFO:root:Found 1 URLs: ['/versiculo/habacuque_3_19/']
+INFO:root:Found 1 descriptions: ['O Senhor,o Soberano, é a minha força;\nele faz os m']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='João 8:12', ID=4c8310b1a8a0cbfa7fcc8d6829f4a725
+INFO:root:Processing entry 1: Title='Habacuque 3:19', ID=244ad6043170f5031f0752c2741247ca
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: João 8:12
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/joao_8_12/
-INFO:root:🔹 Description: Falando novamente ao povo, Jesus disse: "Eu sou a luz do mundo. Quem me segue, nunca andará em trevas, mas terá a luz da vida". João 8:12
+INFO:root:🔹 Title: Habacuque 3:19
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/habacuque_3_19/
+INFO:root:🔹 Description: O Senhor,o Soberano, é a minha força;
+ele faz os meus pés como os do cervo;
+faz-me andar em lugares altos.
+Para o mestre de música. Para os meus instrumentos de cordas. Habacuque 3:19
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 452784 characters
-INFO:root:HTML parsed, length: 440183 characters
-INFO:root:Found 3 titles: ['Salmo 30', 'Salmo 3', 'Salmo 2']
-INFO:root:Found 3 URLs: ['/salmos_30/', '/salmos_3/', '/salmos_2/']
-INFO:root:Found 3 descriptions: ['Eu te exaltarei, Senhor,\npois tu me reergueste\ne n', 'Senhor, muitos são os meus adversários!\nMuitos se ', 'Por que se amotinam as nações\ne os povos tramam em']
-INFO:root:Found 3 dates: ['18 de Dezembro de 2026', '17 de Dezembro de 2026', '16 de Dezembro de 2026']
+INFO:root:Response length: 469103 characters
+INFO:root:HTML parsed, length: 456525 characters
+INFO:root:Found 3 titles: ['Salmo 147', 'Salmo 30', 'Salmo 3']
+INFO:root:Found 3 URLs: ['/salmos_147/', '/salmos_30/', '/salmos_3/']
+INFO:root:Found 3 descriptions: ['Aleluia!\nComo é bom cantar louvores ao nosso Deus!', 'Eu te exaltarei, Senhor,\npois tu me reergueste\ne n', 'Senhor, muitos são os meus adversários!\nMuitos se ']
+INFO:root:Found 3 dates: ['19 de Dezembro de 2026', '18 de Dezembro de 2026', '17 de Dezembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 30', ID=342758d9d6e6e746d96114f4fb23c117
-INFO:root:Processing entry 2: Title=' Salmo 3', ID=2382efb24e8b2ed4937c03831af37388
-INFO:root:Processing entry 3: Title=' Salmo 2', ID=01264067e53eb9a2e82de4a249ea541d
+INFO:root:Processing entry 1: Title=' Salmo 147', ID=dfcb6cf1e08521a2bda738555423051a
+INFO:root:Processing entry 2: Title=' Salmo 30', ID=342758d9d6e6e746d96114f4fb23c117
+INFO:root:Processing entry 3: Title=' Salmo 3', ID=2382efb24e8b2ed4937c03831af37388
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 147
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_147/
+INFO:root:🔹 Description: Aleluia!
+Como é bom cantar louvores ao nosso Deus!
+Como é agradável e próprio louvá-lo! 
+O Senhor edifica Jerusalém;
+ele reúne os exilados de Israel. 
+Só ele cura os de coração quebrantado
+e cuida das suas feridas. 
+Ele determina o número de estrelas
+e chama cada uma pelo nome. 
+Grande é o nosso Soberano
+e tremendo é o seu poder;
+é impossível medir o seu entendimento. 
+O Senhor sustém o oprimido,
+mas lança por terra o ímpio. 
+Cantem ao Senhor com ações de graças;
+ao som da harpa façam música
+para o nosso Deus. 
+Ele cobre o céu de nuvens,
+concede chuvas à terra
+e faz crescer a relva nas colinas. 
+Ele dá alimento aos animais,
+e aos filhotes dos corvos
+quando gritam de fome. 
+Não é a força do cavalo
+que lhe dá satisfação,
+nem é a agilidade do homem que lhe agrada; 
+o Senhor se agrada dos que o temem,
+dos que depositam sua esperança no seu amor leal. 
+Exalte o Senhor, ó Jerusalém!
+Louve o seu Deus, ó Sião, 
+pois ele reforçou as trancas de suas portas
+e abençoou o seu povo, que lá habita. 
+É ele que mantém as suas fronteiras
+em segurança
+e que a supre do melhor do trigo. 
+Ele envia sua ordem à terra,
+e sua palavra corre veloz. 
+Faz cair a neve como lã,
+e espalha a geada como cinza. 
+Faz cair o gelo como se fosse pedra.
+Quem pode suportar o seu frio? 
+Ele envia a sua palavra, e o gelo derrete;
+envia o seu sopro, e as águas tornam a correr. 
+Ele revela a sua palavra a Jacó,
+os seus decretos e ordenanças a Israel. 
+Ele não fez isso a nenhuma outra nação;
+todas as outras desconhecem
+as suas ordenanças.
+Aleluia! 
+ Salmo 147
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 30
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_30/
 INFO:root:🔹 Description: Eu te exaltarei, Senhor,
@@ -144,95 +194,92 @@ Do Senhor vem o livramento.
 A tua bênção está sobre o teu povo. 
  Salmo 3
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 2
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_2/
-INFO:root:🔹 Description: Por que se amotinam as nações
-e os povos tramam em vão? 
-Os reis da terra tomam posição
-e os governantes conspiram unidos
-contra o Senhor e contra o seu ungido,
-e dizem: 
-"Façamos em pedaços as suas correntes,
-lancemos de nós as suas algemas!" 
-Do seu trono nos céus o Senhor põe-se a rir e caçoa deles. 
-Em sua ira os repreende
-e em seu furor os aterroriza, dizendo: 
-"Eu mesmo estabeleci o meu rei
-em Sião, no meu santo monte". 
-Proclamarei o decreto do Senhor:
-Ele me disse: "Tu és meu filho;
-eu hoje te gerei. 
-Pede-me, e te darei as nações como herança
-e os confins da terra como tua propriedade. 
-Tu as quebrarás com vara de ferro
-e as despedaçarás como a um vaso de barro". 
-Por isso, ó reis, sejam prudentes;
-aceitem a advertência, autoridades da terra. 
-Adorem o Senhor com temor;
-exultem com tremor. 
-Beijem o filho, para que ele não se ire
-e vocês não sejam destruídos de repente,
-pois num instante acende-se a sua ira.
-Como são felizes todos os que nele se refugiam! 
- Salmo 2
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 456527 characters
-INFO:root:HTML parsed, length: 443320 characters
-INFO:root:Found 3 titles: ['O Deus que encontrou Ana no templo', 'Pouca força, porta aberta', 'Jesus restaura quem falhou']
+INFO:root:Response length: 471858 characters
+INFO:root:HTML parsed, length: 458640 characters
+INFO:root:Found 3 titles: ['Alimente-se da Palavra de Deus', 'O Deus que encontrou Ana no templo', 'Pouca força, porta aberta']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['Estava ali a profetisa Ana, filha de Fanuel, da tr', 'Conheço as suas obras. Eis que coloquei diante de ', 'Depois de comerem, Jesus perguntou a Simão Pedro: ']
-INFO:root:Found 1 dates: ['Sexta, 18 de dezembro de 2026']
+INFO:root:Found 3 descriptions: ['Quando as tuas palavras foram encontradas, eu as c', 'Estava ali a profetisa Ana, filha de Fanuel, da tr', 'Conheço as suas obras. Eis que coloquei diante de ']
+INFO:root:Found 1 dates: ['Sábado, 19 de dezembro de 2026']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='O Deus que encontrou Ana no templo', ID=7492270c579efd9d5e97654cb93032dc
+INFO:root:Processing entry 1: Title='Alimente-se da Palavra de Deus', ID=90ff29330ee4a12faae1f629f4961737
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: O Deus que encontrou Ana no templo - Palavra de Hoje
+INFO:root:🔹 Title: Alimente-se da Palavra de Deus - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: Estava ali a profetisa Ana, filha de Fanuel, da tribo de Aser. Era muito idosa; tinha vivido com seu marido sete anos depois de se casar e então permanecera viúva até a idade de oitenta e quatro anos. Nunca deixava o templo: adorava a Deus jejuando e orando dia e noite. Tendo chegado ali naquele exato momento, deu graças a Deus e falava a respeito do menino a todos os que esperavam a redenção de Jerusalém.
-- Lucas 2:36-38
+INFO:root:🔹 Description: Quando as tuas palavras foram encontradas, eu as comi; elas são a minha alegria e o meu júbilo, pois pertenço a ti, Senhor Deus dos Exércitos.
+- Jeremias 15:16
 
-No meio da história do Natal aparece uma mulher de quem quase ninguém se lembra. Ana ficou viúva cedo e passou décadas no templo, orando e jejuando. Ela esperava o que muitos em Israel esperavam: que Deus viesse resgatar o seu povo.
-Foram anos sem nenhum sinal visível. Mesmo assim, Ana continuou ali, dia após dia. Quando Maria e José entraram com o bebê, ela chegou no momento exato.
-O Deus que encontrou Ana no templo conhece também a sua espera. Talvez você ore há anos pela mesma coisa, como um filho longe da fé ou uma porta de trabalho. A espera cansa, e o silêncio pesa, principalmente quando os outros parecem já ter a resposta.
-Ana não ficou parada lamentando. Ela adorava, jejuava e orava. Quando viu Jesus, agradeceu e foi contar a todos que esperavam como ela.
-Neste Natal, você pode esperar do mesmo jeito, perto de Deus, mesmo sem ver a resposta. Ele cumpre o que promete no tempo dele, e a chegada de Jesus é a prova disso.
+Jeremias escreveu esta frase num dos momentos mais duros da sua vida. Era perseguido e zombavam dele, e logo depois ele reclama de uma dor que não passava. Ainda assim, lembrou do dia em que comeu as palavras de Deus.
+Comer é uma imagem forte. A comida não fica só no prato: ela entra e vira parte do corpo. Jeremias leu, guardou e deixou que aquelas palavras se misturassem com a vida dele.
+Alguns estudiosos ligam este versículo ao livro da Lei encontrado no templo nos dias do rei Josias. Seja como for, o resultado foi alegria. A Palavra de Deus alimenta quem a recebe por dentro, mesmo em tempos de dor.
+Jeremias dá o motivo dessa alegria: "pertenço a ti". As palavras de Deus lembravam a ele de quem ele era, quando todo mundo dizia o contrário.
+Você também pode se alimentar assim. Leia hoje um trecho pequeno, devagar, e volte a ele ao longo do dia.
+Uma frase lida pela manhã pode voltar à sua cabeça na fila do banco ou no fim de um dia difícil. A Palavra que entra no seu coração vai sustentar você quando as forças faltarem.
 Veja também:
 
-O verdadeiro significado do Natal
-Versículos para esperar em Deus
+Motivos para ler a Bíblia todos os dias
+A história do profeta Jeremias
  
-O verdadeiro significado do Natal
-Versículos para esperar em Deus
+Motivos para ler a Bíblia todos os dias
+A história do profeta Jeremias
 
  
-Estava ali a profetisa Ana, filha de Fanuel, da tribo de Aser. Era muito idosa; tinha vivido com seu marido sete anos depois de se casar e então permanecera viúva até a idade de oitenta e quatro anos. Nunca deixava o templo: adorava a Deus jejuando e orando dia e noite. Tendo chegado ali naquele exato momento, deu graças a Deus e falava a respeito do menino a todos os que esperavam a redenção de Jerusalém.
-- Lucas 2:36-38
+Quando as tuas palavras foram encontradas, eu as comi; elas são a minha alegria e o meu júbilo, pois pertenço a ti, Senhor Deus dos Exércitos.
+- Jeremias 15:16
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 468761 characters
-INFO:root:HTML parsed, length: 455063 characters
-INFO:root:Found 3 titles: ['Apenas uma coisa é necessária', 'Esforcem-se para ter uma vida tranquila', 'Sentar no chão com quem sofre']
-INFO:root:Found 6 URLs: ['/marta_e_maria_estudo_biblico/', '/maria_de_betania/', '/o_trabalho_dignifica_o_homem/']
-INFO:root:Found 3 descriptions: ['Caminhando Jesus e os seus discípulos, chegaram a ', 'Esforcem-se para ter uma vida tranquila, cuidar do', 'Depois os três se assentaram no chão com ele, dura']
-INFO:root:Found 3 dates: ['DEZEMBRO\n\n18\nSEXTA', 'DEZEMBRO\n\n17\nQUINTA', 'DEZEMBRO\n\n16\nQUARTA']
+INFO:root:Response length: 485211 characters
+INFO:root:HTML parsed, length: 471471 characters
+INFO:root:Found 3 titles: ['Não te deixarei ir', 'Apenas uma coisa é necessária', 'Esforcem-se para ter uma vida tranquila']
+INFO:root:Found 6 URLs: ['/historia_de_jaco/', '/oracao_de_madrugada_buscando_a_deus_sem_cessar/', '/marta_e_maria_estudo_biblico/']
+INFO:root:Found 3 descriptions: ['E Jacó ficou sozinho. Então veio um homem que se p', 'Caminhando Jesus e os seus discípulos, chegaram a ', 'Esforcem-se para ter uma vida tranquila, cuidar do']
+INFO:root:Found 3 dates: ['DEZEMBRO\n\n19\nSÁBADO', 'DEZEMBRO\n\n18\nSEXTA', 'DEZEMBRO\n\n17\nQUINTA']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Apenas uma coisa é necessária', ID=7c45a2bce62895c86857f96a5e9ae2fa
-INFO:root:Processing entry 2: Title='Esforcem-se para ter uma vida tranquila', ID=de0581295cfa86ffd95a1a641d3ae7b1
-INFO:root:Processing entry 3: Title='Sentar no chão com quem sofre', ID=85984999a7459424978f01a34ed23576
+INFO:root:Processing entry 1: Title='Não te deixarei ir', ID=71c5bc8a3c2aa0b3f0e06e15b27ee4f5
+INFO:root:Processing entry 2: Title='Apenas uma coisa é necessária', ID=7c45a2bce62895c86857f96a5e9ae2fa
+INFO:root:Processing entry 3: Title='Esforcem-se para ter uma vida tranquila', ID=de0581295cfa86ffd95a1a641d3ae7b1
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title: Não te deixarei ir
+INFO:root:🔹 URL: https://www.bibliaon.com/historia_de_jaco/
+INFO:root:🔹 Description: E Jacó ficou sozinho. Então veio um homem que se pôs a lutar com ele até o amanhecer. Quando o homem viu que não poderia dominar Jacó, tocou-lhe na articulação da coxa, de forma que a deslocou enquanto lutavam. Então o homem disse: "Deixe-me ir, pois o dia já desponta". Mas Jacó lhe respondeu: "Não te deixarei ir, a não ser que me abençoes". O homem lhe perguntou: "Qual é o seu nome?" "Jacó", respondeu ele. Então disse o homem: "Seu nome não será mais Jacó, mas sim Israel, porque você lutou com Deus e com homens e venceu".
+- Gênesis 32:24-28
+
+Jacó estava com medo. No dia seguinte ia encontrar Esaú, o irmão que ele tinha enganado vinte anos antes. Mandou na frente presentes, servos e até a família, e naquela noite, junto ao ribeiro Jaboque, ficou sozinho.
+Foi ali que um homem veio lutar com ele até o amanhecer. O texto não explica tudo de uma vez, e o próprio Jacó só entende depois com quem lutou: "Vi a Deus face a face", ele diz no versículo 30.
+Muita gente lê essa cena como uma prova da força de Jacó. O texto conta outra coisa. Bastou um toque na coxa para deixá-lo mancando, e a partir daí ele já não tinha como lutar, só como se agarrar.
+Jacó venceu quando parou de tentar vencer e passou a se segurar em Deus. "Não te deixarei ir, a não ser que me abençoes" é o pedido de alguém ferido. É a frase de quem sabe que não tem outro lugar para ir.
+Antes de abençoar, Deus faz uma pergunta estranha: "Qual é o seu nome?" Ele já sabia a resposta. Jacó é que precisava dizer em voz alta o nome que carregava, o nome de quem passou a vida levando vantagem.
+Só depois veio o nome novo. Israel atravessou o ribeiro mancando quando o sol nasceu, e mesmo assim saiu abençoado. No capítulo seguinte, ele encontra o irmão de um jeito que não imaginava.
+Talvez você também esteja numa noite assim, com um peso antigo que volta ou um encontro difícil pela frente. A cena mostra que dá para levar a Deus a luta inteira, sem esconder nada, e ficar com ele até o dia nascer.
+Segure-se em Deus nesta noite
+
+Separe alguns minutos a sós, longe do celular, como Jacó junto ao ribeiro.
+Diga a Deus, com as suas palavras, o nome do que você carrega: medo, culpa ou cansaço.
+Peça a bênção dele antes de correr atrás da saída para o problema.
+Se amanhã você ainda estiver mancando, lembre que Jacó também mancou e seguiu em frente abençoado.
+
+Para orar:
+
+Senhor, muitas vezes eu tento resolver tudo sozinho e me canso. Hoje eu quero fazer como Jacó e me segurar em ti. Tu conheces o meu nome e tudo o que eu carrego, até o que eu não tenho coragem de dizer. Não quero sair da tua presença sem a tua bênção. Muda o que precisa ser mudado em mim e me ensina a caminhar contigo, mesmo mancando. Em nome de Jesus, amém.
+
+Veja também:
+
+A história de Jacó
+Orações de madrugada para buscar a Deus
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Apenas uma coisa é necessária
-INFO:root:🔹 URL: https://www.bibliaon.com/marta_e_maria_estudo_biblico/
+INFO:root:🔹 URL: https://www.bibliaon.com/oracao_de_madrugada_buscando_a_deus_sem_cessar/
 INFO:root:🔹 Description: Caminhando Jesus e os seus discípulos, chegaram a um povoado onde certa mulher chamada Marta o recebeu em sua casa. Maria, sua irmã, ficou sentada aos pés do Senhor, ouvindo a sua palavra. Marta, porém, estava ocupada com muito serviço. E, aproximando-se dele, perguntou: "Senhor, não te importas que minha irmã tenha me deixado sozinha com o serviço? Dize-lhe que me ajude!" Respondeu o Senhor: "Marta! Marta! Você está preocupada e inquieta com muitas coisas; todavia apenas uma é necessária. Maria escolheu a boa parte, e esta não lhe será tirada".
 - Lucas 10:38-42
 
@@ -258,7 +305,7 @@ Marta e Maria: a prioridade da vida cristã
 A história de Maria de Betânia
 INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Esforcem-se para ter uma vida tranquila
-INFO:root:🔹 URL: https://www.bibliaon.com/maria_de_betania/
+INFO:root:🔹 URL: https://www.bibliaon.com/marta_e_maria_estudo_biblico/
 INFO:root:🔹 Description: Esforcem-se para ter uma vida tranquila, cuidar dos seus próprios negócios e trabalhar com as próprias mãos, como nós os instruímos;
 - 1 Tessalonicenses 4:11
 
@@ -285,32 +332,6 @@ Veja também:
 
 O trabalho dignifica o homem: onde está na Bíblia
 Orações para abençoar o trabalho
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Sentar no chão com quem sofre
-INFO:root:🔹 URL: https://www.bibliaon.com/o_trabalho_dignifica_o_homem/
-INFO:root:🔹 Description: Depois os três se assentaram no chão com ele, durante sete dias e sete noites. Ninguém lhe disse uma palavra, pois viam como era grande o seu sofrimento.
-- Jó 2:13
-
-Jó perdeu os filhos, os bens e a saúde em pouco tempo. Sentado entre as cinzas, raspava as feridas com um caco de louça. Foi assim que os três amigos o encontraram, tão mudado que mal o reconheceram.
-Eles choraram alto, rasgaram o manto e jogaram terra na cabeça, como se fazia em tempos de luto. Depois fizeram algo raro: sentaram no chão com ele e ficaram. Durante sete dias e sete noites, ninguém disse uma palavra sequer.
-Muita gente lembra desses amigos só pelos discursos que vieram depois, capítulo após capítulo, tentando explicar a dor de Jó. No fim do livro, Deus diz que eles não falaram o que era certo a seu respeito. Os sete dias de silêncio foram o melhor que eles fizeram.
-Às vezes a presença ajuda mais do que qualquer resposta. Quem está de luto, doente ou com a vida desabando raramente precisa de uma explicação naquele momento. Precisa saber que não está sozinho no chão.
-Os amigos de Jó erraram quando começaram a falar, porque quiseram encaixar a dor dele numa regra. Achavam que quem sofre deve ter feito algo errado. Essa ideia ainda machuca muita gente que está passando por um momento difícil.
-Deus também age assim conosco. Em Jesus, ele veio morar entre nós e chorou diante do túmulo de um amigo, como conta João 11. Ele sabe o que é sentar perto da dor.
-Seja presença para alguém
-
-Pense em uma pessoa que está passando por uma perda e mande hoje uma mensagem curta, sem conselhos.
-Se puder, faça uma visita e passe mais tempo ouvindo do que falando.
-Evite frases prontas enquanto a dor do outro ainda está aberta.
-
-Para orar:
-
-Senhor, obrigado porque tu não me deixas sozinho nos dias difíceis. Ensina-me a ser presença para quem sofre, com mais ouvidos do que palavras. Guarda a minha boca de respostas apressadas. Coloca no meu caminho quem precisa de companhia e dá-me coragem para ficar ao lado dessa pessoa. Em nome de Jesus, amém.
-
-Veja também:
-
-A história de Jó
-Mensagens de conforto para quem está de luto
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://pt.wikipedia.org/wiki/Wikipédia:Página_principal - Status Code: 403
@@ -341,15 +362,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  48 +++---
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  52 +++---
  feeds/devocional_de_hoje/feed.json        |  16 +-
  feeds/palavra_biblica_do_dia/atom.xml     |  27 +--
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
- feeds/palavra_do_dia/atom.xml             |  20 ++-
+ feeds/palavra_do_dia/atom.xml             |  18 +-
  feeds/palavra_do_dia/feed.json            |  24 +--
- feeds/salmo_do_dia/atom.xml               |  57 ++++---
+ feeds/salmo_do_dia/atom.xml               |  83 +++++---
  feeds/salmo_do_dia/feed.json              |  12 +-
- "feeds/vers\303\255culo_do_dia/atom.xml"  |   8 +-
+ "feeds/vers\303\255culo_do_dia/atom.xml"  |   5 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 274 +++++++++++++++---------------
- 11 files changed, 264 insertions(+), 236 deletions(-)
+ output.log                                | 301 +++++++++++++++---------------
+ 11 files changed, 291 insertions(+), 261 deletions(-)
