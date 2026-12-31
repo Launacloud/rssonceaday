@@ -1,46 +1,38 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 254923 characters
-INFO:root:HTML parsed, length: 227209 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (30/12/2026)', 'Palavra de Ontem (29/12/2026)', 'Palavra de Anteontem (28/12/2026)']
-INFO:root:Found 3 URLs: ['/heroi/', '/obsoleta/', '/confianca/']
-INFO:root:Found 15 descriptions: ['substantivo masculino Aquele que se distingue por ', 'Sinônimos:\n\nmártir, paladino, campeão, protagonist', 'Antônimos:\n\ncovarde, medroso, receoso, mau, vilão']
-INFO:root:Found 3 dates: ['Palavra de Hoje (30/12/2026)', 'Palavra de Ontem (29/12/2026)', 'Palavra de Anteontem (28/12/2026)']
+INFO:root:Response length: 253845 characters
+INFO:root:HTML parsed, length: 226689 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (31/12/2026)', 'Palavra de Ontem (30/12/2026)', 'Palavra de Anteontem (29/12/2026)']
+INFO:root:Found 3 URLs: ['/brownie/', '/heroi/', '/obsoleta/']
+INFO:root:Found 12 descriptions: ['substantivo masculino [Culinária] Bolo de chocolat', 'Classe gramatical:substantivo masculino', 'Sílabas:brow-ni-e']
+INFO:root:Found 3 dates: ['Palavra de Hoje (31/12/2026)', 'Palavra de Ontem (30/12/2026)', 'Palavra de Anteontem (29/12/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (30/12/2026)', ID=e7f6a056a1dc49e251af2a830a008986
-INFO:root:Processing entry 2: Title='Palavra de Ontem (29/12/2026)', ID=15455c1b1f54b7c3bb07907227dbebf3
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (28/12/2026)', ID=5291536e52b4118a979c5e34df7bc413
+INFO:root:Processing entry 1: Title='Palavra de Hoje (31/12/2026)', ID=4ec817be5202c002dc94e54fb206695d
+INFO:root:Processing entry 2: Title='Palavra de Ontem (30/12/2026)', ID=daf7c8bb95a78b36c0f2aefa5f25fd81
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (29/12/2026)', ID=2ecb77426bf5157241fcb2f592643dbe
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (30/12/2026) - Significado completo de herói:
+INFO:root:🔹 Title: Palavra de Hoje (31/12/2026) - Significado completo de brownie:
+INFO:root:🔹 URL: https://www.dicio.com.br/brownie/
+INFO:root:🔹 Description: substantivo masculino [Culinária] Bolo de chocolate de massa achatada, geralmente servido em pedacinhos quadrangulraes ou retangulares.Etimologia (origem da palavra brownie). A palavra brownie tem sua origem no inglês "brownie", com o mesmo sentido.
+ Classe gramatical:substantivo masculino
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Palavra de Ontem (30/12/2026) - Significado completo de herói:
 INFO:root:🔹 URL: https://www.dicio.com.br/heroi/
-INFO:root:🔹 Description: substantivo masculino Aquele que se distingue por seu valor ou por suas ações extraordinárias, corajosas; corajoso, valente.Quem é capaz de suportar situações adversas sem se abater.Pessoa que se destaca em relação aos demais.[Popular] Pessoa que incita admiração; ídolo.Aquele que é condecorado por suas ações corajosas, pelo seu caráter magnânimo, por comportamentos altruístas.[Literatura] Principal personagem de uma obra literária (poema, romance, peça de teatro etc.) ou cinematográfica; protagonista.[Por Extensão] Principal personagem de uma aventura, de um acontecimento.[Mitologia] Nome dado pelos gregos aos grandes homens divinizados.[Mitologia] Quem é filho de um deus e um humano; semideus.Etimologia (origem da palavra herói). A palavra herói tem sua origem no grego “heros,oos” com sentido de líder, nobre, mortal elevado a semideus.
+INFO:root:🔹 Description: Classe gramatical:substantivo masculino
+ Sílabas:brow-ni-e
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Palavra de Anteontem (29/12/2026) - Significado completo de obsoleta:
+INFO:root:🔹 URL: https://www.dicio.com.br/obsoleta/
+INFO:root:🔹 Description: Sílabas:brow-ni-e
  
 Sinônimos:
 
 mártir, paladino, campeão, protagonista, semideus, valente, bravo, corajoso, destemido, intrépido, audaz, honrado, nobre, exemplar 
 
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (29/12/2026) - Significado completo de obsoleta:
-INFO:root:🔹 URL: https://www.dicio.com.br/obsoleta/
-INFO:root:🔹 Description: Sinônimos:
-
-mártir, paladino, campeão, protagonista, semideus, valente, bravo, corajoso, destemido, intrépido, audaz, honrado, nobre, exemplar
- 
-Antônimos:
-
-covarde, medroso, receoso, mau, vilão 
-
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (28/12/2026) - Significado completo de confiança:
-INFO:root:🔹 URL: https://www.dicio.com.br/confianca/
-INFO:root:🔹 Description: Antônimos:
-
-covarde, medroso, receoso, mau, vilão
- Classe gramatical:substantivo masculino
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -48,41 +40,88 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 472436 characters
-INFO:root:HTML parsed, length: 458803 characters
-INFO:root:Found 1 titles: ['Salmos 150:6']
-INFO:root:Found 1 URLs: ['/versiculo/salmos_150_6/']
-INFO:root:Found 1 descriptions: ['Tudo o que tem vida louve o Senhor!\nAleluia! Salmo']
+INFO:root:Response length: 472763 characters
+INFO:root:HTML parsed, length: 459130 characters
+INFO:root:Found 1 titles: ['Eclesiastes 9:9']
+INFO:root:Found 1 URLs: ['/versiculo/eclesiastes_9_9/']
+INFO:root:Found 1 descriptions: ['Desfrute a vida com a mulher a quem você ama, todo']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Salmos 150:6', ID=e52e9137062f0f82214cbde24d888398
+INFO:root:Processing entry 1: Title='Eclesiastes 9:9', ID=613a196bf0f0da7af1a93da9c41c4b82
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Salmos 150:6
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/salmos_150_6/
-INFO:root:🔹 Description: Tudo o que tem vida louve o Senhor!
-Aleluia! Salmos 150:6
+INFO:root:🔹 Title: Eclesiastes 9:9
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/eclesiastes_9_9/
+INFO:root:🔹 Description: Desfrute a vida com a mulher a quem você ama, todos os dias desta vida sem sentido que Deus dá a você debaixo do sol; todos os seus dias sem sentido! Pois essa é a sua recompensa na vida pelo seu árduo trabalho debaixo do sol. Eclesiastes 9:9
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 471742 characters
-INFO:root:HTML parsed, length: 459015 characters
-INFO:root:Found 3 titles: ['Salmo 49', 'Salmo 51', 'Salmo 120']
-INFO:root:Found 3 URLs: ['/salmos_49/', '/salmos_51/', '/salmos_120/']
-INFO:root:Found 3 descriptions: ['Ouçam isto vocês, todos os povos;\nescutem, todos o', 'Tem misericórdia de mim, ó Deus,\npor teu amor;\npor', 'Eu clamo pelo Senhor na minha angústia,\ne ele me r']
-INFO:root:Found 3 dates: ['30 de Dezembro de 2026', '29 de Dezembro de 2026', '28 de Dezembro de 2026']
+INFO:root:Response length: 472759 characters
+INFO:root:HTML parsed, length: 460042 characters
+INFO:root:Found 3 titles: ['Salmo 19', 'Salmo 49', 'Salmo 51']
+INFO:root:Found 3 URLs: ['/salmos_19/', '/salmos_49/', '/salmos_51/']
+INFO:root:Found 3 descriptions: ['Os céus declaram a glória de Deus;\no firmamento pr', 'Ouçam isto vocês, todos os povos;\nescutem, todos o', 'Tem misericórdia de mim, ó Deus,\npor teu amor;\npor']
+INFO:root:Found 3 dates: ['31 de Dezembro de 2026', '30 de Dezembro de 2026', '29 de Dezembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 49', ID=dab307d1cd360f38727997ab70af0154
-INFO:root:Processing entry 2: Title=' Salmo 51', ID=08c17c87b7040865f76b824919e0dc56
-INFO:root:Processing entry 3: Title=' Salmo 120', ID=49152a5bfdcdab894006a944c5e2cf87
+INFO:root:Processing entry 1: Title=' Salmo 19', ID=db6236442bff7c5899bca41c0cc17596
+INFO:root:Processing entry 2: Title=' Salmo 49', ID=dab307d1cd360f38727997ab70af0154
+INFO:root:Processing entry 3: Title=' Salmo 51', ID=08c17c87b7040865f76b824919e0dc56
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 19
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_19/
+INFO:root:🔹 Description: Os céus declaram a glória de Deus;
+o firmamento proclama a obra das suas mãos. 
+Um dia fala disso a outro dia;
+uma noite o revela a outra noite. 
+Sem discurso nem palavras,
+não se ouve a sua voz. 
+Mas a sua voz ressoa por toda a terra
+e as suas palavras até os confins do mundo.
+Nos céus ele armou uma tenda para o sol, 
+que é como um noivo que sai de seu aposento
+e se lança em sua carreira
+com a alegria de um herói. 
+Sai de uma extremidade dos céus
+e faz o seu trajeto até a outra;
+nada escapa ao seu calor. 
+A lei do Senhor é perfeita e revigora a alma.
+Os testemunhos do Senhor
+são dignos de confiança
+e tornam sábios os inexperientes. 
+Os preceitos do Senhor são justos
+e dão alegria ao coração.
+Os mandamentos do Senhor são límpidos
+e trazem luz aos olhos. 
+O temor do Senhor é puro
+e dura para sempre.
+As ordenanças do Senhor são verdadeiras,
+são todas elas justas. 
+São mais desejáveis do que o ouro,
+do que muito ouro puro;
+são mais doces do que o mel,
+do que as gotas do favo. 
+Por elas o teu servo é advertido;
+há grande recompensa em obedecer-lhes. 
+Quem pode discernir os próprios erros?
+Absolve-me dos que desconheço! 
+Também guarda o teu servo
+dos pecados intencionais;
+que eles não me dominem!
+Então serei íntegro,
+inocente de grande transgressão. 
+Que as palavras da minha boca
+e a meditação do meu coração
+sejam agradáveis a ti,
+Senhor, minha Rocha e meu Resgatador! 
+ Salmo 19
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 49
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_49/
 INFO:root:🔹 Description: Ouçam isto vocês, todos os povos;
@@ -194,84 +233,91 @@ das ofertas queimadas e dos holocaustos;
 e novilhos serão oferecidos sobre o teu altar. 
  Salmo 51
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 120
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_120/
-INFO:root:🔹 Description: Eu clamo pelo Senhor na minha angústia,
-e ele me responde. 
-Senhor, livra-me dos lábios mentirosos
-e da língua traiçoeira! 
-O que ele dará a você?
-Como lhe retribuirá, ó língua enganadora? 
-Ele a castigará
-com flechas afiadas de guerreiro,
-com brasas incandescentes de sândalo. 
-Ai de mim, que vivo como estrangeiro
-em Meseque,
-que habito entre as tendas de Quedar! 
-Tenho vivido tempo demais
-entre os que odeiam a paz. 
-Sou um homem de paz;
-mas, ainda que eu fale de paz,
-eles só falam de guerra. 
- Salmo 120
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 474702 characters
-INFO:root:HTML parsed, length: 461324 characters
-INFO:root:Found 3 titles: ['Ninguém precisa entender a Bíblia sozinho', 'Olhe para cima e lembre-se', 'Encontre paz em todas as circunstâncias!']
+INFO:root:Response length: 474857 characters
+INFO:root:HTML parsed, length: 461486 characters
+INFO:root:Found 3 titles: ['A vida que nasce do grão que cai', 'Ninguém precisa entender a Bíblia sozinho', 'Olhe para cima e lembre-se']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['Então Filipe correu para a carruagem, ouviu o home', 'Com nossas vidas agitadas, às vezes não reservamos', 'O próprio Senhor da paz dê a vocês a paz em todo o']
-INFO:root:Found 1 dates: ['Quarta, 30 de dezembro de 2026']
+INFO:root:Found 3 descriptions: ['Digo verdadeiramente que, se o grão de trigo não c', 'Então Filipe correu para a carruagem, ouviu o home', 'Com nossas vidas agitadas, às vezes não reservamos']
+INFO:root:Found 1 dates: ['Quinta, 31 de dezembro de 2026']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Ninguém precisa entender a Bíblia sozinho', ID=d3f531931fb08c90e4a158cc444a7f95
+INFO:root:Processing entry 1: Title='A vida que nasce do grão que cai', ID=02ba2e63fef735344b287b9f30cf6bab
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Ninguém precisa entender a Bíblia sozinho - Palavra de Hoje
+INFO:root:🔹 Title: A vida que nasce do grão que cai - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: Então Filipe correu para a carruagem, ouviu o homem lendo o profeta Isaías e lhe perguntou: "O senhor entende o que está lendo?" Ele respondeu: "Como posso entender se alguém não me explicar?" Assim, convidou Filipe para subir e sentar-se ao seu lado.
-- Atos 8:30-31
+INFO:root:🔹 Description: Digo verdadeiramente que, se o grão de trigo não cair na terra e não morrer, continuará ele só. Mas, se morrer, dará muito fruto.
+- João 12:24
 
-O etíope era um homem importante, responsável pelo tesouro de uma rainha. Tinha viajado até Jerusalém para adorar a Deus e voltava para casa lendo Isaías. Mesmo assim, não entendia o que lia.
-Ele não teve vergonha de admitir que precisava de ajuda, mesmo sendo um homem de posição. Respondeu com honestidade e abriu espaço na carruagem para aprender com um desconhecido.
-A pergunta do etíope continua atual. Tem gente que abre a Bíblia com vontade sincera e fecha sem entender, achando que o problema é falta de fé ou de inteligência.
-Filipe começou naquele mesmo texto e anunciou Jesus. O homem lia sobre o cordeiro levado ao matadouro, e Filipe mostrou quem era esse cordeiro. Deus usa pessoas para ajudar outras a encontrar Jesus nas Escrituras.
-O resultado veio logo em seguida. O etíope pediu para ser batizado ali mesmo, à beira da estrada, e seguiu viagem cheio de alegria.
-Se você tem dúvidas quando lê a Bíblia, está em boa companhia. Procure alguém maduro na fé, um grupo de estudo ou uma boa explicação. E, se você já caminha há mais tempo, esteja pronto para sentar ao lado de quem está começando.
-Veja também:
-
-Como estudar e entender a Bíblia
-Filipe na Bíblia: quem foi
+Alguns gregos tinham ido a Jerusalém para a festa da Páscoa e pediram a Filipe: "Queremos ver Jesus". A resposta de Jesus parece estranha à primeira vista, porque ele começa a falar de um grão de trigo caído na terra.
+Jesus estava falando da própria morte, que já estava perto. Como o grão enterrado, ele ia morrer para que outros tivessem vida.
+Um grão guardado na gaveta continua inteiro por anos, mas continua sozinho. Plantado, ele some debaixo da terra e volta meses depois como uma espiga cheia. A morte de Jesus abriu caminho para uma colheita de gente de todos os povos.
+Os gregos queriam ver Jesus, e Jesus responde falando da cruz. É como se dissesse que o caminho das nações até ele passava pela sua morte e ressurreição.
+Logo depois, Jesus aplica a imagem a quem o segue. Quem se agarra à própria vida, com medo de perder o controle, acaba perdendo o que mais importa. Quem entrega a vida a ele encontra a vida eterna.
+Seguir Jesus custa alguma coisa para todo mundo que decide andar com ele. Pode ser um orgulho que precisa cair, um plano que precisa ser entregue, um conforto que você deixa de lado para servir alguém. Nada do que é entregue a ele fica perdido.
+No versículo 26, Jesus diz que onde ele estiver o seu servo também estará. Quem perde alguma coisa por amor a ele ganha a companhia do próprio Senhor, e o Pai honra quem serve o seu Filho.
+Para hoje: Jesus prediz sua morte e ressurreição
  
 Como estudar e entender a Bíblia
 Filipe na Bíblia: quem foi
 
  
-Então Filipe correu para a carruagem, ouviu o homem lendo o profeta Isaías e lhe perguntou: "O senhor entende o que está lendo?" Ele respondeu: "Como posso entender se alguém não me explicar?" Assim, convidou Filipe para subir e sentar-se ao seu lado.
-- Atos 8:30-31
+Digo verdadeiramente que, se o grão de trigo não cair na terra e não morrer, continuará ele só. Mas, se morrer, dará muito fruto.
+- João 12:24
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 484662 characters
-INFO:root:HTML parsed, length: 470857 characters
-INFO:root:Found 3 titles: ['O perfeito amor de Deus', 'O coração alegre aformoseia o rosto', 'Perdoar e ser perdoado']
-INFO:root:Found 2 URLs: ['/provas_do_amor_de_deus/', '/mitos_sobre_perdao/']
-INFO:root:Found 3 descriptions: ['No amor não há medo; ao contrário o perfeito amor ', 'A alegria do coração transparece no rosto, mas o c', 'E, quando estiverem orando, se tiverem alguma cois']
-INFO:root:Found 3 dates: ['DEZEMBRO\n\n30\nQUARTA', 'DEZEMBRO\n\n29\nTERÇA', 'DEZEMBRO\n\n28\nSEGUNDA']
-INFO:root:Min length for iteration: 2
-INFO:root:Processing entry 1: Title='O perfeito amor de Deus', ID=581bba3ea5066565099d3f650df13048
-INFO:root:Processing entry 2: Title='O coração alegre aformoseia o rosto', ID=d8b326142080708be546e1230537162f
-INFO:root:Processed 2 entries in FeedGenerator, 2 entries in output_data
-INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 2 entries.
-INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 2 entries.
+INFO:root:Response length: 485103 characters
+INFO:root:HTML parsed, length: 471284 characters
+INFO:root:Found 3 titles: ['Companheiro de lutas', 'O perfeito amor de Deus', 'O coração alegre aformoseia o rosto']
+INFO:root:Found 3 URLs: ['/exemplos_de_amizade_na_biblia/', '/versiculos_para_quem_esta_doente/', '/provas_do_amor_de_deus/']
+INFO:root:Found 3 descriptions: ['Contudo, penso que será necessário enviar de volta', 'No amor não há medo; ao contrário o perfeito amor ', 'A alegria do coração transparece no rosto, mas o c']
+INFO:root:Found 3 dates: ['DEZEMBRO\n\n31\nQUINTA', 'DEZEMBRO\n\n30\nQUARTA', 'DEZEMBRO\n\n29\nTERÇA']
+INFO:root:Min length for iteration: 3
+INFO:root:Processing entry 1: Title='Companheiro de lutas', ID=61ac056b2ae37883edfa86b0cd28ef70
+INFO:root:Processing entry 2: Title='O perfeito amor de Deus', ID=581bba3ea5066565099d3f650df13048
+INFO:root:Processing entry 3: Title='O coração alegre aformoseia o rosto', ID=d8b326142080708be546e1230537162f
+INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
+INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
+INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title: Companheiro de lutas
+INFO:root:🔹 URL: https://www.bibliaon.com/exemplos_de_amizade_na_biblia/
+INFO:root:🔹 Description: Contudo, penso que será necessário enviar de volta a vocês Epafrodito, meu irmão, cooperador e companheiro de lutas, mensageiro que vocês enviaram para atender às minhas necessidades. Pois ele tem saudade de todos vocês e está angustiado porque ficaram sabendo que ele esteve doente. De fato, ficou doente e quase morreu. Mas Deus teve misericórdia dele, e não somente dele, mas também de mim, para que eu não tivesse tristeza sobre tristeza.
+- Filipenses 2:25-27
+
+Paulo escreve aos filipenses da prisão. A igreja de Filipos tinha mandado ajuda por meio de um homem chamado Epafrodito. Ele levou a oferta e ficou para servir Paulo de perto.
+Em algum momento, Epafrodito adoeceu e quase morreu. A notícia chegou a Filipos, e ele ficou angustiado por saber que a igreja estava preocupada. Mesmo doente e longe de casa, ele pensava primeiro nos irmãos que tinham ficado para trás.
+Naquele tempo, a viagem entre Filipos e a cidade onde Paulo estava preso podia levar semanas. Epafrodito fez esse caminho para levar o cuidado de uma igreja inteira a um amigo preso. Ele foi o rosto da generosidade dos filipenses.
+Paulo não esconde o que sentiu. Ele fala em "tristeza sobre tristeza", a dor de estar preso somada ao medo de perder um amigo. O apóstolo que escreveu tanto sobre alegria também conheceu a angústia.
+Deus teve misericórdia, e Epafrodito se recuperou. Paulo vê nisso uma bondade para os dois: para o doente e para o amigo que estava ao lado dele. Quando Deus cuida de alguém que amamos, ele também está cuidando de nós.
+Este texto não promete que toda doença vai terminar em cura. O próprio Paulo deixou outro companheiro doente em Mileto, como conta 2 Timóteo 4:20. Mas mostra um Deus que vê a aflição de quem está doente e também a de quem fica por perto.
+Os nomes que Paulo dá a Epafrodito mostram o valor dessa amizade: irmão, cooperador, companheiro de lutas. Era uma amizade que nasceu no serviço ao evangelho, lado a lado, nas horas boas e nas difíceis.
+Talvez você conheça alguém como Epafrodito, que serve na igreja ou em casa sem fazer barulho e sem pedir nada em troca. Ou talvez você esteja cansado de tanto cuidar dos outros.
+Paulo pede que a igreja receba esse homem com alegria e honre pessoas assim, que arriscam a própria vida por amor a Cristo. Deus enxerga os dois lados dessa história, e lembra a todos nós que quem serve também precisa ser recebido, ouvido e cuidado pelos irmãos.
+Honre quem caminha ao seu lado
+
+Mande uma palavra de gratidão a alguém que serve você ou a sua igreja.
+Ore hoje por uma pessoa doente que você conhece.
+Se você cuida de alguém, separe um momento para descansar em Deus.
+
+Para orar:
+
+Senhor, obrigado pelas pessoas que colocaste no meu caminho para servir comigo. Obrigado pela tua misericórdia nos dias de doença e de medo. Cuida de quem está doente e de quem está cansado de cuidar. Ensina-me a ser um bom companheiro de lutas e a reconhecer quem caminha ao meu lado. Em nome de Jesus, amém.
+
+Veja também:
+
+7 exemplos de amizade na Bíblia
+15 versículos para quem está doente
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: O perfeito amor de Deus
-INFO:root:🔹 URL: https://www.bibliaon.com/provas_do_amor_de_deus/
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculos_para_quem_esta_doente/
 INFO:root:🔹 Description: No amor não há medo; ao contrário o perfeito amor expulsa o medo, porque o medo supõe castigo. Aquele que tem medo não está aperfeiçoado no amor.
 - 1 João 4:18
 
@@ -293,7 +339,7 @@ Senhor, teu amor perfeito lança fora todo medo. Ajuda-me a confiar plenamente e
 Veja também: 7 características do amor de Deus
 INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: O coração alegre aformoseia o rosto
-INFO:root:🔹 URL: https://www.bibliaon.com/mitos_sobre_perdao/
+INFO:root:🔹 URL: https://www.bibliaon.com/provas_do_amor_de_deus/
 INFO:root:🔹 Description: A alegria do coração transparece no rosto, mas o coração angustiado oprime o espírito.
 - Provérbios 15:13
 
@@ -347,15 +393,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  72 ++----
- feeds/devocional_de_hoje/feed.json        |  18 +-
- feeds/palavra_biblica_do_dia/atom.xml     |  50 ++---
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  31 +++-
+ feeds/devocional_de_hoje/feed.json        |  10 +-
+ feeds/palavra_biblica_do_dia/atom.xml     |  26 ++-
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
- feeds/palavra_do_dia/atom.xml             |  20 +-
- feeds/palavra_do_dia/feed.json            |  24 +-
- feeds/salmo_do_dia/atom.xml               |  89 +++++---
+ feeds/palavra_do_dia/atom.xml             |  16 +-
+ feeds/palavra_do_dia/feed.json            |  24 +--
+ feeds/salmo_do_dia/atom.xml               |  67 +++++---
  feeds/salmo_do_dia/feed.json              |  12 +-
- "feeds/vers\303\255culo_do_dia/atom.xml"  |   7 +-
+ "feeds/vers\303\255culo_do_dia/atom.xml"  |   3 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 359 +++++++++++++-----------------
- 11 files changed, 295 insertions(+), 370 deletions(-)
+ output.log                                | 266 +++++++++++++++++-------------
+ 11 files changed, 275 insertions(+), 194 deletions(-)
