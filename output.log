@@ -1,38 +1,40 @@
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.dicio.com.br/palavra-do-dia/ - Status Code: 200
-INFO:root:Response length: 253845 characters
-INFO:root:HTML parsed, length: 226689 characters
-INFO:root:Found 3 titles: ['Palavra de Hoje (31/12/2026)', 'Palavra de Ontem (30/12/2026)', 'Palavra de Anteontem (29/12/2026)']
-INFO:root:Found 3 URLs: ['/brownie/', '/heroi/', '/obsoleta/']
-INFO:root:Found 12 descriptions: ['substantivo masculino [Culinária] Bolo de chocolat', 'Classe gramatical:substantivo masculino', 'Sílabas:brow-ni-e']
-INFO:root:Found 3 dates: ['Palavra de Hoje (31/12/2026)', 'Palavra de Ontem (30/12/2026)', 'Palavra de Anteontem (29/12/2026)']
+INFO:root:Response length: 253827 characters
+INFO:root:HTML parsed, length: 226671 characters
+INFO:root:Found 3 titles: ['Palavra de Hoje (01/01/2027)', 'Palavra de Ontem (31/12/2026)', 'Palavra de Anteontem (30/12/2026)']
+INFO:root:Found 3 URLs: ['/vertente/', '/brownie/', '/heroi/']
+INFO:root:Found 13 descriptions: ['adjetivo Capaz de verter, de transbordar; que vert', 'Sinônimos:\n\nfalda, sopé, encosta, declive, linha, ', 'Classe gramatical:adjetivo de dois gêneros e subst']
+INFO:root:Found 3 dates: ['Palavra de Hoje (01/01/2027)', 'Palavra de Ontem (31/12/2026)', 'Palavra de Anteontem (30/12/2026)']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Palavra de Hoje (31/12/2026)', ID=4ec817be5202c002dc94e54fb206695d
-INFO:root:Processing entry 2: Title='Palavra de Ontem (30/12/2026)', ID=daf7c8bb95a78b36c0f2aefa5f25fd81
-INFO:root:Processing entry 3: Title='Palavra de Anteontem (29/12/2026)', ID=2ecb77426bf5157241fcb2f592643dbe
+INFO:root:Processing entry 1: Title='Palavra de Hoje (01/01/2027)', ID=1e63cda33d27a6cc8f716a18fe83a42e
+INFO:root:Processing entry 2: Title='Palavra de Ontem (31/12/2026)', ID=a7dd69b5551b70b711535157bb690e94
+INFO:root:Processing entry 3: Title='Palavra de Anteontem (30/12/2026)', ID=f5f4d3eaf1c49e069af284e26edda0ed
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/palavra_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/palavra_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Palavra de Hoje (31/12/2026) - Significado completo de brownie:
-INFO:root:🔹 URL: https://www.dicio.com.br/brownie/
-INFO:root:🔹 Description: substantivo masculino [Culinária] Bolo de chocolate de massa achatada, geralmente servido em pedacinhos quadrangulraes ou retangulares.Etimologia (origem da palavra brownie). A palavra brownie tem sua origem no inglês "brownie", com o mesmo sentido.
- Classe gramatical:substantivo masculino
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Ontem (30/12/2026) - Significado completo de herói:
-INFO:root:🔹 URL: https://www.dicio.com.br/heroi/
-INFO:root:🔹 Description: Classe gramatical:substantivo masculino
- Sílabas:brow-ni-e
-INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: Palavra de Anteontem (29/12/2026) - Significado completo de obsoleta:
-INFO:root:🔹 URL: https://www.dicio.com.br/obsoleta/
-INFO:root:🔹 Description: Sílabas:brow-ni-e
+INFO:root:🔹 Title: Palavra de Hoje (01/01/2027) - Significado completo de vertente:
+INFO:root:🔹 URL: https://www.dicio.com.br/vertente/
+INFO:root:🔹 Description: adjetivo Capaz de verter, de transbordar; que verte, transborda: líquido vertente.Divisão menor de um movimento cujos participantes defendem pontos de vista próprios; linha, campo, âmbito: o feminismo se divide em várias vertentes.Que é o assunto sobre o qual se discute: argumento vertente.Que escorrega pelos declives, pelas inclinações, pelas encostas de: as águas vertentes.substantivo feminino Parte inclinada de; encosta: vertente da serra.Superfície por onde algo desce: superfície vertente.Várias superfícies de um telhado: vertentes do telhado da casa.Etimologia (origem da palavra vertente). A palavra vertente deriva da junção do verbo verter, do latim "vertere", com sentido de desviar, e do sufixo -ente.
  
 Sinônimos:
 
-mártir, paladino, campeão, protagonista, semideus, valente, bravo, corajoso, destemido, intrépido, audaz, honrado, nobre, exemplar 
+falda, sopé, encosta, declive, linha, âmbito, campo 
 
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Palavra de Ontem (31/12/2026) - Significado completo de brownie:
+INFO:root:🔹 URL: https://www.dicio.com.br/brownie/
+INFO:root:🔹 Description: Sinônimos:
+
+falda, sopé, encosta, declive, linha, âmbito, campo
+ Classe gramatical:adjetivo de dois gêneros e substantivo feminino
+INFO:root:--------------------------------------------------
+INFO:root:🔹 Title: Palavra de Anteontem (30/12/2026) - Significado completo de herói:
+INFO:root:🔹 URL: https://www.dicio.com.br/heroi/
+INFO:root:🔹 Description: Classe gramatical:adjetivo de dois gêneros e substantivo feminino
+ Sílabas:ver-ten-te
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.example.com/feed/ - Status Code: 404
@@ -40,40 +42,70 @@ INFO:root:Response length: 577 characters
 WARNING:root:Failed to fetch content from https://www.example.com/feed/ - Status: 404
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/versiculo_do_dia/ - Status Code: 200
-INFO:root:Response length: 472763 characters
-INFO:root:HTML parsed, length: 459130 characters
-INFO:root:Found 1 titles: ['Eclesiastes 9:9']
-INFO:root:Found 1 URLs: ['/versiculo/eclesiastes_9_9/']
-INFO:root:Found 1 descriptions: ['Desfrute a vida com a mulher a quem você ama, todo']
+INFO:root:Response length: 472474 characters
+INFO:root:HTML parsed, length: 458841 characters
+INFO:root:Found 1 titles: ['Jeremias 31:25']
+INFO:root:Found 1 URLs: ['/versiculo/jeremias_31_25/']
+INFO:root:Found 1 descriptions: ['Restaurarei o exausto e saciarei o enfraqueci\xaddo".']
 INFO:root:Found 0 dates: []
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='Eclesiastes 9:9', ID=613a196bf0f0da7af1a93da9c41c4b82
+INFO:root:Processing entry 1: Title='Jeremias 31:25', ID=65cbb531f4d07cc55d7174da562675db
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/versículo_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/versículo_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: Eclesiastes 9:9
-INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/eclesiastes_9_9/
-INFO:root:🔹 Description: Desfrute a vida com a mulher a quem você ama, todos os dias desta vida sem sentido que Deus dá a você debaixo do sol; todos os seus dias sem sentido! Pois essa é a sua recompensa na vida pelo seu árduo trabalho debaixo do sol. Eclesiastes 9:9
+INFO:root:🔹 Title: Jeremias 31:25
+INFO:root:🔹 URL: https://www.bibliaon.com/versiculo/jeremias_31_25/
+INFO:root:🔹 Description: Restaurarei o exausto e saciarei o enfraqueci­do". Jeremias 31:25
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/salmo_do_dia/ - Status Code: 200
-INFO:root:Response length: 472759 characters
-INFO:root:HTML parsed, length: 460042 characters
-INFO:root:Found 3 titles: ['Salmo 19', 'Salmo 49', 'Salmo 51']
-INFO:root:Found 3 URLs: ['/salmos_19/', '/salmos_49/', '/salmos_51/']
-INFO:root:Found 3 descriptions: ['Os céus declaram a glória de Deus;\no firmamento pr', 'Ouçam isto vocês, todos os povos;\nescutem, todos o', 'Tem misericórdia de mim, ó Deus,\npor teu amor;\npor']
-INFO:root:Found 3 dates: ['31 de Dezembro de 2026', '30 de Dezembro de 2026', '29 de Dezembro de 2026']
+INFO:root:Response length: 471860 characters
+INFO:root:HTML parsed, length: 459128 characters
+INFO:root:Found 3 titles: ['Salmo 75', 'Salmo 19', 'Salmo 49']
+INFO:root:Found 3 URLs: ['/salmos_75/', '/salmos_19/', '/salmos_49/']
+INFO:root:Found 3 descriptions: ['Damos-te graças, ó Deus,\ndamos-te graças, pois per', 'Os céus declaram a glória de Deus;\no firmamento pr', 'Ouçam isto vocês, todos os povos;\nescutem, todos o']
+INFO:root:Found 3 dates: ['1 de Janeiro de 2027', '31 de Dezembro de 2026', '30 de Dezembro de 2026']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title=' Salmo 19', ID=db6236442bff7c5899bca41c0cc17596
-INFO:root:Processing entry 2: Title=' Salmo 49', ID=dab307d1cd360f38727997ab70af0154
-INFO:root:Processing entry 3: Title=' Salmo 51', ID=08c17c87b7040865f76b824919e0dc56
+INFO:root:Processing entry 1: Title=' Salmo 75', ID=c2d6745375247eaf0fba5b419098a069
+INFO:root:Processing entry 2: Title=' Salmo 19', ID=db6236442bff7c5899bca41c0cc17596
+INFO:root:Processing entry 3: Title=' Salmo 49', ID=dab307d1cd360f38727997ab70af0154
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/salmo_do_dia/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/salmo_do_dia/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title:  Salmo 75
+INFO:root:🔹 URL: https://www.bibliaon.com/salmos_75/
+INFO:root:🔹 Description: Damos-te graças, ó Deus,
+damos-te graças, pois perto está o teu nome;
+todos falam dos teus feitos maravilhosos. 
+Tu dizes: "Eu determino o tempo
+em que julgarei com justiça. 
+Quando treme a terra
+com todos os seus habitantes,
+sou eu que mantenho firmes
+as suas colunas. 
+"Aos arrogantes digo: Parem de vangloriar-se!
+E aos ímpios: Não se rebelem! 
+Não se rebelem contra os céus;
+não falem com insolência". 
+Não é do oriente nem do ocidente
+nem do deserto que vem a exaltação. 
+É Deus quem julga:
+Humilha a um, a outro exalta. 
+Na mão do Senhor está um cálice
+cheio de vinho espumante e misturado;
+ele o derrama, e todos os ímpios da terra
+o bebem até a última gota. 
+Quanto a mim,
+para sempre anunciarei essas coisas;
+cantarei louvores ao Deus de Jacó. 
+Destruirei o poder de todos os ímpios,
+mas o poder dos justos aumentará. 
+ Salmo 75
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title:  Salmo 19
 INFO:root:🔹 URL: https://www.bibliaon.com/salmos_19/
 INFO:root:🔹 Description: Os céus declaram a glória de Deus;
@@ -179,114 +211,83 @@ não tem entendimento;
 é como os animais, que perecem. 
  Salmo 49
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title:  Salmo 51
-INFO:root:🔹 URL: https://www.bibliaon.com/salmos_51/
-INFO:root:🔹 Description: Tem misericórdia de mim, ó Deus,
-por teu amor;
-por tua grande compaixão
-apaga as minhas transgressões. 
-Lava-me de toda a minha culpa
-e purifica-me do meu pecado. 
-Pois eu mesmo
-reconheço as minhas transgressões,
-e o meu pecado sempre me persegue. 
-Contra ti, só contra ti, pequei
-e fiz o que tu reprovas,
-de modo que justa é a tua sentença
-e tens razão em condenar-me. 
-Sei que sou pecador desde que nasci;
-sim, desde que me concebeu minha mãe. 
-Sei que desejas a verdade no íntimo;
-e no coração me ensinas a sabedoria. 
-Purifica-me com hissopo, e ficarei puro;
-lava-me, e mais branco do que a neve serei. 
-Faze-me ouvir de novo júbilo e alegria,
-e os ossos que esmagaste exultarão. 
-Esconde o rosto dos meus pecados
-e apaga todas as minhas iniquidades. 
-Cria em mim um coração puro, ó Deus,
-e renova dentro de mim um espírito estável. 
-Não me expulses da tua presença
-nem tires de mim o teu Santo Espírito. 
-Devolve-me a alegria da tua salvação
-e sustenta-me
-com um espírito pronto a obedecer. 
-Então ensinarei os teus caminhos
-aos transgressores,
-para que os pecadores se voltem para ti. 
-Livra-me da culpa dos crimes de sangue,
-ó Deus, Deus da minha salvação!
-E a minha língua aclamará a tua justiça. 
-Ó Senhor, dá palavras aos meus lábios,
-e a minha boca anunciará o teu louvor. 
-Não te deleitas em sacrifícios
-nem te agradas em holocaustos,
-senão eu os traria. 
-Os sacrifícios que agradam a Deus
-são um espírito quebrantado;
-um coração quebrantado e contrito,
-ó Deus, não desprezarás. 
-Por tua boa vontade faze Sião prosperar;
-ergue os muros de Jerusalém. 
-Então te agradarás dos sacrifícios sinceros,
-das ofertas queimadas e dos holocaustos;
-e novilhos serão oferecidos sobre o teu altar. 
- Salmo 51
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/palavra_do_dia/ - Status Code: 200
-INFO:root:Response length: 474857 characters
-INFO:root:HTML parsed, length: 461486 characters
-INFO:root:Found 3 titles: ['A vida que nasce do grão que cai', 'Ninguém precisa entender a Bíblia sozinho', 'Olhe para cima e lembre-se']
+INFO:root:Response length: 473952 characters
+INFO:root:HTML parsed, length: 460573 characters
+INFO:root:Found 3 titles: ['Ruas cheias de vida outra vez', 'A vida que nasce do grão que cai', 'Ninguém precisa entender a Bíblia sozinho']
 INFO:root:Found 3 URLs: [None, None, None]
-INFO:root:Found 3 descriptions: ['Digo verdadeiramente que, se o grão de trigo não c', 'Então Filipe correu para a carruagem, ouviu o home', 'Com nossas vidas agitadas, às vezes não reservamos']
-INFO:root:Found 1 dates: ['Quinta, 31 de dezembro de 2026']
+INFO:root:Found 3 descriptions: ['Assim diz o Senhor dos Exércitos: "Homens e mulher', 'Digo verdadeiramente que, se o grão de trigo não c', 'Então Filipe correu para a carruagem, ouviu o home']
+INFO:root:Found 1 dates: ['Sexta, 1 de janeiro de 2027']
 INFO:root:Min length for iteration: 1
-INFO:root:Processing entry 1: Title='A vida que nasce do grão que cai', ID=02ba2e63fef735344b287b9f30cf6bab
+INFO:root:Processing entry 1: Title='Ruas cheias de vida outra vez', ID=4b4257d0373129433cd248864eb74bca
 INFO:root:Processed 1 entries in FeedGenerator, 1 entries in output_data
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/atom.xml' with 1 entries.
 INFO:root:Updated 'feeds/palavra_biblica_do_dia/feed.json' with 1 entries.
 INFO:root:
 📌 Last 3 entries:
-INFO:root:🔹 Title: A vida que nasce do grão que cai - Palavra de Hoje
+INFO:root:🔹 Title: Ruas cheias de vida outra vez - Palavra de Hoje
 INFO:root:🔹 URL: https://www.bibliaon.com/palavra_do_dia/
-INFO:root:🔹 Description: Digo verdadeiramente que, se o grão de trigo não cair na terra e não morrer, continuará ele só. Mas, se morrer, dará muito fruto.
-- João 12:24
+INFO:root:🔹 Description: Assim diz o Senhor dos Exércitos: "Homens e mulheres de idade avançada voltarão a sentar-se nas praças de Jerusalém, cada um com sua bengala, por causa da idade. As ruas da cidade ficarão cheias de meninos e meninas brincando.
+- Zacarias 8:4-5
 
-Alguns gregos tinham ido a Jerusalém para a festa da Páscoa e pediram a Filipe: "Queremos ver Jesus". A resposta de Jesus parece estranha à primeira vista, porque ele começa a falar de um grão de trigo caído na terra.
-Jesus estava falando da própria morte, que já estava perto. Como o grão enterrado, ele ia morrer para que outros tivessem vida.
-Um grão guardado na gaveta continua inteiro por anos, mas continua sozinho. Plantado, ele some debaixo da terra e volta meses depois como uma espiga cheia. A morte de Jesus abriu caminho para uma colheita de gente de todos os povos.
-Os gregos queriam ver Jesus, e Jesus responde falando da cruz. É como se dissesse que o caminho das nações até ele passava pela sua morte e ressurreição.
-Logo depois, Jesus aplica a imagem a quem o segue. Quem se agarra à própria vida, com medo de perder o controle, acaba perdendo o que mais importa. Quem entrega a vida a ele encontra a vida eterna.
-Seguir Jesus custa alguma coisa para todo mundo que decide andar com ele. Pode ser um orgulho que precisa cair, um plano que precisa ser entregue, um conforto que você deixa de lado para servir alguém. Nada do que é entregue a ele fica perdido.
-No versículo 26, Jesus diz que onde ele estiver o seu servo também estará. Quem perde alguma coisa por amor a ele ganha a companhia do próprio Senhor, e o Pai honra quem serve o seu Filho.
-Para hoje: Jesus prediz sua morte e ressurreição
+Zacarias falou a um povo que tinha voltado do exílio para uma Jerusalém em ruínas. Faltava gente, faltava dinheiro e sobrava desânimo. Reconstruir a cidade e o templo parecia uma tarefa grande demais para gente tão cansada.
+Deus não responde com um plano de obras. Ele mostra uma cena simples: idosos sentados na praça e crianças brincando na rua. É o retrato de uma cidade em paz, onde a vida voltou a correr.
+Os mais velhos tinham visto a cidade cair, e as crianças nunca a tinham visto de pé. Deus promete que as duas gerações vão dividir a mesma praça, em segurança, sem medo do que vem pela estrada.
+No versículo seguinte, Deus pergunta se aquilo seria impossível para ele. O que parece impossível para nós continua possível para o Senhor. A pergunta lembra o povo de que a força da promessa está em quem promete.
+Talvez você olhe para a sua casa, a sua igreja ou a sua vida e veja só escombros. O mesmo Deus que olhou para Jerusalém continua restaurando o que ama, e sabe trazer de volta o riso e a paz.
+Veja também:
+
+Resumo explicado do livro de Zacarias
  
-Como estudar e entender a Bíblia
-Filipe na Bíblia: quem foi
+Resumo explicado do livro de Zacarias
 
  
-Digo verdadeiramente que, se o grão de trigo não cair na terra e não morrer, continuará ele só. Mas, se morrer, dará muito fruto.
-- João 12:24
+Assim diz o Senhor dos Exércitos: "Homens e mulheres de idade avançada voltarão a sentar-se nas praças de Jerusalém, cada um com sua bengala, por causa da idade. As ruas da cidade ficarão cheias de meninos e meninas brincando.
+- Zacarias 8:4-5
 
 INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://www.bibliaon.com/devocional_diario/ - Status Code: 200
-INFO:root:Response length: 485103 characters
-INFO:root:HTML parsed, length: 471284 characters
-INFO:root:Found 3 titles: ['Companheiro de lutas', 'O perfeito amor de Deus', 'O coração alegre aformoseia o rosto']
-INFO:root:Found 3 URLs: ['/exemplos_de_amizade_na_biblia/', '/versiculos_para_quem_esta_doente/', '/provas_do_amor_de_deus/']
-INFO:root:Found 3 descriptions: ['Contudo, penso que será necessário enviar de volta', 'No amor não há medo; ao contrário o perfeito amor ', 'A alegria do coração transparece no rosto, mas o c']
-INFO:root:Found 3 dates: ['DEZEMBRO\n\n31\nQUINTA', 'DEZEMBRO\n\n30\nQUARTA', 'DEZEMBRO\n\n29\nTERÇA']
+INFO:root:Response length: 485412 characters
+INFO:root:HTML parsed, length: 471570 characters
+INFO:root:Found 3 titles: ['Fiel ao Senhor aos 85 anos', 'Companheiro de lutas', 'O perfeito amor de Deus']
+INFO:root:Found 4 URLs: ['/calebe/', '/exemplos_de_amizade_na_biblia/', '/versiculos_para_quem_esta_doente/']
+INFO:root:Found 3 descriptions: ['"Pois bem, o Senhor manteve-me vivo, como prometeu', 'Contudo, penso que será necessário enviar de volta', 'No amor não há medo; ao contrário o perfeito amor ']
+INFO:root:Found 3 dates: ['JANEIRO\n\n1\nSEXTA', 'DEZEMBRO\n\n31\nQUINTA', 'DEZEMBRO\n\n30\nQUARTA']
 INFO:root:Min length for iteration: 3
-INFO:root:Processing entry 1: Title='Companheiro de lutas', ID=61ac056b2ae37883edfa86b0cd28ef70
-INFO:root:Processing entry 2: Title='O perfeito amor de Deus', ID=581bba3ea5066565099d3f650df13048
-INFO:root:Processing entry 3: Title='O coração alegre aformoseia o rosto', ID=d8b326142080708be546e1230537162f
+INFO:root:Processing entry 1: Title='Fiel ao Senhor aos 85 anos', ID=72051e292dc685145b03ef12eda134fe
+INFO:root:Processing entry 2: Title='Companheiro de lutas', ID=61ac056b2ae37883edfa86b0cd28ef70
+INFO:root:Processing entry 3: Title='O perfeito amor de Deus', ID=581bba3ea5066565099d3f650df13048
 INFO:root:Processed 3 entries in FeedGenerator, 3 entries in output_data
 INFO:root:Updated 'feeds/devocional_de_hoje/atom.xml' with 3 entries.
 INFO:root:Updated 'feeds/devocional_de_hoje/feed.json' with 3 entries.
 INFO:root:
 📌 Last 3 entries:
+INFO:root:🔹 Title: Fiel ao Senhor aos 85 anos
+INFO:root:🔹 URL: https://www.bibliaon.com/calebe/
+INFO:root:🔹 Description: "Pois bem, o Senhor manteve-me vivo, como prometeu. E foi há quarenta e cinco anos que ele disse isso a Moisés, quando Israel caminhava pelo deserto. Por isso aqui estou hoje, com oitenta e cinco anos de idade! Ainda estou tão forte como no dia em que Moisés me enviou; tenho agora tanto vigor para ir à guerra como tinha naquela época. Dê-me, pois, a região montanhosa que naquela ocasião o Senhor me prometeu. Na época, você ficou sabendo que os enaquins lá viviam com suas cidades grandes e fortificadas; mas, se o Senhor estiver comigo, eu os expulsarei de lá, como ele prometeu".
+- Josué 14:10-12
+
+Calebe tinha quarenta anos quando Moisés o mandou espiar Canaã com outros onze homens. Dez voltaram com medo e espalharam o desânimo pelo povo. Ele e Josué disseram que, com Deus, era possível entrar.
+Por causa da descrença, aquela geração ficou quarenta anos no deserto. Calebe caminhou junto com quem tinha duvidado, carregando uma promessa que parecia adiada para sempre. Foram 45 anos entre a palavra de Deus e esta conversa com Josué.
+Agora ele está com oitenta e cinco anos. Seria natural pedir um lugar tranquilo para descansar. Calebe pede o monte onde viviam os enaquins, os mesmos gigantes que tinham assustado os espias lá atrás.
+A coragem dele vinha de outro lugar. Calebe diz "se o Senhor estiver comigo", e não "porque eu sou forte". A fidelidade de Deus não envelhece com a gente e continua de pé quando os anos passam.
+Ele também não ficou parado esperando. O capítulo repete três vezes que Calebe foi "inteiramente fiel ao Senhor". Essa fidelidade foi feita de dias comuns, um depois do outro, no calor do deserto.
+Talvez você olhe para o ano que termina e sinta que algo ficou pelo caminho. Um sonho adiado, uma oração que ainda espera resposta, a sensação de que já passou da hora.
+Calebe mostra que a espera não apagou o que Deus tinha dito. E mostra também que nunca é tarde para seguir o Senhor de todo o coração, com a força que você tem hoje.
+Siga o Senhor de todo o coração, em qualquer idade
+
+Releia uma promessa da Bíblia que marcou a sua caminhada e anote onde ela está.
+Pense em algo que você deixou de fazer por medo e entregue isso a Deus em oração.
+Converse com alguém mais velho na fé e pergunte como Deus foi fiel ao longo dos anos.
+
+Para orar:
+
+Senhor, obrigado porque a tua fidelidade não depende da minha idade nem da minha força. Assim como Calebe, quero seguir-te de todo o coração, nos dias bons e nos dias de espera. Tira de mim o medo que me faz desistir antes da hora. Dá-me coragem para o que tens para mim no ano que começa. Em nome de Jesus, amém.
+
+Para hoje: A história de Calebe
+INFO:root:--------------------------------------------------
 INFO:root:🔹 Title: Companheiro de lutas
 INFO:root:🔹 URL: https://www.bibliaon.com/exemplos_de_amizade_na_biblia/
 INFO:root:🔹 Description: Contudo, penso que será necessário enviar de volta a vocês Epafrodito, meu irmão, cooperador e companheiro de lutas, mensageiro que vocês enviaram para atender às minhas necessidades. Pois ele tem saudade de todos vocês e está angustiado porque ficaram sabendo que ele esteve doente. De fato, ficou doente e quase morreu. Mas Deus teve misericórdia dele, e não somente dele, mas também de mim, para que eu não tivesse tristeza sobre tristeza.
@@ -338,32 +339,6 @@ Senhor, teu amor perfeito lança fora todo medo. Ajuda-me a confiar plenamente e
 
 Veja também: 7 características do amor de Deus
 INFO:root:--------------------------------------------------
-INFO:root:🔹 Title: O coração alegre aformoseia o rosto
-INFO:root:🔹 URL: https://www.bibliaon.com/provas_do_amor_de_deus/
-INFO:root:🔹 Description: A alegria do coração transparece no rosto, mas o coração angustiado oprime o espírito.
-- Provérbios 15:13
-
-Há dias em que nos sentimos mal, rabugentos e mal-humorados. É certo que há muitas razões para nos sentirmos assim, mas uma delas é estarmos tristes. As nossas emoções podem prejudicar-nos muito a nível social, profissional e até espiritualmente. Como vemos no versículo de hoje, quando temos um coração alegre isso transparece no rosto e em nosso espírito, diante de Deus e das pessoas. Precisamos deixar que o Senhor entre com a Sua alegria e preencha todo o nosso coração.
-Quando permitimos que a Palavra de Deus renove o nosso entendimento, diariamente, isso também afetará as nossas emoções. Ao buscarmos constantemente a Deus por meio da Bíblia sagrada e oração, teremos as nossas emoções revigoradas e equilibradas, em Cristo. Isso fará com que a alegria de Deus habite em nosso coração, tornando-nos pessoas mais bonitas, felizes e bem-dispostas. Preencha o seu coração com alegria de Deus e a Sua graça te embelezará.
-Aformoseie o rosto com um coração alegre:
-
-
-A alegria de Deus nos fortalece, rejuvenesce e até embeleza. Esteja contente por ter o Senhor em sua vida. A presença Dele é suficiente para alegrar o seu coração o dia todo.
-
-Ore a Deus e agradeça por tudo que Ele fez e por tudo que irá fazer.
-
-Leia a Bíblia constantemente. Busque renovação total na Palavra de Deus. Ela irá sustentar a sua fé, nas dificuldades diárias e não permitirá que o inimigo roube a sua alegria.
-Tenha em mente a esperança futura. Confie no Senhor em todas as Suas promessas. Ele é o mesmo e não falhará.
-
-Compartilhe com as pessoas a sua volta a alegria de pertencer ao Senhor Jesus Cristo.
-
-
-Seja gentil, sorria e deixe transparecer a alegria e o amor de Deus que habitam em seu coração.
-
-Para orar:
-
-Senhor, obrigado por tudo. Sou grato porque reconheço que o Senhor é tudo que eu preciso para viver alegre todos os dias. Através da Tua Palavra eu aprendo a confiar e descansar em Ti. Assim posso ter o meu coração cheio de uma alegria que não é passageira, nem depende das circunstâncias. Ajuda-me a viver plenamente a paz, alegria e o amor que o Senhor tem me dado. E que assim, a minha vida reflita a alegria plena de Cristo ao mundo. Em nome de Jesus, amém.
-INFO:root:--------------------------------------------------
 INFO:root:Checking files: atom.xml exists=True, feed.json exists=True
 INFO:root:Fetching https://pt.wikipedia.org/wiki/Wikipédia:Página_principal - Status Code: 403
 INFO:root:Response length: 126 characters
@@ -393,15 +368,15 @@ INFO:root: M feeds/devocional_de_hoje/atom.xml
 ?? __pycache__/
 INFO:root:
 🔍 Summary:
-INFO:root: feeds/devocional_de_hoje/atom.xml         |  31 +++-
- feeds/devocional_de_hoje/feed.json        |  10 +-
- feeds/palavra_biblica_do_dia/atom.xml     |  26 ++-
+INFO:root: feeds/devocional_de_hoje/atom.xml         |  48 +++--
+ feeds/devocional_de_hoje/feed.json        |  12 +-
+ feeds/palavra_biblica_do_dia/atom.xml     |  27 ++-
  feeds/palavra_biblica_do_dia/feed.json    |   6 +-
- feeds/palavra_do_dia/atom.xml             |  16 +-
+ feeds/palavra_do_dia/atom.xml             |  12 +-
  feeds/palavra_do_dia/feed.json            |  24 +--
- feeds/salmo_do_dia/atom.xml               |  67 +++++---
+ feeds/salmo_do_dia/atom.xml               |  82 +++------
  feeds/salmo_do_dia/feed.json              |  12 +-
- "feeds/vers\303\255culo_do_dia/atom.xml"  |   3 +-
+ "feeds/vers\303\255culo_do_dia/atom.xml"  |   2 +-
  "feeds/vers\303\255culo_do_dia/feed.json" |   8 +-
- output.log                                | 266 +++++++++++++++++-------------
- 11 files changed, 275 insertions(+), 194 deletions(-)
+ output.log                                | 289 +++++++++++++-----------------
+ 11 files changed, 230 insertions(+), 292 deletions(-)
